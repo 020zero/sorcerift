@@ -1,0 +1,260 @@
+{
+  "files": [
+    {
+      "path": "public/art/environments/marsh/background-1.png",
+      "sha256": "04456e1578e67f43b7b4aca4aa038b87d9fd0abd94b92fb21252baf92e7592b3"
+    },
+    {
+      "path": "public/art/environments/marsh/background-2.png",
+      "sha256": "8f9d8e11d0aa8e5a070b21dfb80e431c1c6bc1ee2c7af42475e242b6b3b813ed"
+    },
+    {
+      "path": "public/art/environments/marsh/background-3.png",
+      "sha256": "703e2e607b3a89e37f7baf9281de6283d3356dc3722d4664ee4d75f50074925b"
+    },
+    {
+      "path": "public/art/environments/marsh/background-4.png",
+      "sha256": "807c32f51ee8eeab8e02fb759036d9bae41d5ba1c2668b7c3f83dd264124adb6"
+    },
+    {
+      "path": "public/art/environments/marsh/background-5.png",
+      "sha256": "1612034b5026f0021c72b41f973d7ec4e82f07a87ae1f95f0ea5a7d571db0b5e"
+    },
+    {
+      "path": "public/art/environments/marsh/preview.png",
+      "sha256": "95943b3e061bbf42fa32528d0f0fefe92e1e1a82833e5d9d10c7d080da50c3d2"
+    },
+    {
+      "path": "public/art/environments/marsh/ridge.png",
+      "sha256": "b6c26ad96473532dfcb6c3191997c745963dd47c005fc80623d14dfe06696bdc"
+    },
+    {
+      "path": "public/art/environments/marsh/rune.png",
+      "sha256": "49df2d6bd7a139547433000f40797a8b7c0a45efc532b43bfb5d657411e261ae"
+    },
+    {
+      "path": "public/art/environments/marsh/stone.png",
+      "sha256": "55c96366493d90c6a942b5ef39331d5b158cd91dd7a668ea7744d153e4cda6b6"
+    },
+    {
+      "path": "public/art/environments/marsh/terrain.png",
+      "sha256": "fc4e76ea3aad1f760891506d663413a8c6ce8b136458a8f62f17bcf18983bc68"
+    },
+    {
+      "path": "public/art/environments/marsh/tree-1.png",
+      "sha256": "5725b6931976edf2d692286200ddf0d9d5ef66208fe27039ceb6aad3d3c129f9"
+    },
+    {
+      "path": "public/art/environments/marsh/tree-2.png",
+      "sha256": "1d4d31a4af8dcacb43e82d9d721360dfa188283982c393bff1c422b5ab6e9428"
+    },
+    {
+      "path": "public/art/environments/marsh/willow.png",
+      "sha256": "7881856808a992cacd1a2e36a30222f7140cbd922454aad226c26864818a98e6"
+    },
+    {
+      "path": "public/art/environments/skywood/Clouds_x32.png",
+      "sha256": "7a70c7c29a2aa54d101ceadde98a66c240d0c8303831935202dc0764c6a52d84"
+    },
+    {
+      "path": "public/art/environments/skywood/crystal.png",
+      "sha256": "a0fd27d355260d06bdf4cef9c41169f7a7afced88e881d91e57769784cd4dc4a"
+    },
+    {
+      "path": "public/art/environments/skywood/floating-crystal.png",
+      "sha256": "0325d3efacc5eb7376356645b743b5921c76233c84e790ce3ab553b922b17385"
+    },
+    {
+      "path": "public/art/environments/skywood/Flora1x32.png",
+      "sha256": "ca3b76e7f2244e292c96cd32d9ba8f0a872bd8091febd7d793c470bede6b9066"
+    },
+    {
+      "path": "public/art/environments/skywood/Flora2x32.png",
+      "sha256": "be22759d5844ca753407c2a7a8f91d09027696dbd0efadc0a4a4914efaa932ac"
+    },
+    {
+      "path": "public/art/environments/skywood/preview.png",
+      "sha256": "e851a47cf1aa1a89a8c1a57a9fa8de7ab6e3a6bf1361669da1879131d1268bfa"
+    },
+    {
+      "path": "public/art/environments/skywood/Skyx32.png",
+      "sha256": "05fdc052b9247258c66480314afc66e29e9dbc232ced7716c00a1ffb660cc523"
+    },
+    {
+      "path": "public/art/environments/skywood/terrain.png",
+      "sha256": "dc8fa50fb668d8872f173c42ef4f605b739065a52de02a9d703fc741c92a2694"
+    },
+    {
+      "path": "public/art/environments/skywood/tree-1.png",
+      "sha256": "eb15c92dd13a93785f136418052947798dc45943d9310365faa6048132315cb1"
+    },
+    {
+      "path": "public/art/environments/skywood/tree-2.png",
+      "sha256": "3766d789dee7e61d57d85f094a7bf1d7e88ec26a034d5ffb4a1469e85b0d1dc7"
+    },
+    {
+      "path": "public/art/mages/fire/Charge.png",
+      "sha256": "a61007cabe428351dda66cc99b77eed2dfb5b2597403ae27529646ee5e71a85c"
+    },
+    {
+      "path": "public/art/mages/fire/Dead.png",
+      "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2"
+    },
+    {
+      "path": "public/art/mages/fire/Fireball.png",
+      "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7"
+    },
+    {
+      "path": "public/art/mages/fire/Hurt.png",
+      "sha256": "5442b4c7cca17ddb866ec9a250e875ff7ab189a8508f216ddb8d0b079e3222df"
+    },
+    {
+      "path": "public/art/mages/fire/Idle.png",
+      "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b"
+    },
+    {
+      "path": "public/art/mages/fire/Jump.png",
+      "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2"
+    },
+    {
+      "path": "public/art/mages/fire/Run.png",
+      "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5"
+    },
+    {
+      "path": "public/art/mages/lightning/Charge.png",
+      "sha256": "0785d039e92ad1004c48aee98ae04aea8199f71abf46c4ccd021ea6b6af9b134"
+    },
+    {
+      "path": "public/art/mages/lightning/Dead.png",
+      "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b"
+    },
+    {
+      "path": "public/art/mages/lightning/Hurt.png",
+      "sha256": "04b6e1f6f08986077bbad194101b7133222e688ad9defe2c847deab0d045b8de"
+    },
+    {
+      "path": "public/art/mages/lightning/Idle.png",
+      "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b"
+    },
+    {
+      "path": "public/art/mages/lightning/Jump.png",
+      "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b"
+    },
+    {
+      "path": "public/art/mages/lightning/Light_ball.png",
+      "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313"
+    },
+    {
+      "path": "public/art/mages/lightning/Run.png",
+      "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f"
+    },
+    {
+      "path": "public/art/mages/wanderer/Charge_1.png",
+      "sha256": "8b22cb5186c7c3b4f5e0849ed6e0975c7a6373c1a426642a5ab6935570c6542d"
+    },
+    {
+      "path": "public/art/mages/wanderer/Charge_2.png",
+      "sha256": "4f433dce6ee4806dba1090e5a713205ebdc684870bddbff67affa4f0f8da6180"
+    },
+    {
+      "path": "public/art/mages/wanderer/Dead.png",
+      "sha256": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d"
+    },
+    {
+      "path": "public/art/mages/wanderer/Hurt.png",
+      "sha256": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928"
+    },
+    {
+      "path": "public/art/mages/wanderer/Idle.png",
+      "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d"
+    },
+    {
+      "path": "public/art/mages/wanderer/Jump.png",
+      "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a"
+    },
+    {
+      "path": "public/art/mages/wanderer/Magic_arrow.png",
+      "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75"
+    },
+    {
+      "path": "public/art/mages/wanderer/Run.png",
+      "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d"
+    },
+    {
+      "path": "public/art/signatures/rune-activate.png",
+      "sha256": "b30f14958a5beda97a0f221d03b4430a8e1694023d834a9efc108e0ce97e63c8"
+    },
+    {
+      "path": "public/art/signatures/rune-charge.png",
+      "sha256": "1ef6d0468ebe7b474327ce02ce8740cda3ca3ea347fbfa068f942d22b4f3a29f"
+    },
+    {
+      "path": "public/art/signatures/rune-dissipate.png",
+      "sha256": "27698140392cf7c09c7bafcfb8c991baae2cf4b71736e0f3780ec025ca06413d"
+    },
+    {
+      "path": "public/art/signatures/rune-idle.png",
+      "sha256": "86b4691ef070362730abff2b2066743b9c29a1c8c50ac63bb7bab6bab6cfbae6"
+    },
+    {
+      "path": "public/art/tactics/marsh-bush-dense.png",
+      "sha256": "613eff6fc2c003b738c8100b16fdb683c691ea968be0af4779e0d5d7fe3186d6"
+    },
+    {
+      "path": "public/art/tactics/marsh-bush-leafy.png",
+      "sha256": "aa4c389a7e19dae558d2029308c5ee3def07647a1f511f9da06042bfa6fcf6c3"
+    },
+    {
+      "path": "public/art/tactics/marsh-bush-small.png",
+      "sha256": "cfb39d24223e7c7b9117ca2c1c5b540f9b9b633c784d47a4fb00a87c835f92ff"
+    },
+    {
+      "path": "public/art/tactics/marsh-log.png",
+      "sha256": "ee98120ddb980dd1429a352cea3fb6d7423614bbd5a1f719738243d4083a6e48"
+    },
+    {
+      "path": "public/art/tactics/marsh-pillar.png",
+      "sha256": "57e174b47b86993420f48e6d55a8c93ed8c67892870e2924067b83d1591d36d1"
+    },
+    {
+      "path": "public/art/tactics/marsh-stone.png",
+      "sha256": "7ef09eb6bc91cad11c46addad82029368878a406c2a365f1ea88d68454de5d74"
+    },
+    {
+      "path": "public/art/tactics/skywood-bush-dense.png",
+      "sha256": "3930ac51e70c1a549bcc534c1e97976c77e532df815f3c4b96fad02f97e10fa4"
+    },
+    {
+      "path": "public/art/tactics/skywood-bush-leafy.png",
+      "sha256": "1ade1c7e3376f7a3183fb4d17b2b638181f06986009fdf71d5c5e869cdd63e66"
+    },
+    {
+      "path": "public/art/tactics/skywood-bush-small.png",
+      "sha256": "86dd46fefaf5c4fba760c936ec808e002ea16052cb56af7663cb06a7e38d7301"
+    },
+    {
+      "path": "public/art/tactics/skywood-low-wall.png",
+      "sha256": "0c89ca51452a97e10573a5b87b9a1c039d2c384d3cf4f351b958067d585a6d9f"
+    },
+    {
+      "path": "public/art/tactics/skywood-pillar.png",
+      "sha256": "19e93f2d03817ee806beaf851a72c40bb0a0c228fb81b358e70e499ccd1f94b0"
+    },
+    {
+      "path": "public/art/tactics/skywood-wall.png",
+      "sha256": "17a1ea450c010286788f2b9b34116fe080b5835b8eb74e687c248f576870d77d"
+    },
+    {
+      "path": "public/art/ui/arena-cards/citadel.webp",
+      "sha256": "874b9d0a7710ac92d1f8b939f100cf1d8b88da7d5c640d07d2d92f1384ecb134"
+    },
+    {
+      "path": "public/art/ui/arena-cards/marsh.webp",
+      "sha256": "25cde3f47126ad78403b77bc0dd20aa2c7dee24fda2da4f32af1617da0c86118"
+    },
+    {
+      "path": "public/art/ui/arena-cards/skywood.webp",
+      "sha256": "42d9408c9498935c7f5069d493fe42ea968ee9f131da8c862365b72d9b882e75"
+    }
+  ]
+}

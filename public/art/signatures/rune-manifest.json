@@ -1,0 +1,44 @@
+{
+  "creator": "Mira Forge",
+  "source": "https://miraforge.itch.io/free-pixel-magic-circles",
+  "licence": "Free Pixel Magic Circles custom commercial licence v1.0; credit optional; no standalone asset redistribution",
+  "circle": "arcane_rift_floor",
+  "fps": 12,
+  "size": {
+    "w": 128,
+    "h": 64,
+    "sheet": "128x64/arcane_rift_floor_128x64_sheet.png",
+    "sheet_w": 2048,
+    "sheet_h": 256,
+    "animations": {
+      "charge": {
+        "row": 0,
+        "frames": 12,
+        "loop": false
+      },
+      "idle": {
+        "row": 1,
+        "frames": 16,
+        "loop": true
+      },
+      "activate": {
+        "row": 2,
+        "frames": 10,
+        "loop": false
+      },
+      "dissipate": {
+        "row": 3,
+        "frames": 10,
+        "loop": false
+      }
+    }
+  },
+  "archiveSha256": "bd3a82d72eacb0e3d60434652bd2b5ec900fd111bf3039004222aade9c4bee88",
+  "cost": 0,
+  "files": {
+    "rune-activate.png": "b30f14958a5beda97a0f221d03b4430a8e1694023d834a9efc108e0ce97e63c8",
+    "rune-charge.png": "1ef6d0468ebe7b474327ce02ce8740cda3ca3ea347fbfa068f942d22b4f3a29f",
+    "rune-dissipate.png": "27698140392cf7c09c7bafcfb8c991baae2cf4b71736e0f3780ec025ca06413d",
+    "rune-idle.png": "86b4691ef070362730abff2b2066743b9c29a1c8c50ac63bb7bab6bab6cfbae6"
+  }
+}

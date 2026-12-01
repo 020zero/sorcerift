@@ -1,0 +1,208 @@
+{
+  "status": "approved-layout-with-live-headroom-refinements",
+  "world": {
+    "width": 3840,
+    "height": 1600,
+    "gravity": 1450
+  },
+  "movement": {
+    "speed": 290,
+    "jumpSpeed": 650,
+    "maxJumps": 2
+  },
+  "platforms": [
+    {
+      "id": "W0",
+      "name": "West sanctuary",
+      "x": 128,
+      "y": 1024,
+      "width": 768,
+      "height": 32,
+      "route": "main"
+    },
+    {
+      "id": "W1",
+      "name": "West stone causeway",
+      "x": 1056,
+      "y": 1024,
+      "width": 224,
+      "height": 32,
+      "route": "main"
+    },
+    {
+      "id": "C0",
+      "name": "Central duelling island",
+      "x": 1440,
+      "y": 1024,
+      "width": 960,
+      "height": 32,
+      "route": "main"
+    },
+    {
+      "id": "E1",
+      "name": "East stone causeway",
+      "x": 2560,
+      "y": 1024,
+      "width": 224,
+      "height": 32,
+      "route": "main"
+    },
+    {
+      "id": "E0",
+      "name": "East sanctuary",
+      "x": 2944,
+      "y": 1024,
+      "width": 768,
+      "height": 32,
+      "route": "main"
+    },
+    {
+      "id": "WL",
+      "name": "West recovery island",
+      "x": 768,
+      "y": 1152,
+      "width": 768,
+      "height": 32,
+      "route": "lower"
+    },
+    {
+      "id": "CL",
+      "name": "Lower crossing",
+      "x": 1536,
+      "y": 1280,
+      "width": 768,
+      "height": 32,
+      "route": "lower"
+    },
+    {
+      "id": "EL",
+      "name": "East recovery island",
+      "x": 2304,
+      "y": 1152,
+      "width": 768,
+      "height": 32,
+      "route": "lower"
+    },
+    {
+      "id": "WR",
+      "name": "West ascent",
+      "x": 672,
+      "y": 912,
+      "width": 320,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "ER",
+      "name": "East ascent",
+      "x": 2848,
+      "y": 912,
+      "width": 320,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "WS",
+      "name": "West side island",
+      "x": 160,
+      "y": 800,
+      "width": 384,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "ES",
+      "name": "East side island",
+      "x": 3296,
+      "y": 800,
+      "width": 384,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "WG",
+      "name": "West gallery",
+      "x": 1040,
+      "y": 800,
+      "width": 352,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "EG",
+      "name": "East gallery",
+      "x": 2448,
+      "y": 800,
+      "width": 352,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "WT",
+      "name": "West watch",
+      "x": 1392,
+      "y": 672,
+      "width": 320,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "ET",
+      "name": "East watch",
+      "x": 2128,
+      "y": 672,
+      "width": 320,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "CR",
+      "name": "Crown platform",
+      "x": 1712,
+      "y": 544,
+      "width": 416,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "CA",
+      "name": "Central alcove",
+      "x": 1648,
+      "y": 896,
+      "width": 544,
+      "height": 32,
+      "route": "upper"
+    },
+    {
+      "id": "CH",
+      "name": "Central stepping island",
+      "x": 1792,
+      "y": 768,
+      "width": 256,
+      "height": 32,
+      "route": "upper"
+    }
+  ],
+  "spawns": [
+    {
+      "x": 640,
+      "y": 1024
+    },
+    {
+      "x": 3200,
+      "y": 1024
+    }
+  ],
+  "healthPack": {
+    "x": 1920,
+    "y": 1024,
+    "restore": 100,
+    "respawnMs": 25000
+  },
+  "target": {
+    "x": 2016,
+    "y": 1024
+  },
+  "minimumLandingWidth": 224,
+  "refinements": "Narrow the two ascent slabs away from spawn headroom; widen side landings to keep safe return connections. Shared across all three approved environments."
+}

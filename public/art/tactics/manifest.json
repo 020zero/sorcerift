@@ -1,0 +1,1550 @@
+{
+  "version": "0.15.1",
+  "cost": 0,
+  "assets": {
+    "skywood-bush-small": {
+      "file": "skywood-bush-small.png",
+      "width": 30,
+      "height": 30,
+      "sha256": "86dd46fefaf5c4fba760c936ec808e002ea16052cb56af7663cb06a7e38d7301",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/skywood/PNG/Objects.png",
+        "sha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": [
+        736,
+        144,
+        784,
+        176
+      ],
+      "tiles": null,
+      "trim": [
+        16,
+        1,
+        46,
+        31
+      ]
+    },
+    "skywood-bush-dense": {
+      "file": "skywood-bush-dense.png",
+      "width": 46,
+      "height": 45,
+      "sha256": "3930ac51e70c1a549bcc534c1e97976c77e532df815f3c4b96fad02f97e10fa4",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/skywood/PNG/Objects.png",
+        "sha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": [
+        672,
+        256,
+        736,
+        320
+      ],
+      "tiles": null,
+      "trim": [
+        12,
+        5,
+        58,
+        50
+      ]
+    },
+    "skywood-bush-leafy": {
+      "file": "skywood-bush-leafy.png",
+      "width": 41,
+      "height": 41,
+      "sha256": "1ade1c7e3376f7a3183fb4d17b2b638181f06986009fdf71d5c5e869cdd63e66",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/skywood/PNG/Objects.png",
+        "sha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": [
+        736,
+        256,
+        800,
+        320
+      ],
+      "tiles": null,
+      "trim": [
+        11,
+        5,
+        52,
+        46
+      ]
+    },
+    "marsh-bush-small": {
+      "file": "marsh-bush-small.png",
+      "width": 31,
+      "height": 15,
+      "sha256": "cfb39d24223e7c7b9117ca2c1c5b540f9b9b633c784d47a4fb00a87c835f92ff",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Bushes/1.png",
+        "sha256": "37d12989a2a9af73ee3ff68962d6dfc66df55e0793b781ddf8de73d00ee9ebd5",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        31,
+        15
+      ]
+    },
+    "marsh-bush-dense": {
+      "file": "marsh-bush-dense.png",
+      "width": 63,
+      "height": 28,
+      "sha256": "613eff6fc2c003b738c8100b16fdb683c691ea968be0af4779e0d5d7fe3186d6",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Bushes/5.png",
+        "sha256": "25d61e58e8221d19c37191175f0efcbec66f668662529bd39ae483777b7699bb",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        63,
+        28
+      ]
+    },
+    "marsh-bush-leafy": {
+      "file": "marsh-bush-leafy.png",
+      "width": 31,
+      "height": 26,
+      "sha256": "aa4c389a7e19dae558d2029308c5ee3def07647a1f511f9da06042bfa6fcf6c3",
+      "kind": "bush",
+      "parts": [],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Bushes/6.png",
+        "sha256": "a65978c5e477bd784726919c890afdd1465b1c77ad2d61521cb1762a087a298f",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        31,
+        26
+      ]
+    },
+    "skywood-wall": {
+      "file": "skywood-wall.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "17a1ea450c010286788f2b9b34116fe080b5835b8eb74e687c248f576870d77d",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 2,
+          "y": 0,
+          "width": 59,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "width": 61,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "width": 64,
+          "height": 24
+        },
+        {
+          "x": 2,
+          "y": 30,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 34,
+          "y": 30,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 32,
+          "width": 29,
+          "height": 6
+        },
+        {
+          "x": 33,
+          "y": 34,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 37,
+          "y": 34,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 31,
+          "y": 36,
+          "width": 12,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 38,
+          "width": 48,
+          "height": 2
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 57,
+          "y": 38,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "width": 60,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 44,
+          "width": 61,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 46,
+          "width": 63,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 48,
+          "width": 64,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "width": 63,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 52,
+          "width": 61,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 56,
+          "width": 55,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 58,
+          "width": 40,
+          "height": 2
+        },
+        {
+          "x": 44,
+          "y": 58,
+          "width": 9,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 60,
+          "width": 32,
+          "height": 2
+        },
+        {
+          "x": 33,
+          "y": 60,
+          "width": 5,
+          "height": 2
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "width": 5,
+          "height": 2
+        },
+        {
+          "x": 2,
+          "y": 62,
+          "width": 28,
+          "height": 2
+        }
+      ],
+      "source": {
+        "path": "extracted/skywood/PNG/Tileset.png",
+        "sha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": {
+        "width": 64,
+        "height": 64,
+        "cells": [
+          [
+            0,
+            0,
+            [
+              32,
+              96,
+              64,
+              128
+            ]
+          ],
+          [
+            32,
+            0,
+            [
+              96,
+              96,
+              128,
+              128
+            ]
+          ],
+          [
+            0,
+            32,
+            [
+              96,
+              96,
+              128,
+              128
+            ]
+          ],
+          [
+            32,
+            32,
+            [
+              128,
+              96,
+              160,
+              128
+            ]
+          ]
+        ]
+      },
+      "trim": [
+        0,
+        0,
+        64,
+        64
+      ]
+    },
+    "skywood-pillar": {
+      "file": "skywood-pillar.png",
+      "width": 32,
+      "height": 80,
+      "sha256": "19e93f2d03817ee806beaf851a72c40bb0a0c228fb81b358e70e499ccd1f94b0",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 2,
+          "y": 0,
+          "width": 30,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "x": 2,
+          "y": 30,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 32,
+          "width": 29,
+          "height": 6
+        },
+        {
+          "x": 0,
+          "y": 38,
+          "width": 32,
+          "height": 24
+        },
+        {
+          "x": 2,
+          "y": 62,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 1,
+          "y": 66,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 5,
+          "y": 66,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 68,
+          "width": 11,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "width": 16,
+          "height": 2
+        },
+        {
+          "x": 17,
+          "y": 70,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 25,
+          "y": 70,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 72,
+          "width": 28,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 76,
+          "width": 29,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 78,
+          "width": 31,
+          "height": 2
+        }
+      ],
+      "source": {
+        "path": "extracted/skywood/PNG/Tileset.png",
+        "sha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": {
+        "width": 32,
+        "height": 80,
+        "cells": [
+          [
+            0,
+            0,
+            [
+              32,
+              96,
+              64,
+              128
+            ]
+          ],
+          [
+            0,
+            32,
+            [
+              96,
+              96,
+              128,
+              128
+            ]
+          ],
+          [
+            0,
+            64,
+            [
+              128,
+              96,
+              160,
+              112
+            ]
+          ]
+        ]
+      },
+      "trim": [
+        0,
+        0,
+        32,
+        80
+      ]
+    },
+    "skywood-low-wall": {
+      "file": "skywood-low-wall.png",
+      "width": 64,
+      "height": 32,
+      "sha256": "0c89ca51452a97e10573a5b87b9a1c039d2c384d3cf4f351b958067d585a6d9f",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 2,
+          "y": 0,
+          "width": 59,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "width": 61,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "width": 64,
+          "height": 24
+        },
+        {
+          "x": 2,
+          "y": 30,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 34,
+          "y": 30,
+          "width": 28,
+          "height": 2
+        }
+      ],
+      "source": {
+        "path": "extracted/skywood/PNG/Tileset.png",
+        "sha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+        "url": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": {
+        "width": 64,
+        "height": 32,
+        "cells": [
+          [
+            0,
+            0,
+            [
+              32,
+              96,
+              64,
+              128
+            ]
+          ],
+          [
+            32,
+            0,
+            [
+              96,
+              96,
+              128,
+              128
+            ]
+          ]
+        ]
+      },
+      "trim": [
+        0,
+        0,
+        64,
+        32
+      ]
+    },
+    "marsh-stone": {
+      "file": "marsh-stone.png",
+      "width": 63,
+      "height": 59,
+      "sha256": "7ef09eb6bc91cad11c46addad82029368878a406c2a365f1ea88d68454de5d74",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 34,
+          "y": 0,
+          "width": 10,
+          "height": 2
+        },
+        {
+          "x": 29,
+          "y": 2,
+          "width": 18,
+          "height": 2
+        },
+        {
+          "x": 27,
+          "y": 4,
+          "width": 23,
+          "height": 2
+        },
+        {
+          "x": 25,
+          "y": 6,
+          "width": 27,
+          "height": 2
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "width": 29,
+          "height": 2
+        },
+        {
+          "x": 23,
+          "y": 10,
+          "width": 31,
+          "height": 2
+        },
+        {
+          "x": 22,
+          "y": 12,
+          "width": 32,
+          "height": 2
+        },
+        {
+          "x": 21,
+          "y": 14,
+          "width": 34,
+          "height": 4
+        },
+        {
+          "x": 20,
+          "y": 18,
+          "width": 35,
+          "height": 2
+        },
+        {
+          "x": 19,
+          "y": 20,
+          "width": 37,
+          "height": 2
+        },
+        {
+          "x": 11,
+          "y": 22,
+          "width": 45,
+          "height": 2
+        },
+        {
+          "x": 10,
+          "y": 24,
+          "width": 47,
+          "height": 2
+        },
+        {
+          "x": 9,
+          "y": 26,
+          "width": 48,
+          "height": 4
+        },
+        {
+          "x": 8,
+          "y": 30,
+          "width": 49,
+          "height": 2
+        },
+        {
+          "x": 7,
+          "y": 32,
+          "width": 50,
+          "height": 2
+        },
+        {
+          "x": 6,
+          "y": 34,
+          "width": 51,
+          "height": 4
+        },
+        {
+          "x": 5,
+          "y": 38,
+          "width": 52,
+          "height": 2
+        },
+        {
+          "x": 4,
+          "y": 40,
+          "width": 54,
+          "height": 2
+        },
+        {
+          "x": 4,
+          "y": 42,
+          "width": 57,
+          "height": 2
+        },
+        {
+          "x": 3,
+          "y": 44,
+          "width": 59,
+          "height": 2
+        },
+        {
+          "x": 2,
+          "y": 46,
+          "width": 61,
+          "height": 2
+        },
+        {
+          "x": 1,
+          "y": 48,
+          "width": 62,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 52,
+          "width": 63,
+          "height": 4
+        },
+        {
+          "x": 0,
+          "y": 56,
+          "width": 62,
+          "height": 3
+        }
+      ],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Stones/1.png",
+        "sha256": "55c96366493d90c6a942b5ef39331d5b158cd91dd7a668ea7744d153e4cda6b6",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        63,
+        59
+      ]
+    },
+    "marsh-pillar": {
+      "file": "marsh-pillar.png",
+      "width": 47,
+      "height": 57,
+      "sha256": "57e174b47b86993420f48e6d55a8c93ed8c67892870e2924067b83d1591d36d1",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 16,
+          "y": 0,
+          "width": 15,
+          "height": 2
+        },
+        {
+          "x": 12,
+          "y": 2,
+          "width": 23,
+          "height": 2
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "width": 27,
+          "height": 2
+        },
+        {
+          "x": 9,
+          "y": 6,
+          "width": 29,
+          "height": 2
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "width": 31,
+          "height": 4
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "width": 33,
+          "height": 30
+        },
+        {
+          "x": 4,
+          "y": 42,
+          "width": 39,
+          "height": 2
+        },
+        {
+          "x": 3,
+          "y": 44,
+          "width": 41,
+          "height": 6
+        },
+        {
+          "x": 1,
+          "y": 50,
+          "width": 45,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 52,
+          "width": 47,
+          "height": 5
+        }
+      ],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Stones/2.png",
+        "sha256": "65ce597a36dd9652ef2272d17b41b998e0b3912fcd94fa19b9d37c650e6913df",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        47,
+        57
+      ]
+    },
+    "marsh-log": {
+      "file": "marsh-log.png",
+      "width": 109,
+      "height": 41,
+      "sha256": "ee98120ddb980dd1429a352cea3fb6d7423614bbd5a1f719738243d4083a6e48",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 58,
+          "y": 0,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "x": 42,
+          "y": 2,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "x": 56,
+          "y": 2,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 41,
+          "y": 4,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 53,
+          "y": 4,
+          "width": 5,
+          "height": 2
+        },
+        {
+          "x": 71,
+          "y": 4,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "x": 40,
+          "y": 6,
+          "width": 3,
+          "height": 4
+        },
+        {
+          "x": 48,
+          "y": 6,
+          "width": 12,
+          "height": 2
+        },
+        {
+          "x": 61,
+          "y": 6,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 72,
+          "y": 6,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 45,
+          "y": 8,
+          "width": 18,
+          "height": 2
+        },
+        {
+          "x": 72,
+          "y": 8,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 40,
+          "y": 10,
+          "width": 26,
+          "height": 2
+        },
+        {
+          "x": 69,
+          "y": 10,
+          "width": 8,
+          "height": 2
+        },
+        {
+          "x": 39,
+          "y": 12,
+          "width": 39,
+          "height": 2
+        },
+        {
+          "x": 37,
+          "y": 14,
+          "width": 27,
+          "height": 2
+        },
+        {
+          "x": 68,
+          "y": 14,
+          "width": 11,
+          "height": 2
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 34,
+          "y": 16,
+          "width": 29,
+          "height": 2
+        },
+        {
+          "x": 72,
+          "y": 16,
+          "width": 9,
+          "height": 2
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 20,
+          "y": 18,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 32,
+          "y": 18,
+          "width": 29,
+          "height": 2
+        },
+        {
+          "x": 74,
+          "y": 18,
+          "width": 9,
+          "height": 2
+        },
+        {
+          "x": 17,
+          "y": 20,
+          "width": 7,
+          "height": 2
+        },
+        {
+          "x": 28,
+          "y": 20,
+          "width": 31,
+          "height": 2
+        },
+        {
+          "x": 75,
+          "y": 20,
+          "width": 12,
+          "height": 2
+        },
+        {
+          "x": 19,
+          "y": 22,
+          "width": 37,
+          "height": 2
+        },
+        {
+          "x": 76,
+          "y": 22,
+          "width": 20,
+          "height": 2
+        },
+        {
+          "x": 20,
+          "y": 24,
+          "width": 34,
+          "height": 2
+        },
+        {
+          "x": 75,
+          "y": 24,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 80,
+          "y": 24,
+          "width": 10,
+          "height": 2
+        },
+        {
+          "x": 94,
+          "y": 24,
+          "width": 7,
+          "height": 2
+        },
+        {
+          "x": 11,
+          "y": 26,
+          "width": 40,
+          "height": 2
+        },
+        {
+          "x": 81,
+          "y": 26,
+          "width": 10,
+          "height": 2
+        },
+        {
+          "x": 96,
+          "y": 26,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 101,
+          "y": 26,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 3,
+          "y": 28,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 9,
+          "y": 28,
+          "width": 50,
+          "height": 2
+        },
+        {
+          "x": 82,
+          "y": 28,
+          "width": 12,
+          "height": 2
+        },
+        {
+          "x": 97,
+          "y": 28,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 5,
+          "y": 30,
+          "width": 49,
+          "height": 2
+        },
+        {
+          "x": 82,
+          "y": 30,
+          "width": 13,
+          "height": 2
+        },
+        {
+          "x": 99,
+          "y": 30,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 7,
+          "y": 32,
+          "width": 10,
+          "height": 2
+        },
+        {
+          "x": 19,
+          "y": 32,
+          "width": 27,
+          "height": 2
+        },
+        {
+          "x": 79,
+          "y": 32,
+          "width": 17,
+          "height": 2
+        },
+        {
+          "x": 6,
+          "y": 34,
+          "width": 5,
+          "height": 2
+        },
+        {
+          "x": 13,
+          "y": 34,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 19,
+          "y": 34,
+          "width": 23,
+          "height": 2
+        },
+        {
+          "x": 75,
+          "y": 34,
+          "width": 22,
+          "height": 2
+        },
+        {
+          "x": 4,
+          "y": 36,
+          "width": 6,
+          "height": 2
+        },
+        {
+          "x": 13,
+          "y": 36,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "x": 18,
+          "y": 36,
+          "width": 22,
+          "height": 2
+        },
+        {
+          "x": 72,
+          "y": 36,
+          "width": 28,
+          "height": 2
+        },
+        {
+          "x": 101,
+          "y": 36,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "x": 1,
+          "y": 38,
+          "width": 7,
+          "height": 2
+        },
+        {
+          "x": 11,
+          "y": 38,
+          "width": 30,
+          "height": 2
+        },
+        {
+          "x": 69,
+          "y": 38,
+          "width": 6,
+          "height": 2
+        },
+        {
+          "x": 79,
+          "y": 38,
+          "width": 11,
+          "height": 2
+        },
+        {
+          "x": 93,
+          "y": 38,
+          "width": 15,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "width": 6,
+          "height": 1
+        },
+        {
+          "x": 11,
+          "y": 40,
+          "width": 25,
+          "height": 1
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "width": 5,
+          "height": 1
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "width": 7,
+          "height": 1
+        },
+        {
+          "x": 78,
+          "y": 40,
+          "width": 11,
+          "height": 1
+        },
+        {
+          "x": 95,
+          "y": 40,
+          "width": 14,
+          "height": 1
+        }
+      ],
+      "source": {
+        "path": "extracted/swamp/3 Objects/Ridges/3.png",
+        "sha256": "f43895e114c50651c49056ac20184ff5ae105a13df0d86592b41f5392d9a706d",
+        "url": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/"
+      },
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "standaloneRedistribution": false
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        109,
+        41
+      ]
+    },
+    "citadel-crate": {
+      "file": "citadel-crate.png",
+      "width": 39,
+      "height": 35,
+      "sha256": "f2f13f3b08cc5b90c9f162435a8335328ea692c1c514d3c7778f8a7788815016",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 34,
+          "height": 2
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "width": 39,
+          "height": 30
+        },
+        {
+          "x": 2,
+          "y": 32,
+          "width": 37,
+          "height": 2
+        },
+        {
+          "x": 5,
+          "y": 34,
+          "width": 34,
+          "height": 1
+        }
+      ],
+      "source": {
+        "path": "extracted/gothic/GothicVania-town-files/PNG/environment/props-sliced/crate.png",
+        "sha256": "9a248ca27b0fbcd9f8d40d91f8309b72dd06158b016b99e6bfbc58c223fae4de",
+        "url": "https://ansimuz.itch.io/gothicvania-town"
+      },
+      "licence": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true
+      },
+      "crop": null,
+      "tiles": null,
+      "trim": [
+        0,
+        0,
+        39,
+        35
+      ]
+    },
+    "citadel-wall": {
+      "file": "citadel-wall.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "339352713809df2802fa0313fefa8f0c2417a0c16a1757958ea9a78c1056e8a2",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      ],
+      "source": {
+        "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/wall-b.png",
+        "sha256": "2775c2ae208b1a7999b76a3e4c3a384c23250415ff7afbb7ba172e0e8179c662",
+        "url": "https://ansimuz.itch.io/gothicvania-town"
+      },
+      "licence": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true
+      },
+      "crop": null,
+      "tiles": {
+        "width": 32,
+        "height": 32,
+        "cells": [
+          [
+            0,
+            0,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ],
+          [
+            16,
+            0,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ],
+          [
+            0,
+            16,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ],
+          [
+            16,
+            16,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ]
+        ]
+      },
+      "trim": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    "citadel-pillar": {
+      "file": "citadel-pillar.png",
+      "width": 16,
+      "height": 40,
+      "sha256": "1046f089e9dbd22a78000c67846ed934c040bdb1f97cea222ada57093ba7e8ef",
+      "kind": "cover",
+      "parts": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 40
+        }
+      ],
+      "source": {
+        "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/wall-b.png",
+        "sha256": "2775c2ae208b1a7999b76a3e4c3a384c23250415ff7afbb7ba172e0e8179c662",
+        "url": "https://ansimuz.itch.io/gothicvania-town"
+      },
+      "licence": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true
+      },
+      "crop": null,
+      "tiles": {
+        "width": 16,
+        "height": 40,
+        "cells": [
+          [
+            0,
+            0,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ],
+          [
+            0,
+            16,
+            [
+              0,
+              0,
+              16,
+              16
+            ]
+          ],
+          [
+            0,
+            32,
+            [
+              0,
+              0,
+              16,
+              8
+            ]
+          ]
+        ]
+      },
+      "trim": [
+        0,
+        0,
+        16,
+        40
+      ]
+    }
+  }
+}

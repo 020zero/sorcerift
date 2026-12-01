@@ -1,0 +1,32 @@
+{
+  "source": "User-supplied Sorcerift Fantasy Rift Logo.png",
+  "sourceSha256": "89c53a2e25eab0656577a7b7fb75d5e5b9a96c929b20595b0b33dc2bf430e9a7",
+  "sourceBytes": 1355934,
+  "sourceSize": [
+    2172,
+    724
+  ],
+  "licence": "User supplied and explicitly authorized for Sorcerift integration; no third-party licence inferred",
+  "derivation": "Lossless full-size WebP with identical visible source pixels; uniformly resized derivatives; the favicon isolates the actual crystal pixels with a transparent silhouette mask. No generated or redrawn artwork.",
+  "files": [
+    {
+      "file": "sorcerift-full.webp",
+      "width": 2172,
+      "height": 724,
+      "bytes": 990760
+    },
+    {
+      "file": "sorcerift.webp",
+      "width": 1296,
+      "height": 432,
+      "bytes": 396154
+    },
+    {
+      "file": "sorcerift-small.webp",
+      "width": 648,
+      "height": 216,
+      "bytes": 115700
+    }
+  ],
+  "technical_checks_passed": true
+}

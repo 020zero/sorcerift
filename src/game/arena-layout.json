@@ -1,0 +1,1252 @@
+{
+  "status": "Phase 10 map-aware connected arenas",
+  "world": {
+    "width": 4608,
+    "height": 1792,
+    "gravity": 1450
+  },
+  "movement": {
+    "speed": 290,
+    "jumpSpeed": 650,
+    "maxJumps": 2
+  },
+  "platforms": [
+    {
+      "id": "W0",
+      "name": "W0",
+      "x": 128,
+      "y": 1120,
+      "width": 896,
+      "height": 96,
+      "route": "main",
+      "material": "stone",
+      "kind": "island"
+    },
+    {
+      "id": "WB",
+      "name": "WB",
+      "x": 1152,
+      "y": 1120,
+      "width": 384,
+      "height": 32,
+      "route": "main",
+      "material": "stone",
+      "kind": "island"
+    },
+    {
+      "id": "C0",
+      "name": "C0",
+      "x": 1536,
+      "y": 1120,
+      "width": 1536,
+      "height": 80,
+      "route": "main",
+      "material": "stone",
+      "kind": "island"
+    },
+    {
+      "id": "EB",
+      "name": "EB",
+      "x": 3072,
+      "y": 1120,
+      "width": 384,
+      "height": 32,
+      "route": "main",
+      "material": "stone",
+      "kind": "island"
+    },
+    {
+      "id": "E0",
+      "name": "E0",
+      "x": 3584,
+      "y": 1120,
+      "width": 896,
+      "height": 96,
+      "route": "main",
+      "material": "stone",
+      "kind": "island"
+    },
+    {
+      "id": "CL",
+      "name": "CL",
+      "x": 1152,
+      "y": 1440,
+      "width": 1152,
+      "height": 64,
+      "route": "lower",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "CR",
+      "name": "CR",
+      "x": 2304,
+      "y": 1440,
+      "width": 1152,
+      "height": 64,
+      "route": "lower",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WL",
+      "name": "WL",
+      "x": 1024,
+      "y": 1280,
+      "width": 128,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "EL",
+      "name": "EL",
+      "x": 3456,
+      "y": 1280,
+      "width": 128,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WG",
+      "name": "WG",
+      "x": 384,
+      "y": 992,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WR",
+      "name": "WR",
+      "x": 576,
+      "y": 864,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WT",
+      "name": "WT",
+      "x": 384,
+      "y": 736,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WU",
+      "name": "WU",
+      "x": 960,
+      "y": 864,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WM",
+      "name": "WM",
+      "x": 1344,
+      "y": 864,
+      "width": 320,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "WS",
+      "name": "WS",
+      "x": 1664,
+      "y": 736,
+      "width": 256,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "CH",
+      "name": "CH",
+      "x": 1920,
+      "y": 608,
+      "width": 768,
+      "height": 48,
+      "route": "upper",
+      "material": "floating",
+      "kind": "ledge"
+    },
+    {
+      "id": "CM",
+      "name": "CM",
+      "x": 1920,
+      "y": 864,
+      "width": 768,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "ES",
+      "name": "ES",
+      "x": 2688,
+      "y": 736,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "EM",
+      "name": "EM",
+      "x": 2944,
+      "y": 864,
+      "width": 320,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "ER",
+      "name": "ER",
+      "x": 3264,
+      "y": 864,
+      "width": 960,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    },
+    {
+      "id": "EG",
+      "name": "EG",
+      "x": 3712,
+      "y": 992,
+      "width": 384,
+      "height": 32,
+      "route": "upper",
+      "material": "stone",
+      "kind": "ledge"
+    }
+  ],
+  "spawns": [
+    {
+      "x": 256,
+      "y": 1120,
+      "platformId": "W0"
+    },
+    {
+      "x": 4352,
+      "y": 1120,
+      "platformId": "E0"
+    },
+    {
+      "x": 800,
+      "y": 864,
+      "platformId": "WR"
+    },
+    {
+      "x": 3904,
+      "y": 864,
+      "platformId": "ER"
+    },
+    {
+      "x": 1536,
+      "y": 1440,
+      "platformId": "CL"
+    },
+    {
+      "x": 3072,
+      "y": 1440,
+      "platformId": "CR"
+    }
+  ],
+  "healthPack": {
+    "x": 2284,
+    "y": 1080,
+    "width": 40,
+    "height": 40,
+    "platformId": "C0"
+  },
+  "target": {
+    "x": 2376,
+    "y": 1060,
+    "width": 48,
+    "height": 54
+  },
+  "minimumLandingWidth": 128,
+  "refinements": "Narrow the two ascent slabs away from spawn headroom; widen side landings to keep safe return connections. Shared across all three approved environments.",
+  "maps": {
+    "skywood": {
+      "name": "Arcane Skywood",
+      "floorY": 1120,
+      "platforms": [
+        {
+          "id": "W0",
+          "name": "W0",
+          "x": 128,
+          "y": 1120,
+          "width": 896,
+          "height": 96,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "WB",
+          "name": "WB",
+          "x": 1152,
+          "y": 1120,
+          "width": 384,
+          "height": 32,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "C0",
+          "name": "C0",
+          "x": 1536,
+          "y": 1120,
+          "width": 1536,
+          "height": 80,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "EB",
+          "name": "EB",
+          "x": 3072,
+          "y": 1120,
+          "width": 384,
+          "height": 32,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "E0",
+          "name": "E0",
+          "x": 3584,
+          "y": 1120,
+          "width": 896,
+          "height": 96,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "CL",
+          "name": "CL",
+          "x": 1152,
+          "y": 1440,
+          "width": 1152,
+          "height": 64,
+          "route": "lower",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "CR",
+          "name": "CR",
+          "x": 2304,
+          "y": 1440,
+          "width": 1152,
+          "height": 64,
+          "route": "lower",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WL",
+          "name": "WL",
+          "x": 1024,
+          "y": 1280,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EL",
+          "name": "EL",
+          "x": 3456,
+          "y": 1280,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WG",
+          "name": "WG",
+          "x": 384,
+          "y": 992,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WR",
+          "name": "WR",
+          "x": 576,
+          "y": 864,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WT",
+          "name": "WT",
+          "x": 384,
+          "y": 736,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WU",
+          "name": "WU",
+          "x": 960,
+          "y": 864,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WM",
+          "name": "WM",
+          "x": 1344,
+          "y": 864,
+          "width": 320,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WS",
+          "name": "WS",
+          "x": 1664,
+          "y": 736,
+          "width": 256,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "CH",
+          "name": "CH",
+          "x": 1920,
+          "y": 608,
+          "width": 768,
+          "height": 48,
+          "route": "upper",
+          "material": "floating",
+          "kind": "ledge"
+        },
+        {
+          "id": "CM",
+          "name": "CM",
+          "x": 1920,
+          "y": 864,
+          "width": 768,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "ES",
+          "name": "ES",
+          "x": 2688,
+          "y": 736,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EM",
+          "name": "EM",
+          "x": 2944,
+          "y": 864,
+          "width": 320,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "ER",
+          "name": "ER",
+          "x": 3264,
+          "y": 864,
+          "width": 960,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EG",
+          "name": "EG",
+          "x": 3712,
+          "y": 992,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        }
+      ],
+      "spawns": [
+        {
+          "x": 256,
+          "y": 1120,
+          "platformId": "W0"
+        },
+        {
+          "x": 4352,
+          "y": 1120,
+          "platformId": "E0"
+        },
+        {
+          "x": 800,
+          "y": 864,
+          "platformId": "WR"
+        },
+        {
+          "x": 3904,
+          "y": 864,
+          "platformId": "ER"
+        },
+        {
+          "x": 1536,
+          "y": 1440,
+          "platformId": "CL"
+        },
+        {
+          "x": 3072,
+          "y": 1440,
+          "platformId": "CR"
+        }
+      ],
+      "pickups": [
+        {
+          "x": 2284,
+          "y": 1080,
+          "width": 40,
+          "height": 40,
+          "platformId": "C0"
+        },
+        {
+          "x": 1100,
+          "y": 824,
+          "width": 40,
+          "height": 40,
+          "platformId": "WU"
+        },
+        {
+          "x": 2796,
+          "y": 1400,
+          "width": 40,
+          "height": 40,
+          "platformId": "CR"
+        }
+      ],
+      "landmarks": [
+        {
+          "kind": "tower",
+          "x": 400,
+          "y": 1120,
+          "width": 544,
+          "height": 512,
+          "name": "Collapsed watchtower"
+        },
+        {
+          "kind": "chapel",
+          "x": 1920,
+          "y": 608,
+          "width": 768,
+          "height": 288,
+          "name": "Floating chapel"
+        },
+        {
+          "kind": "battlement",
+          "x": 3264,
+          "y": 864,
+          "width": 960,
+          "height": 192,
+          "name": "East battlements"
+        },
+        {
+          "kind": "arcade",
+          "x": 1536,
+          "y": 1120,
+          "width": 1536,
+          "height": 320,
+          "name": "Royal undercroft"
+        }
+      ]
+    },
+    "marsh": {
+      "name": "Rune Marsh",
+      "floorY": 1248,
+      "platforms": [
+        {
+          "id": "W0",
+          "name": "W0",
+          "x": 128,
+          "y": 1184,
+          "width": 1216,
+          "height": 128,
+          "route": "main",
+          "material": "earth",
+          "kind": "island"
+        },
+        {
+          "id": "C0",
+          "name": "C0",
+          "x": 1472,
+          "y": 1248,
+          "width": 1664,
+          "height": 96,
+          "route": "main",
+          "material": "earth",
+          "kind": "island"
+        },
+        {
+          "id": "E0",
+          "name": "E0",
+          "x": 3264,
+          "y": 1184,
+          "width": 1216,
+          "height": 128,
+          "route": "main",
+          "material": "earth",
+          "kind": "island"
+        },
+        {
+          "id": "CL",
+          "name": "CL",
+          "x": 1152,
+          "y": 1568,
+          "width": 1088,
+          "height": 64,
+          "route": "lower",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "CR",
+          "name": "CR",
+          "x": 2240,
+          "y": 1568,
+          "width": 1216,
+          "height": 64,
+          "route": "lower",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "WL",
+          "name": "WL",
+          "x": 1344,
+          "y": 1408,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "EL",
+          "name": "EL",
+          "x": 3136,
+          "y": 1408,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "WG",
+          "name": "WG",
+          "x": 640,
+          "y": 1056,
+          "width": 576,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "WR",
+          "name": "WR",
+          "x": 832,
+          "y": 928,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "wood",
+          "kind": "bridge"
+        },
+        {
+          "id": "WM",
+          "name": "WM",
+          "x": 1216,
+          "y": 800,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "UB",
+          "name": "UB",
+          "x": 1728,
+          "y": 800,
+          "width": 448,
+          "height": 32,
+          "route": "upper",
+          "material": "wood",
+          "kind": "bridge"
+        },
+        {
+          "id": "SH",
+          "name": "SH",
+          "x": 2176,
+          "y": 800,
+          "width": 576,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EM",
+          "name": "EM",
+          "x": 2816,
+          "y": 800,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "ER",
+          "name": "ER",
+          "x": 3200,
+          "y": 928,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "wood",
+          "kind": "bridge"
+        },
+        {
+          "id": "EG",
+          "name": "EG",
+          "x": 3392,
+          "y": 1056,
+          "width": 576,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "CS",
+          "name": "CS",
+          "x": 1600,
+          "y": 1120,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "RS",
+          "name": "RS",
+          "x": 1984,
+          "y": 1120,
+          "width": 640,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "CE",
+          "name": "CE",
+          "x": 2624,
+          "y": 1120,
+          "width": 256,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "CB",
+          "name": "CB",
+          "x": 1856,
+          "y": 928,
+          "width": 640,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        },
+        {
+          "id": "FB",
+          "name": "FB",
+          "x": 1472,
+          "y": 672,
+          "width": 320,
+          "height": 32,
+          "route": "upper",
+          "material": "root",
+          "kind": "ledge"
+        }
+      ],
+      "spawns": [
+        {
+          "x": 256,
+          "y": 1184,
+          "platformId": "W0"
+        },
+        {
+          "x": 4352,
+          "y": 1184,
+          "platformId": "E0"
+        },
+        {
+          "x": 1056,
+          "y": 928,
+          "platformId": "WR"
+        },
+        {
+          "x": 3488,
+          "y": 928,
+          "platformId": "ER"
+        },
+        {
+          "x": 1664,
+          "y": 1568,
+          "platformId": "CL"
+        },
+        {
+          "x": 2944,
+          "y": 1568,
+          "platformId": "CR"
+        }
+      ],
+      "pickups": [
+        {
+          "x": 2284,
+          "y": 1208,
+          "width": 40,
+          "height": 40,
+          "platformId": "C0"
+        },
+        {
+          "x": 1164,
+          "y": 888,
+          "width": 40,
+          "height": 40,
+          "platformId": "WR"
+        },
+        {
+          "x": 2444,
+          "y": 1528,
+          "width": 40,
+          "height": 40,
+          "platformId": "CR"
+        }
+      ],
+      "landmarks": [
+        {
+          "kind": "ancient-tree",
+          "x": 640,
+          "y": 1184,
+          "width": 960,
+          "height": 640,
+          "name": "Elder roots"
+        },
+        {
+          "kind": "rune-stone",
+          "x": 2080,
+          "y": 1248,
+          "width": 320,
+          "height": 192,
+          "name": "Ancient rune clearing"
+        },
+        {
+          "kind": "shrine",
+          "x": 3392,
+          "y": 1184,
+          "width": 704,
+          "height": 416,
+          "name": "Moss shrine"
+        },
+        {
+          "kind": "root-tunnel",
+          "x": 1472,
+          "y": 1248,
+          "width": 1664,
+          "height": 320,
+          "name": "Root hollow"
+        }
+      ]
+    },
+    "citadel": {
+      "name": "Gothic Citadel",
+      "floorY": 1152,
+      "platforms": [
+        {
+          "id": "W0",
+          "name": "W0",
+          "x": 128,
+          "y": 1152,
+          "width": 1024,
+          "height": 96,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "C0",
+          "name": "C0",
+          "x": 1280,
+          "y": 1152,
+          "width": 2048,
+          "height": 96,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "E0",
+          "name": "E0",
+          "x": 3456,
+          "y": 1152,
+          "width": 1024,
+          "height": 96,
+          "route": "main",
+          "material": "stone",
+          "kind": "island"
+        },
+        {
+          "id": "CL",
+          "name": "CL",
+          "x": 896,
+          "y": 1472,
+          "width": 1408,
+          "height": 64,
+          "route": "lower",
+          "material": "crypt",
+          "kind": "ledge"
+        },
+        {
+          "id": "CR",
+          "name": "CR",
+          "x": 2304,
+          "y": 1472,
+          "width": 1408,
+          "height": 64,
+          "route": "lower",
+          "material": "crypt",
+          "kind": "ledge"
+        },
+        {
+          "id": "WL",
+          "name": "WL",
+          "x": 1152,
+          "y": 1312,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EL",
+          "name": "EL",
+          "x": 3328,
+          "y": 1312,
+          "width": 128,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WG",
+          "name": "WG",
+          "x": 384,
+          "y": 1024,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WR",
+          "name": "WR",
+          "x": 576,
+          "y": 896,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WT",
+          "name": "WT",
+          "x": 384,
+          "y": 768,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "WB",
+          "name": "WB",
+          "x": 1088,
+          "y": 896,
+          "width": 448,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "BT",
+          "name": "BT",
+          "x": 1536,
+          "y": 896,
+          "width": 1024,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EB",
+          "name": "EB",
+          "x": 2560,
+          "y": 896,
+          "width": 640,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "RH",
+          "name": "RH",
+          "x": 2816,
+          "y": 768,
+          "width": 640,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "EG",
+          "name": "EG",
+          "x": 3712,
+          "y": 1024,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "ER",
+          "name": "ER",
+          "x": 3456,
+          "y": 896,
+          "width": 512,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "RT",
+          "name": "RT",
+          "x": 3104,
+          "y": 1024,
+          "width": 352,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "UC",
+          "name": "UC",
+          "x": 1536,
+          "y": 768,
+          "width": 384,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "CH",
+          "name": "CH",
+          "x": 1792,
+          "y": 640,
+          "width": 768,
+          "height": 48,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        },
+        {
+          "id": "UR",
+          "name": "UR",
+          "x": 2560,
+          "y": 768,
+          "width": 256,
+          "height": 32,
+          "route": "upper",
+          "material": "stone",
+          "kind": "ledge"
+        }
+      ],
+      "spawns": [
+        {
+          "x": 256,
+          "y": 1152,
+          "platformId": "W0"
+        },
+        {
+          "x": 4352,
+          "y": 1152,
+          "platformId": "E0"
+        },
+        {
+          "x": 1024,
+          "y": 896,
+          "platformId": "WR"
+        },
+        {
+          "x": 3776,
+          "y": 896,
+          "platformId": "ER"
+        },
+        {
+          "x": 1536,
+          "y": 1472,
+          "platformId": "CL"
+        },
+        {
+          "x": 3072,
+          "y": 1472,
+          "platformId": "CR"
+        }
+      ],
+      "pickups": [
+        {
+          "x": 2284,
+          "y": 1112,
+          "width": 40,
+          "height": 40,
+          "platformId": "C0"
+        },
+        {
+          "x": 876,
+          "y": 856,
+          "width": 40,
+          "height": 40,
+          "platformId": "WR"
+        },
+        {
+          "x": 2796,
+          "y": 1432,
+          "width": 40,
+          "height": 40,
+          "platformId": "CR"
+        }
+      ],
+      "landmarks": [
+        {
+          "kind": "gothic-tower",
+          "x": 384,
+          "y": 1152,
+          "width": 704,
+          "height": 576,
+          "name": "Broken west tower"
+        },
+        {
+          "kind": "cathedral",
+          "x": 2816,
+          "y": 1152,
+          "width": 1152,
+          "height": 512,
+          "name": "Cathedral hall"
+        },
+        {
+          "kind": "crypt",
+          "x": 1280,
+          "y": 1152,
+          "width": 2048,
+          "height": 320,
+          "name": "Lower crypt"
+        },
+        {
+          "kind": "battlement",
+          "x": 1536,
+          "y": 896,
+          "width": 1664,
+          "height": 192,
+          "name": "Defensive battlements"
+        }
+      ]
+    }
+  },
+  "version": 2
+}

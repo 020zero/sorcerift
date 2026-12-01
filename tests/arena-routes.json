@@ -1,0 +1,782 @@
+{
+  "status": "layout-model-only",
+  "model": "120Hz AABB approximation, 28x60 body, 290px/s, jump650px/s, gravity1450px/s²; solid side/head/top collisions. Not a Phaser playtest.",
+  "singleJumpHeight": 145.68965517241378,
+  "theoreticalDoubleJumpHeight": 291.37931034482756,
+  "platformCount": 19,
+  "minimumWidth": 224,
+  "edges": [
+    {
+      "from": "W0",
+      "to": "W1",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 876,
+      "landingTargetX": 1168,
+      "landingMargin": 98
+    },
+    {
+      "from": "W0",
+      "to": "WL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 876,
+      "landingTargetX": 1152,
+      "landingMargin": 234.16666666666447
+    },
+    {
+      "from": "W0",
+      "to": "WR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 512,
+      "landingTargetX": 832,
+      "landingMargin": 16.916666666663673
+    },
+    {
+      "from": "W1",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1260,
+      "landingTargetX": 1920,
+      "landingMargin": 23.50000000000682
+    },
+    {
+      "from": "W1",
+      "to": "WL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1224,
+      "landingTargetX": 792,
+      "landingMargin": 173.74999999999488
+    },
+    {
+      "from": "W1",
+      "to": "WR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1076,
+      "landingTargetX": 832,
+      "landingMargin": 92.83333333333144
+    },
+    {
+      "from": "C0",
+      "to": "W1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1460,
+      "landingTargetX": 1168,
+      "landingMargin": 23.50000000000682
+    },
+    {
+      "from": "C0",
+      "to": "E1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2380,
+      "landingTargetX": 2672,
+      "landingMargin": 23.499999999986358
+    },
+    {
+      "from": "C0",
+      "to": "WL",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 1680,
+      "landingTargetX": 1152,
+      "landingMargin": 219.00000000001182
+    },
+    {
+      "from": "C0",
+      "to": "EL",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 2160,
+      "landingTargetX": 2688,
+      "landingMargin": 218.99999999997635
+    },
+    {
+      "from": "C0",
+      "to": "CA",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 1460,
+      "landingTargetX": 1920,
+      "landingMargin": 112.16666666667652
+    },
+    {
+      "from": "E1",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2580,
+      "landingTargetX": 1920,
+      "landingMargin": 23.499999999986358
+    },
+    {
+      "from": "E1",
+      "to": "EL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2616,
+      "landingTargetX": 3048,
+      "landingMargin": 173.75000000001683
+    },
+    {
+      "from": "E1",
+      "to": "ER",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2764,
+      "landingTargetX": 3008,
+      "landingMargin": 92.83333333332575
+    },
+    {
+      "from": "E0",
+      "to": "E1",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 2964,
+      "landingTargetX": 2672,
+      "landingMargin": 98
+    },
+    {
+      "from": "E0",
+      "to": "EL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2964,
+      "landingTargetX": 2688,
+      "landingMargin": 234.16666666665787
+    },
+    {
+      "from": "E0",
+      "to": "ER",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3328,
+      "landingTargetX": 3008,
+      "landingMargin": 16.91666666665469
+    },
+    {
+      "from": "WL",
+      "to": "W0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 960,
+      "landingTargetX": 512,
+      "landingMargin": 54.16666666666538
+    },
+    {
+      "from": "WL",
+      "to": "W1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 960,
+      "landingTargetX": 1168,
+      "landingMargin": 54.166666666669244
+    },
+    {
+      "from": "WL",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1344,
+      "landingTargetX": 1920,
+      "landingMargin": 54.166666666669244
+    },
+    {
+      "from": "WL",
+      "to": "CL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1516,
+      "landingTargetX": 1920,
+      "landingMargin": 123.08333333333826
+    },
+    {
+      "from": "WL",
+      "to": "CA",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 1344,
+      "landingTargetX": 1920,
+      "landingMargin": -20.91666666665992
+    },
+    {
+      "from": "CL",
+      "to": "WL",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 1728,
+      "landingTargetX": 1152,
+      "landingMargin": -12.666666666660603
+    },
+    {
+      "from": "CL",
+      "to": "EL",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 2112,
+      "landingTargetX": 2688,
+      "landingMargin": -12.666666666678793
+    },
+    {
+      "from": "EL",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2496,
+      "landingTargetX": 1920,
+      "landingMargin": 54.16666666666151
+    },
+    {
+      "from": "EL",
+      "to": "E1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2496,
+      "landingTargetX": 2672,
+      "landingMargin": 54.16666666666151
+    },
+    {
+      "from": "EL",
+      "to": "E0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2880,
+      "landingTargetX": 3328,
+      "landingMargin": 54.16666666666151
+    },
+    {
+      "from": "EL",
+      "to": "CL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2324,
+      "landingTargetX": 1920,
+      "landingMargin": 123.08333333332348
+    },
+    {
+      "from": "EL",
+      "to": "CA",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 2496,
+      "landingTargetX": 1920,
+      "landingMargin": -20.916666666680158
+    },
+    {
+      "from": "WR",
+      "to": "W0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 752,
+      "landingTargetX": 512,
+      "landingMargin": 370
+    },
+    {
+      "from": "WR",
+      "to": "W1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 832,
+      "landingTargetX": 1168,
+      "landingMargin": 9.166666666668334
+    },
+    {
+      "from": "WR",
+      "to": "WS",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 692,
+      "landingTargetX": 352,
+      "landingMargin": 28.916666666663957
+    },
+    {
+      "from": "WR",
+      "to": "WG",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 972,
+      "landingTargetX": 1216,
+      "landingMargin": 92.83333333333712
+    },
+    {
+      "from": "ER",
+      "to": "E1",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3008,
+      "landingTargetX": 2672,
+      "landingMargin": 9.166666666663332
+    },
+    {
+      "from": "ER",
+      "to": "E0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3088,
+      "landingTargetX": 3328,
+      "landingMargin": 370
+    },
+    {
+      "from": "ER",
+      "to": "ES",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3148,
+      "landingTargetX": 3488,
+      "landingMargin": 28.91666666665469
+    },
+    {
+      "from": "ER",
+      "to": "EG",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2868,
+      "landingTargetX": 2624,
+      "landingMargin": 92.83333333332575
+    },
+    {
+      "from": "WS",
+      "to": "W0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 352,
+      "landingTargetX": 872,
+      "landingMargin": 219.16666666666674
+    },
+    {
+      "from": "WS",
+      "to": "WR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 524,
+      "landingTargetX": 832,
+      "landingMargin": 140.0833333333286
+    },
+    {
+      "from": "ES",
+      "to": "E0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3488,
+      "landingTargetX": 2968,
+      "landingMargin": 219.16666666666697
+    },
+    {
+      "from": "ES",
+      "to": "ER",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 3316,
+      "landingTargetX": 3008,
+      "landingMargin": 140.08333333331439
+    },
+    {
+      "from": "WG",
+      "to": "W0",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 1060,
+      "landingTargetX": 512,
+      "landingMargin": 310.1666666666606
+    },
+    {
+      "from": "WG",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1372,
+      "landingTargetX": 1920,
+      "landingMargin": 111.3333333333394
+    },
+    {
+      "from": "WG",
+      "to": "WR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1060,
+      "landingTargetX": 832,
+      "landingMargin": 146
+    },
+    {
+      "from": "WG",
+      "to": "WT",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1304,
+      "landingTargetX": 1552,
+      "landingMargin": 54.166666666669244
+    },
+    {
+      "from": "WG",
+      "to": "CA",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 1372,
+      "landingTargetX": 1920,
+      "landingMargin": -4.83333333332439
+    },
+    {
+      "from": "EG",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2468,
+      "landingTargetX": 1920,
+      "landingMargin": 111.3333333333212
+    },
+    {
+      "from": "EG",
+      "to": "E0",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 2780,
+      "landingTargetX": 3328,
+      "landingMargin": 310.16666666663605
+    },
+    {
+      "from": "EG",
+      "to": "ER",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2712,
+      "landingTargetX": 3008,
+      "landingMargin": 146
+    },
+    {
+      "from": "EG",
+      "to": "ET",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2536,
+      "landingTargetX": 2288,
+      "landingMargin": 54.16666666666151
+    },
+    {
+      "from": "EG",
+      "to": "CA",
+      "jumps": 2,
+      "secondJumpAt": 0.4,
+      "takeoffX": 2468,
+      "landingTargetX": 1920,
+      "landingMargin": -4.83333333335122
+    },
+    {
+      "from": "WT",
+      "to": "WR",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 1412,
+      "landingTargetX": 832,
+      "landingMargin": 1.0000000000113687
+    },
+    {
+      "from": "WT",
+      "to": "WG",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1412,
+      "landingTargetX": 1216,
+      "landingMargin": 162
+    },
+    {
+      "from": "WT",
+      "to": "CR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1632,
+      "landingTargetX": 1920,
+      "landingMargin": 54.166666666669244
+    },
+    {
+      "from": "WT",
+      "to": "CH",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1692,
+      "landingTargetX": 1920,
+      "landingMargin": 28.583333333337805
+    },
+    {
+      "from": "ET",
+      "to": "ER",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 2428,
+      "landingTargetX": 3008,
+      "landingMargin": 0.9999999999727152
+    },
+    {
+      "from": "ET",
+      "to": "EG",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2368,
+      "landingTargetX": 2624,
+      "landingMargin": 162
+    },
+    {
+      "from": "ET",
+      "to": "CR",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2208,
+      "landingTargetX": 1920,
+      "landingMargin": 54.16666666666151
+    },
+    {
+      "from": "ET",
+      "to": "CH",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2148,
+      "landingTargetX": 1920,
+      "landingMargin": 28.583333333328483
+    },
+    {
+      "from": "CR",
+      "to": "WG",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 1732,
+      "landingTargetX": 1216,
+      "landingMargin": 83.41666666668038
+    },
+    {
+      "from": "CR",
+      "to": "EG",
+      "jumps": 2,
+      "secondJumpAt": 0.22,
+      "takeoffX": 2108,
+      "landingTargetX": 2624,
+      "landingMargin": 83.41666666663923
+    },
+    {
+      "from": "CR",
+      "to": "WT",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1732,
+      "landingTargetX": 1552,
+      "landingMargin": 146
+    },
+    {
+      "from": "CR",
+      "to": "ET",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2024,
+      "landingTargetX": 2288,
+      "landingMargin": 146
+    },
+    {
+      "from": "CA",
+      "to": "C0",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2056,
+      "landingTargetX": 2376,
+      "landingMargin": 61.750000000016826
+    },
+    {
+      "from": "CA",
+      "to": "WL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1668,
+      "landingTargetX": 1152,
+      "landingMargin": 160.9166666666763
+    },
+    {
+      "from": "CA",
+      "to": "EL",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2172,
+      "landingTargetX": 2688,
+      "landingMargin": 160.91666666664742
+    },
+    {
+      "from": "CA",
+      "to": "CH",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1668,
+      "landingTargetX": 1920,
+      "landingMargin": 33.583333333338715
+    },
+    {
+      "from": "CH",
+      "to": "WT",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1812,
+      "landingTargetX": 1552,
+      "landingMargin": 45.500000000005
+    },
+    {
+      "from": "CH",
+      "to": "ET",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 2028,
+      "landingTargetX": 2288,
+      "landingMargin": 45.499999999991815
+    },
+    {
+      "from": "CH",
+      "to": "CA",
+      "jumps": 1,
+      "secondJumpAt": null,
+      "takeoffX": 1856,
+      "landingTargetX": 2168,
+      "landingMargin": 53.749999999998636
+    }
+  ],
+  "fromWest": [
+    "W0",
+    "W1",
+    "WL",
+    "WR",
+    "C0",
+    "E1",
+    "EL",
+    "CA",
+    "ER",
+    "CL",
+    "E0",
+    "WS",
+    "WG",
+    "ES",
+    "EG",
+    "WT",
+    "ET",
+    "CR",
+    "CH"
+  ],
+  "fromEast": [
+    "E0",
+    "E1",
+    "EL",
+    "ER",
+    "C0",
+    "CL",
+    "CA",
+    "ES",
+    "EG",
+    "ET",
+    "CR",
+    "CH",
+    "WG",
+    "WT",
+    "WL",
+    "W1",
+    "W0",
+    "WR",
+    "WS"
+  ],
+  "singleJumpFromWest": [
+    "W0",
+    "WL",
+    "WR",
+    "W1",
+    "C0",
+    "CL",
+    "WS",
+    "WG",
+    "WT",
+    "CR",
+    "CH",
+    "ET",
+    "CA",
+    "E1",
+    "EL",
+    "ER",
+    "E0",
+    "ES",
+    "EG"
+  ],
+  "returnRoutes": [
+    {
+      "from": "W0",
+      "reached": 19
+    },
+    {
+      "from": "W1",
+      "reached": 19
+    },
+    {
+      "from": "C0",
+      "reached": 19
+    },
+    {
+      "from": "E1",
+      "reached": 19
+    },
+    {
+      "from": "E0",
+      "reached": 19
+    },
+    {
+      "from": "WL",
+      "reached": 19
+    },
+    {
+      "from": "CL",
+      "reached": 19
+    },
+    {
+      "from": "EL",
+      "reached": 19
+    },
+    {
+      "from": "WR",
+      "reached": 19
+    },
+    {
+      "from": "ER",
+      "reached": 19
+    },
+    {
+      "from": "WS",
+      "reached": 19
+    },
+    {
+      "from": "ES",
+      "reached": 19
+    },
+    {
+      "from": "WG",
+      "reached": 19
+    },
+    {
+      "from": "EG",
+      "reached": 19
+    },
+    {
+      "from": "WT",
+      "reached": 19
+    },
+    {
+      "from": "ET",
+      "reached": 19
+    },
+    {
+      "from": "CR",
+      "reached": 19
+    },
+    {
+      "from": "CA",
+      "reached": 19
+    },
+    {
+      "from": "CH",
+      "reached": 19
+    }
+  ],
+  "allPlatformsCanReturn": true
+}

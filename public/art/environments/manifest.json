@@ -1,0 +1,584 @@
+{
+  "version": "0.14.0",
+  "scope": "Used, approved game assets only; all three themes share the approved geometry.",
+  "environments": {
+    "skywood": {
+      "id": "skywood",
+      "available": true,
+      "tileSize": 32,
+      "sky": 7638179,
+      "edge": 13162369,
+      "ambient": 10804725,
+      "source": "https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/",
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "standaloneRedistribution": false
+      },
+      "cost": 0,
+      "backgrounds": [
+        {
+          "file": "Skyx32.png",
+          "factor": 0,
+          "scale": 1.6,
+          "alpha": 1
+        },
+        {
+          "file": "Clouds_x32.png",
+          "factor": 0.08,
+          "scale": 1.6,
+          "alpha": 0.8
+        },
+        {
+          "file": "Flora1x32.png",
+          "factor": 0.18,
+          "scale": 1.6,
+          "alpha": 0.6
+        },
+        {
+          "file": "Flora2x32.png",
+          "factor": 0.4,
+          "scale": 1.6,
+          "alpha": 0.68
+        }
+      ],
+      "props": [
+        {
+          "file": "tree-1.png",
+          "role": "tree",
+          "scale": 1.2,
+          "alpha": 0.8,
+          "origin": {
+            "x": 0.4375,
+            "y": 0.90625
+          }
+        },
+        {
+          "file": "tree-2.png",
+          "role": "tree",
+          "scale": 1.2,
+          "alpha": 0.8,
+          "origin": {
+            "x": 0.5208333333333334,
+            "y": 0.90625
+          }
+        },
+        {
+          "file": "crystal.png",
+          "role": "stone",
+          "scale": 0.7,
+          "alpha": 0.9,
+          "origin": {
+            "x": 0.34375,
+            "y": 0.71875
+          }
+        }
+      ],
+      "files": {
+        "preview.png": "e851a47cf1aa1a89a8c1a57a9fa8de7ab6e3a6bf1361669da1879131d1268bfa",
+        "Skyx32.png": "05fdc052b9247258c66480314afc66e29e9dbc232ced7716c00a1ffb660cc523",
+        "Clouds_x32.png": "7a70c7c29a2aa54d101ceadde98a66c240d0c8303831935202dc0764c6a52d84",
+        "Flora1x32.png": "ca3b76e7f2244e292c96cd32d9ba8f0a872bd8091febd7d793c470bede6b9066",
+        "Flora2x32.png": "be22759d5844ca753407c2a7a8f91d09027696dbd0efadc0a4a4914efaa932ac",
+        "terrain.png": "dc8fa50fb668d8872f173c42ef4f605b739065a52de02a9d703fc741c92a2694",
+        "tree-1.png": "eb15c92dd13a93785f136418052947798dc45943d9310365faa6048132315cb1",
+        "tree-2.png": "3766d789dee7e61d57d85f094a7bf1d7e88ec26a034d5ffb4a1469e85b0d1dc7",
+        "crystal.png": "a0fd27d355260d06bdf4cef9c41169f7a7afced88e881d91e57769784cd4dc4a",
+        "floating-crystal.png": "0325d3efacc5eb7376356645b743b5921c76233c84e790ce3ab553b922b17385"
+      },
+      "originals": {
+        "preview.png": {
+          "path": "extracted/skywood/PNG/Background/x32/Full_bgx32.png",
+          "sha256": "e851a47cf1aa1a89a8c1a57a9fa8de7ab6e3a6bf1361669da1879131d1268bfa"
+        },
+        "Skyx32.png": {
+          "path": "extracted/skywood/PNG/Background/x32/Skyx32.png",
+          "sha256": "05fdc052b9247258c66480314afc66e29e9dbc232ced7716c00a1ffb660cc523"
+        },
+        "Clouds_x32.png": {
+          "path": "extracted/skywood/PNG/Background/x32/Clouds_x32.png",
+          "sha256": "7a70c7c29a2aa54d101ceadde98a66c240d0c8303831935202dc0764c6a52d84"
+        },
+        "Flora1x32.png": {
+          "path": "extracted/skywood/PNG/Background/x32/Flora1x32.png",
+          "sha256": "ca3b76e7f2244e292c96cd32d9ba8f0a872bd8091febd7d793c470bede6b9066"
+        },
+        "Flora2x32.png": {
+          "path": "extracted/skywood/PNG/Background/x32/Flora2x32.png",
+          "sha256": "be22759d5844ca753407c2a7a8f91d09027696dbd0efadc0a4a4914efaa932ac"
+        },
+        "floating-crystal.png": {
+          "path": "extracted/skywood/PNG/Flying_stone.png",
+          "sha256": "0325d3efacc5eb7376356645b743b5921c76233c84e790ce3ab553b922b17385"
+        }
+      },
+      "derivations": [
+        {
+          "file": "terrain.png",
+          "frame": 0,
+          "source": "extracted/skywood/PNG/Tileset.png",
+          "sourceSha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+          "crop": [
+            192,
+            0,
+            224,
+            32
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 1,
+          "source": "extracted/skywood/PNG/Tileset.png",
+          "sourceSha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+          "crop": [
+            224,
+            0,
+            256,
+            32
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 2,
+          "source": "extracted/skywood/PNG/Tileset.png",
+          "sourceSha256": "2067323d6d493f2ca31070632a297bed14715459283078368e2f95e0ebcc7ef1",
+          "crop": [
+            256,
+            0,
+            288,
+            32
+          ]
+        },
+        {
+          "file": "tree-1.png",
+          "source": "extracted/skywood/PNG/Objects.png",
+          "sourceSha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+          "crop": [
+            512,
+            0,
+            608,
+            160
+          ]
+        },
+        {
+          "file": "tree-2.png",
+          "source": "extracted/skywood/PNG/Objects.png",
+          "sourceSha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+          "crop": [
+            448,
+            160,
+            544,
+            320
+          ]
+        },
+        {
+          "file": "crystal.png",
+          "source": "extracted/skywood/PNG/Objects.png",
+          "sourceSha256": "b7db1e6e40da7e6c425136fa27b6c29d4c9d7a96f3761e3c320a76c03b9f316c",
+          "crop": [
+            1040,
+            128,
+            1088,
+            192
+          ]
+        }
+      ],
+      "animation": {
+        "file": "floating-crystal.png",
+        "width": 160,
+        "height": 128,
+        "frames": 6,
+        "fps": 6.666666666666667,
+        "scale": 0.3
+      },
+      "animationSource": "TILED_files/aaa.tmx: Flying_stone sequence advances five 32px columns per 150ms, six complete 160x128 frames.",
+      "archiveSha256": "44abeca953cf725684da7209d38c6b0a8732941c707c66b3928baf48e620c1a0",
+      "horizonColor": 6713721
+    },
+    "marsh": {
+      "id": "marsh",
+      "available": true,
+      "tileSize": 32,
+      "sky": 3426638,
+      "edge": 12241014,
+      "ambient": 10999719,
+      "source": "https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/",
+      "licence": {
+        "name": "CraftPix Freebie Products",
+        "url": "https://craftpix.net/file-licenses/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "standaloneRedistribution": false
+      },
+      "cost": 0,
+      "backgrounds": [
+        {
+          "file": "background-1.png",
+          "factor": 0,
+          "scale": 2,
+          "alpha": 1
+        },
+        {
+          "file": "background-2.png",
+          "factor": 0.1,
+          "scale": 2,
+          "alpha": 0.7
+        },
+        {
+          "file": "background-3.png",
+          "factor": 0.22,
+          "scale": 2,
+          "alpha": 0.7
+        },
+        {
+          "file": "background-4.png",
+          "factor": 0.38,
+          "scale": 2,
+          "alpha": 0.7
+        },
+        {
+          "file": "background-5.png",
+          "factor": 0.52,
+          "scale": 2,
+          "alpha": 0.7
+        }
+      ],
+      "props": [
+        {
+          "file": "tree-1.png",
+          "role": "tree",
+          "scale": 1.2,
+          "alpha": 0.85,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "tree-2.png",
+          "role": "tree",
+          "scale": 1.3,
+          "alpha": 0.85,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "willow.png",
+          "role": "tree",
+          "scale": 1.25,
+          "alpha": 0.7,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "stone.png",
+          "role": "stone",
+          "scale": 0.7,
+          "alpha": 0.95,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "ridge.png",
+          "role": "stone",
+          "scale": 0.6,
+          "alpha": 0.9,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        }
+      ],
+      "files": {
+        "preview.png": "95943b3e061bbf42fa32528d0f0fefe92e1e1a82833e5d9d10c7d080da50c3d2",
+        "background-1.png": "04456e1578e67f43b7b4aca4aa038b87d9fd0abd94b92fb21252baf92e7592b3",
+        "background-2.png": "8f9d8e11d0aa8e5a070b21dfb80e431c1c6bc1ee2c7af42475e242b6b3b813ed",
+        "background-3.png": "703e2e607b3a89e37f7baf9281de6283d3356dc3722d4664ee4d75f50074925b",
+        "background-4.png": "807c32f51ee8eeab8e02fb759036d9bae41d5ba1c2668b7c3f83dd264124adb6",
+        "background-5.png": "1612034b5026f0021c72b41f973d7ec4e82f07a87ae1f95f0ea5a7d571db0b5e",
+        "terrain.png": "fc4e76ea3aad1f760891506d663413a8c6ce8b136458a8f62f17bcf18983bc68",
+        "tree-1.png": "5725b6931976edf2d692286200ddf0d9d5ef66208fe27039ceb6aad3d3c129f9",
+        "tree-2.png": "1d4d31a4af8dcacb43e82d9d721360dfa188283982c393bff1c422b5ab6e9428",
+        "willow.png": "7881856808a992cacd1a2e36a30222f7140cbd922454aad226c26864818a98e6",
+        "stone.png": "55c96366493d90c6a942b5ef39331d5b158cd91dd7a668ea7744d153e4cda6b6",
+        "ridge.png": "b6c26ad96473532dfcb6c3191997c745963dd47c005fc80623d14dfe06696bdc",
+        "rune.png": "49df2d6bd7a139547433000f40797a8b7c0a45efc532b43bfb5d657411e261ae"
+      },
+      "originals": {
+        "preview.png": {
+          "path": "extracted/swamp/2 Background/Background.png",
+          "sha256": "95943b3e061bbf42fa32528d0f0fefe92e1e1a82833e5d9d10c7d080da50c3d2"
+        },
+        "background-1.png": {
+          "path": "extracted/swamp/2 Background/Layers/1.png",
+          "sha256": "04456e1578e67f43b7b4aca4aa038b87d9fd0abd94b92fb21252baf92e7592b3"
+        },
+        "background-2.png": {
+          "path": "extracted/swamp/2 Background/Layers/2.png",
+          "sha256": "8f9d8e11d0aa8e5a070b21dfb80e431c1c6bc1ee2c7af42475e242b6b3b813ed"
+        },
+        "background-3.png": {
+          "path": "extracted/swamp/2 Background/Layers/3.png",
+          "sha256": "703e2e607b3a89e37f7baf9281de6283d3356dc3722d4664ee4d75f50074925b"
+        },
+        "background-4.png": {
+          "path": "extracted/swamp/2 Background/Layers/4.png",
+          "sha256": "807c32f51ee8eeab8e02fb759036d9bae41d5ba1c2668b7c3f83dd264124adb6"
+        },
+        "background-5.png": {
+          "path": "extracted/swamp/2 Background/Layers/5.png",
+          "sha256": "1612034b5026f0021c72b41f973d7ec4e82f07a87ae1f95f0ea5a7d571db0b5e"
+        },
+        "tree-1.png": {
+          "path": "extracted/swamp/3 Objects/Trees/1.png",
+          "sha256": "5725b6931976edf2d692286200ddf0d9d5ef66208fe27039ceb6aad3d3c129f9"
+        },
+        "tree-2.png": {
+          "path": "extracted/swamp/3 Objects/Trees/2.png",
+          "sha256": "1d4d31a4af8dcacb43e82d9d721360dfa188283982c393bff1c422b5ab6e9428"
+        },
+        "willow.png": {
+          "path": "extracted/swamp/3 Objects/Willows/3.png",
+          "sha256": "7881856808a992cacd1a2e36a30222f7140cbd922454aad226c26864818a98e6"
+        },
+        "stone.png": {
+          "path": "extracted/swamp/3 Objects/Stones/1.png",
+          "sha256": "55c96366493d90c6a942b5ef39331d5b158cd91dd7a668ea7744d153e4cda6b6"
+        },
+        "ridge.png": {
+          "path": "extracted/swamp/3 Objects/Ridges/4.png",
+          "sha256": "b6c26ad96473532dfcb6c3191997c745963dd47c005fc80623d14dfe06696bdc"
+        },
+        "rune.png": {
+          "path": "extracted/swamp/4 Animated objects/Rune.png",
+          "sha256": "49df2d6bd7a139547433000f40797a8b7c0a45efc532b43bfb5d657411e261ae"
+        }
+      },
+      "derivations": [
+        {
+          "file": "terrain.png",
+          "frame": 0,
+          "source": "extracted/swamp/1 Tiles/Tile_01.png",
+          "sourceSha256": "cea8cfbdb3c056e55bc6fb0ba905fe7b86d69dc498e71a9c593f60623cf63b90",
+          "crop": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 1,
+          "source": "extracted/swamp/1 Tiles/Tile_02.png",
+          "sourceSha256": "a3b02317d4d3fc64b70b8378d933c125e925939da2dd1ddae1ef7b197a2e1a3d",
+          "crop": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 2,
+          "source": "extracted/swamp/1 Tiles/Tile_03.png",
+          "sourceSha256": "19e49081427cf5d49c5e60bebfb938d6ef1d182649f813286418c95aee09a680",
+          "crop": [
+            0,
+            0,
+            32,
+            32
+          ]
+        }
+      ],
+      "animation": {
+        "file": "rune.png",
+        "width": 16,
+        "height": 16,
+        "frames": 4,
+        "fps": 6
+      },
+      "archiveSha256": "3ef1a8a957e4137263e946f2ddad185b8b142954d35b23be75e40a6e82ef728d",
+      "horizonColor": 2244151
+    },
+    "citadel": {
+      "id": "citadel",
+      "available": true,
+      "tileSize": 16,
+      "sky": 4796747,
+      "edge": 12097937,
+      "ambient": 12033752,
+      "source": "https://ansimuz.itch.io/gothicvania-town",
+      "licence": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false
+      },
+      "cost": 0,
+      "backgrounds": [
+        {
+          "file": "background.png",
+          "factor": 0,
+          "scale": 3,
+          "alpha": 1
+        },
+        {
+          "file": "middleground.png",
+          "factor": 0.22,
+          "scale": 3,
+          "alpha": 0.65
+        }
+      ],
+      "props": [
+        {
+          "file": "church.png",
+          "role": "building",
+          "scale": 1.3,
+          "alpha": 0.55,
+          "origin": {
+            "x": 0.5068119891008175,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "house.png",
+          "role": "building",
+          "scale": 1.2,
+          "alpha": 0.55,
+          "origin": {
+            "x": 0.5071428571428571,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "lamp.png",
+          "role": "lamp",
+          "scale": 1,
+          "alpha": 0.85,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "stonework.png",
+          "role": "stone",
+          "scale": 0.75,
+          "alpha": 0.85,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "pillar.png",
+          "role": "pillar",
+          "scale": 2,
+          "alpha": 0.6,
+          "origin": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        }
+      ],
+      "files": {
+        "preview.png": "68176e5ab7e5edfd89d65beb4fd45a668e3c3dc67d7a12fa288184baf31fc509",
+        "background.png": "68176e5ab7e5edfd89d65beb4fd45a668e3c3dc67d7a12fa288184baf31fc509",
+        "middleground.png": "7fb02fe87541e863e4b8148bc5d891144ab06155d8a691753ed77bdc6900fee7",
+        "terrain.png": "fda22011bb291a8b2687999065b580a54b45482456713affed26948287d98c33",
+        "church.png": "90c621c5fef44c1c8b3576a87fba9960aa9be47d207bde3f6a43aefcd0102b86",
+        "house.png": "677d4cdbe956cdb4b3b6b09f769c8b2be213230d8d1b8d2c9ba7f81d27b7aa40",
+        "lamp.png": "6551cad354b30867c377ff62e985c43a985104a80cd6d1390c68712db137e8a4",
+        "stonework.png": "e7b678fec1422c2d687d8ceaa80093e025beaa4ded9eaeb49560dcd85a7ccaf1",
+        "pillar.png": "2775c2ae208b1a7999b76a3e4c3a384c23250415ff7afbb7ba172e0e8179c662"
+      },
+      "originals": {
+        "preview.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/background.png",
+          "sha256": "68176e5ab7e5edfd89d65beb4fd45a668e3c3dc67d7a12fa288184baf31fc509"
+        },
+        "background.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/background.png",
+          "sha256": "68176e5ab7e5edfd89d65beb4fd45a668e3c3dc67d7a12fa288184baf31fc509"
+        },
+        "middleground.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/middleground.png",
+          "sha256": "7fb02fe87541e863e4b8148bc5d891144ab06155d8a691753ed77bdc6900fee7"
+        },
+        "church.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/props-sliced/chuch.png",
+          "sha256": "90c621c5fef44c1c8b3576a87fba9960aa9be47d207bde3f6a43aefcd0102b86"
+        },
+        "house.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/props-sliced/house-b.png",
+          "sha256": "677d4cdbe956cdb4b3b6b09f769c8b2be213230d8d1b8d2c9ba7f81d27b7aa40"
+        },
+        "lamp.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/props-sliced/street-lamp.png",
+          "sha256": "6551cad354b30867c377ff62e985c43a985104a80cd6d1390c68712db137e8a4"
+        },
+        "stonework.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/props-sliced/well.png",
+          "sha256": "e7b678fec1422c2d687d8ceaa80093e025beaa4ded9eaeb49560dcd85a7ccaf1"
+        },
+        "pillar.png": {
+          "path": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/wall-b.png",
+          "sha256": "2775c2ae208b1a7999b76a3e4c3a384c23250415ff7afbb7ba172e0e8179c662"
+        }
+      },
+      "derivations": [
+        {
+          "file": "terrain.png",
+          "frame": 0,
+          "source": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/ground.png",
+          "sourceSha256": "50993031f649b048f29a9e21e46825800d0cc136221a76997e713f3c5f3c6836",
+          "crop": [
+            0,
+            9,
+            16,
+            25
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 1,
+          "source": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/ground-b.png",
+          "sourceSha256": "c500a533c80f230415f3e85f6c8cdff4269138d9c8dd1b04a5d1ad4b739004c5",
+          "crop": [
+            0,
+            9,
+            16,
+            25
+          ]
+        },
+        {
+          "file": "terrain.png",
+          "frame": 2,
+          "source": "extracted/gothic/GothicVania-town-files/PNG/environment/layers/sliced-tileset/ground.png",
+          "sourceSha256": "50993031f649b048f29a9e21e46825800d0cc136221a76997e713f3c5f3c6836",
+          "crop": [
+            0,
+            9,
+            16,
+            25
+          ]
+        }
+      ],
+      "archiveSha256": "e2499e1c95b5d3e0912eb5818ce15bf840c110a50f8d325722ca60ad8e71a317",
+      "horizonColor": 3747157
+    }
+  }
+}

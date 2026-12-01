@@ -1,0 +1,40 @@
+/* Positioning shared by the active Online HUD and touch overlay. */
+.online-match button{min-height:48px}
+.online-match-top{
+ position:absolute;z-index:30;top:max(6px,env(safe-area-inset-top));
+ left:max(16px,env(safe-area-inset-left));right:max(16px,env(safe-area-inset-right));
+ display:flex;align-items:center;gap:8px;
+}
+.online-match-top>span{font-size:11px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.online-match .online-hud{
+ display:grid;grid-template-columns:240px 140px;justify-content:start;align-items:start;gap:24px;
+ top:70px;left:max(16px,env(safe-area-inset-left));right:auto;height:auto;pointer-events:none;
+}
+.online-match .online-hud .player-hud{width:100%;min-width:0}
+.online-match .online-hud .timer{position:static;transform:none;left:auto;top:auto;width:100%;min-width:0}
+.online-connection-banner,.online-respawn{
+ position:absolute;z-index:40;top:40%;left:50%;transform:translateX(-50%);
+ width:max-content;max-width:90%;padding:12px;background:#26333aee;border:1px solid #caa567;text-align:center;
+}
+.online-respawn{top:47%}
+.online-match .touch-controls{z-index:35}
+.score-controls summary{min-height:44px;cursor:pointer;align-content:center}
+@media(max-width:600px){
+ .online-match .online-hud{
+  right:max(16px,env(safe-area-inset-right));grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;
+ }
+ .online-match .online-hud .timer{min-height:64px}
+ .online-match .online-hud .eyebrow{font-size:9px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .online-match-top{left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));justify-content:flex-end}
+ .online-match-top>span{display:none}
+ .online-match .online-hud{
+  top:max(8px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));right:auto;width:320px;
+  grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:10px;
+ }
+ .online-match .online-hud .player-hud,.online-match .online-hud .timer{min-height:64px}
+ .online-match .online-hud .timer strong{font-size:22px}
+ .online-match .online-hud .health-label{font-size:19px}
+}
+

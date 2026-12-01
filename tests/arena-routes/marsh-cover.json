@@ -1,0 +1,875 @@
+{
+  "map": "marsh",
+  "platforms": 20,
+  "spawn": [
+    {
+      "point": {
+        "x": 256,
+        "y": 1184,
+        "platformId": "W0"
+      },
+      "valid": true,
+      "supported": true
+    },
+    {
+      "point": {
+        "x": 4352,
+        "y": 1184,
+        "platformId": "E0"
+      },
+      "valid": true,
+      "supported": true
+    },
+    {
+      "point": {
+        "x": 1056,
+        "y": 928,
+        "platformId": "WR"
+      },
+      "valid": true,
+      "supported": true
+    },
+    {
+      "point": {
+        "x": 3488,
+        "y": 928,
+        "platformId": "ER"
+      },
+      "valid": true,
+      "supported": true
+    },
+    {
+      "point": {
+        "x": 1664,
+        "y": 1568,
+        "platformId": "CL"
+      },
+      "valid": true,
+      "supported": true
+    },
+    {
+      "point": {
+        "x": 2944,
+        "y": 1568,
+        "platformId": "CR"
+      },
+      "valid": true,
+      "supported": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "W0",
+      "to": "WG",
+      "takeoffX": 228,
+      "landingTargetX": 665.4166666666669,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "W0",
+      "to": "WR",
+      "takeoffX": 548,
+      "landingTargetX": 855.5833333333351,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "W0",
+      "to": "CL",
+      "takeoffX": 1108,
+      "landingTargetX": 1617.4999999999975,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "W0",
+      "to": "C0",
+      "takeoffX": 1108,
+      "landingTargetX": 1501.9166666666606,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "W0",
+      "to": "CS",
+      "takeoffX": 1268,
+      "landingTargetX": 1666.7499999999939,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "C0",
+      "to": "CL",
+      "takeoffX": 1492,
+      "landingTargetX": 1196.0833333333358,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "C0",
+      "to": "W0",
+      "takeoffX": 1492,
+      "landingTargetX": 1276.91666666667,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "C0",
+      "to": "CS",
+      "takeoffX": 1492,
+      "landingTargetX": 1653.9166666666642,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "C0",
+      "to": "RS",
+      "takeoffX": 1492,
+      "landingTargetX": 2006.749999999992,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "C0",
+      "to": "EL",
+      "takeoffX": 2772,
+      "landingTargetX": 3228.750000000014,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "C0",
+      "to": "CR",
+      "takeoffX": 2852,
+      "landingTargetX": 3410.2500000000173,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "C0",
+      "to": "CE",
+      "takeoffX": 2932,
+      "landingTargetX": 2823.9166666666647,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "C0",
+      "to": "E0",
+      "takeoffX": 2932,
+      "landingTargetX": 3287.250000000011,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "E0",
+      "to": "CR",
+      "takeoffX": 3284,
+      "landingTargetX": 2990.499999999995,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "E0",
+      "to": "C0",
+      "takeoffX": 3284,
+      "landingTargetX": 3006.083333333325,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "E0",
+      "to": "CE",
+      "takeoffX": 3284,
+      "landingTargetX": 2856.249999999987,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "E0",
+      "to": "EG",
+      "takeoffX": 3284,
+      "landingTargetX": 3445.9166666666715,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "CL",
+      "to": "WL",
+      "takeoffX": 1172,
+      "landingTargetX": 1367.749999999997,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "CL",
+      "to": "CR",
+      "takeoffX": 1732,
+      "landingTargetX": 2266.083333333335,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "CR",
+      "to": "CL",
+      "takeoffX": 2260,
+      "landingTargetX": 2216.4999999999986,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CR",
+      "to": "EL",
+      "takeoffX": 2980,
+      "landingTargetX": 3161.2500000000055,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "WL",
+      "to": "CL",
+      "takeoffX": 1364,
+      "landingTargetX": 1194.833333333336,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WL",
+      "to": "C0",
+      "takeoffX": 1364,
+      "landingTargetX": 1602.9166666666665,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "WL",
+      "to": "W0",
+      "takeoffX": 1444,
+      "landingTargetX": 1258.916666666668,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "EL",
+      "to": "CR",
+      "takeoffX": 3156,
+      "landingTargetX": 2986.833333333328,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "EL",
+      "to": "C0",
+      "takeoffX": 3156,
+      "landingTargetX": 2954.249999999994,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "EL",
+      "to": "E0",
+      "takeoffX": 3156,
+      "landingTargetX": 3349.083333333336,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "WG",
+      "to": "W0",
+      "takeoffX": 660,
+      "landingTargetX": 505.3333333333325,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WG",
+      "to": "WR",
+      "takeoffX": 660,
+      "landingTargetX": 855.7500000000015,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "WG",
+      "to": "CL",
+      "takeoffX": 1140,
+      "landingTargetX": 1617.4999999999975,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WG",
+      "to": "C0",
+      "takeoffX": 1140,
+      "landingTargetX": 1495.2499999999945,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "WR",
+      "to": "W0",
+      "takeoffX": 852,
+      "landingTargetX": 561.9999999999978,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WR",
+      "to": "WM",
+      "takeoffX": 852,
+      "landingTargetX": 1241.0833333333314,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "WR",
+      "to": "C0",
+      "takeoffX": 1092,
+      "landingTargetX": 1551.1666666666595,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WR",
+      "to": "WG",
+      "takeoffX": 1172,
+      "landingTargetX": 773.2499999999999,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "WR",
+      "to": "CS",
+      "takeoffX": 1324,
+      "landingTargetX": 1645.4166666666617,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "WM",
+      "to": "WR",
+      "takeoffX": 1236,
+      "landingTargetX": 1081.3333333333358,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WM",
+      "to": "UB",
+      "takeoffX": 1236,
+      "landingTargetX": 1753.1666666666586,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "WM",
+      "to": "FB",
+      "takeoffX": 1236,
+      "landingTargetX": 1542.916666666662,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "WM",
+      "to": "SH",
+      "takeoffX": 1636,
+      "landingTargetX": 2201.4999999999977,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "UB",
+      "to": "WM",
+      "takeoffX": 1748,
+      "landingTargetX": 1704.5000000000007,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "UB",
+      "to": "SH",
+      "takeoffX": 1748,
+      "landingTargetX": 2202.333333333333,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "UB",
+      "to": "FB",
+      "takeoffX": 1828,
+      "landingTargetX": 1735.9166666666677,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "SH",
+      "to": "UB",
+      "takeoffX": 2196,
+      "landingTargetX": 2152.4999999999986,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "SH",
+      "to": "WM",
+      "takeoffX": 2196,
+      "landingTargetX": 1703.0000000000016,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "SH",
+      "to": "FB",
+      "takeoffX": 2196,
+      "landingTargetX": 1768.2500000000007,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "SH",
+      "to": "EM",
+      "takeoffX": 2356,
+      "landingTargetX": 2841.750000000015,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "SH",
+      "to": "C0",
+      "takeoffX": 2516,
+      "landingTargetX": 3012.2500000000064,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "EM",
+      "to": "CE",
+      "takeoffX": 2836,
+      "landingTargetX": 2681.4166666666642,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "EM",
+      "to": "RS",
+      "takeoffX": 2836,
+      "landingTargetX": 2599.249999999995,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "EM",
+      "to": "SH",
+      "takeoffX": 2836,
+      "landingTargetX": 2587.0833333333258,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "EM",
+      "to": "ER",
+      "takeoffX": 2836,
+      "landingTargetX": 3292.750000000014,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "ER",
+      "to": "C0",
+      "takeoffX": 3220,
+      "landingTargetX": 2992.833333333326,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "ER",
+      "to": "CE",
+      "takeoffX": 3220,
+      "landingTargetX": 2792.249999999987,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "ER",
+      "to": "EM",
+      "takeoffX": 3300,
+      "landingTargetX": 3138.0833333333285,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "ER",
+      "to": "EG",
+      "takeoffX": 3300,
+      "landingTargetX": 3785.750000000015,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "ER",
+      "to": "E0",
+      "takeoffX": 3540,
+      "landingTargetX": 4098.250000000017,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "EG",
+      "to": "CR",
+      "takeoffX": 3412,
+      "landingTargetX": 2990.499999999995,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "EG",
+      "to": "C0",
+      "takeoffX": 3412,
+      "landingTargetX": 3090.5833333333235,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "EG",
+      "to": "E0",
+      "takeoffX": 3572,
+      "landingTargetX": 4101.250000000016,
+      "jumps": 2,
+      "secondJumpAt": 0.5
+    },
+    {
+      "from": "EG",
+      "to": "ER",
+      "takeoffX": 3812,
+      "landingTargetX": 3650.0833333333285,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "CS",
+      "to": "CL",
+      "takeoffX": 1620,
+      "landingTargetX": 1196.0833333333358,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CS",
+      "to": "W0",
+      "takeoffX": 1620,
+      "landingTargetX": 1317.9166666666713,
+      "jumps": 1,
+      "secondJumpAt": -0.016666666666666666
+    },
+    {
+      "from": "CS",
+      "to": "RS",
+      "takeoffX": 1620,
+      "landingTargetX": 2006.6666666666606,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CS",
+      "to": "CB",
+      "takeoffX": 1620,
+      "landingTargetX": 1878.5833333333294,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "CS",
+      "to": "WL",
+      "takeoffX": 1780,
+      "landingTargetX": 1386.0833333333394,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "CS",
+      "to": "C0",
+      "takeoffX": 1860,
+      "landingTargetX": 1514.416666666672,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "RS",
+      "to": "CS",
+      "takeoffX": 2004,
+      "landingTargetX": 1960.5000000000007,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "RS",
+      "to": "CE",
+      "takeoffX": 2084,
+      "landingTargetX": 2649.5000000000177,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "RS",
+      "to": "C0",
+      "takeoffX": 2484,
+      "landingTargetX": 3010.83333333335,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "RS",
+      "to": "CB",
+      "takeoffX": 2604,
+      "landingTargetX": 2420.5833333333308,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "CE",
+      "to": "RS",
+      "takeoffX": 2644,
+      "landingTargetX": 2600.4999999999986,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CE",
+      "to": "CB",
+      "takeoffX": 2644,
+      "landingTargetX": 2438.583333333327,
+      "jumps": 2,
+      "secondJumpAt": 0.23333333333333334
+    },
+    {
+      "from": "CE",
+      "to": "C0",
+      "takeoffX": 2644,
+      "landingTargetX": 3011.333333333345,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CE",
+      "to": "EL",
+      "takeoffX": 2804,
+      "landingTargetX": 3217.2500000000127,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "CE",
+      "to": "CR",
+      "takeoffX": 2860,
+      "landingTargetX": 3411.9166666666715,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CB",
+      "to": "CS",
+      "takeoffX": 1876,
+      "landingTargetX": 1692.3333333333362,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "CB",
+      "to": "C0",
+      "takeoffX": 1876,
+      "landingTargetX": 1515.9166666666722,
+      "jumps": 2,
+      "secondJumpAt": 0.4
+    },
+    {
+      "from": "CB",
+      "to": "CE",
+      "takeoffX": 2116,
+      "landingTargetX": 2657.3333333333503,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "FB",
+      "to": "WM",
+      "takeoffX": 1492,
+      "landingTargetX": 1337.3333333333358,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "FB",
+      "to": "WR",
+      "takeoffX": 1492,
+      "landingTargetX": 1081.166666666673,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "FB",
+      "to": "UB",
+      "takeoffX": 1492,
+      "landingTargetX": 1922.16666666666,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    },
+    {
+      "from": "FB",
+      "to": "SH",
+      "takeoffX": 1652,
+      "landingTargetX": 2198.1666666666647,
+      "jumps": 0,
+      "secondJumpAt": -0.03333333333333333
+    }
+  ],
+  "graph": {
+    "W0": [
+      "WG",
+      "WR",
+      "CL",
+      "C0",
+      "CS"
+    ],
+    "C0": [
+      "CL",
+      "W0",
+      "CS",
+      "RS",
+      "EL",
+      "CR",
+      "CE",
+      "E0"
+    ],
+    "E0": [
+      "CR",
+      "C0",
+      "CE",
+      "EG"
+    ],
+    "CL": [
+      "WL",
+      "CR"
+    ],
+    "CR": [
+      "CL",
+      "EL"
+    ],
+    "WL": [
+      "CL",
+      "C0",
+      "W0"
+    ],
+    "EL": [
+      "CR",
+      "C0",
+      "E0"
+    ],
+    "WG": [
+      "W0",
+      "WR",
+      "CL",
+      "C0"
+    ],
+    "WR": [
+      "W0",
+      "WM",
+      "C0",
+      "WG",
+      "CS"
+    ],
+    "WM": [
+      "WR",
+      "UB",
+      "FB",
+      "SH"
+    ],
+    "UB": [
+      "WM",
+      "SH",
+      "FB"
+    ],
+    "SH": [
+      "UB",
+      "WM",
+      "FB",
+      "EM",
+      "C0"
+    ],
+    "EM": [
+      "CE",
+      "RS",
+      "SH",
+      "ER"
+    ],
+    "ER": [
+      "C0",
+      "CE",
+      "EM",
+      "EG",
+      "E0"
+    ],
+    "EG": [
+      "CR",
+      "C0",
+      "E0",
+      "ER"
+    ],
+    "CS": [
+      "CL",
+      "W0",
+      "RS",
+      "CB",
+      "WL",
+      "C0"
+    ],
+    "RS": [
+      "CS",
+      "CE",
+      "C0",
+      "CB"
+    ],
+    "CE": [
+      "RS",
+      "CB",
+      "C0",
+      "EL",
+      "CR"
+    ],
+    "CB": [
+      "CS",
+      "C0",
+      "CE"
+    ],
+    "FB": [
+      "WM",
+      "WR",
+      "UB",
+      "SH"
+    ]
+  },
+  "missing": [],
+  "pickups": [
+    {
+      "x": 2284,
+      "y": 1208,
+      "width": 40,
+      "height": 40,
+      "platformId": "C0"
+    },
+    {
+      "x": 1164,
+      "y": 888,
+      "width": 40,
+      "height": 40,
+      "platformId": "WR"
+    },
+    {
+      "x": 2444,
+      "y": 1528,
+      "width": 40,
+      "height": 40,
+      "platformId": "CR"
+    }
+  ]
+}

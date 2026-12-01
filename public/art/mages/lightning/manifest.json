@@ -1,0 +1,191 @@
+{
+  "id": "lightning",
+  "name": "Lightning",
+  "spellName": "Lightning Bolt",
+  "creator": "CraftPix",
+  "art": {
+    "width": 128,
+    "height": 128,
+    "origin": {
+      "x": 50,
+      "y": 128
+    },
+    "scale": 1
+  },
+  "castOffset": {
+    "x": 26,
+    "y": -34
+  },
+  "releaseFrame": 3,
+  "animations": {
+    "idle": {
+      "file": "Idle.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 6,
+      "fps": 6,
+      "loop": true,
+      "path": "art/mages/lightning/Idle.png",
+      "sheetFrames": 7
+    },
+    "run": {
+      "file": "Run.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 7,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/lightning/Run.png",
+      "sheetFrames": 8
+    },
+    "jump": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 2,
+      "end": 4,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/lightning/Jump.png",
+      "sheetFrames": 8
+    },
+    "fall": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 5,
+      "end": 6,
+      "fps": 8,
+      "loop": true,
+      "path": "art/mages/lightning/Jump.png",
+      "sheetFrames": 8
+    },
+    "cast": {
+      "file": "Light_ball.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 6,
+      "fps": 14,
+      "loop": false,
+      "path": "art/mages/lightning/Light_ball.png",
+      "sheetFrames": 7
+    },
+    "hurt": {
+      "file": "Hurt.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 2,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/lightning/Hurt.png",
+      "sheetFrames": 3
+    },
+    "death": {
+      "file": "Dead.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 4,
+      "fps": 10,
+      "loop": false,
+      "path": "art/mages/lightning/Dead.png",
+      "sheetFrames": 5
+    },
+    "projectile": {
+      "file": "Charge.png",
+      "width": 64,
+      "height": 64,
+      "start": 0,
+      "end": 4,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/lightning/Charge.png",
+      "sheetFrames": 9,
+      "origins": {
+        "0": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "1": {
+          "x": 0.53125,
+          "y": 0.5234375
+        },
+        "2": {
+          "x": 0.546875,
+          "y": 0.515625
+        },
+        "3": {
+          "x": 0.53125,
+          "y": 0.4921875
+        },
+        "4": {
+          "x": 0.453125,
+          "y": 0.4453125
+        }
+      }
+    },
+    "impact": {
+      "file": "Charge.png",
+      "width": 64,
+      "height": 64,
+      "start": 5,
+      "end": 8,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/lightning/Charge.png",
+      "sheetFrames": 9,
+      "origins": {
+        "5": {
+          "x": 0.4921875,
+          "y": 0.46875
+        },
+        "6": {
+          "x": 0.4921875,
+          "y": 0.484375
+        },
+        "7": {
+          "x": 0.484375,
+          "y": 0.5
+        },
+        "8": {
+          "x": 0.484375,
+          "y": 0.484375
+        }
+      }
+    }
+  },
+  "missing": [
+    "No dedicated fall sheet: descending Jump cells 5\u20136 are used.",
+    "No respawn sheet: returns to Idle."
+  ],
+  "licence": {
+    "name": "CraftPix Freebie Products licence, sections 2.1\u20132.2",
+    "url": "https://craftpix.net/file-licenses/",
+    "commercial": true,
+    "modification": true,
+    "attributionRequired": false,
+    "redistribution": "Finished games are permitted. No standalone asset resale or redistribution, and no asset export feature."
+  },
+  "sourcePage": "https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/",
+  "downloadPage": "https://free-game-assets.itch.io/free-wizard-sprite-sheets-pixel-art",
+  "pack": "Free Wizard Sprite Sheets Pixel Art",
+  "health": 100,
+  "cost": 0,
+  "body": {
+    "width": 28,
+    "height": 60
+  },
+  "files": {
+    "Idle.png": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+    "Run.png": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+    "Jump.png": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+    "Light_ball.png": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+    "Hurt.png": "04b6e1f6f08986077bbad194101b7133222e688ad9defe2c847deab0d045b8de",
+    "Dead.png": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+    "Charge.png": "0785d039e92ad1004c48aee98ae04aea8199f71abf46c4ccd021ea6b6af9b134"
+  }
+}

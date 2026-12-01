@@ -1,0 +1,203 @@
+{
+  "id": "fire",
+  "name": "Fire",
+  "spellName": "Fireball",
+  "creator": "CraftPix",
+  "art": {
+    "width": 128,
+    "height": 128,
+    "origin": {
+      "x": 50,
+      "y": 128
+    },
+    "scale": 1
+  },
+  "castOffset": {
+    "x": 39,
+    "y": -33
+  },
+  "releaseFrame": 5,
+  "animations": {
+    "idle": {
+      "file": "Idle.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 6,
+      "fps": 6,
+      "loop": true,
+      "path": "art/mages/fire/Idle.png",
+      "sheetFrames": 7
+    },
+    "run": {
+      "file": "Run.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 7,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/fire/Run.png",
+      "sheetFrames": 8
+    },
+    "jump": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 2,
+      "end": 4,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/fire/Jump.png",
+      "sheetFrames": 9
+    },
+    "fall": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 5,
+      "end": 6,
+      "fps": 8,
+      "loop": true,
+      "path": "art/mages/fire/Jump.png",
+      "sheetFrames": 9
+    },
+    "cast": {
+      "file": "Fireball.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 7,
+      "fps": 16,
+      "loop": false,
+      "path": "art/mages/fire/Fireball.png",
+      "sheetFrames": 8
+    },
+    "hurt": {
+      "file": "Hurt.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 2,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/fire/Hurt.png",
+      "sheetFrames": 3
+    },
+    "death": {
+      "file": "Dead.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 5,
+      "fps": 10,
+      "loop": false,
+      "path": "art/mages/fire/Dead.png",
+      "sheetFrames": 6
+    },
+    "projectile": {
+      "file": "Charge.png",
+      "width": 64,
+      "height": 64,
+      "start": 0,
+      "end": 4,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/fire/Charge.png",
+      "sheetFrames": 12,
+      "origins": {
+        "0": {
+          "x": 0.6328125,
+          "y": 0.453125
+        },
+        "1": {
+          "x": 0.765625,
+          "y": 0.515625
+        },
+        "2": {
+          "x": 0.75,
+          "y": 0.515625
+        },
+        "3": {
+          "x": 0.671875,
+          "y": 0.515625
+        },
+        "4": {
+          "x": 0.6484375,
+          "y": 0.515625
+        }
+      }
+    },
+    "impact": {
+      "file": "Charge.png",
+      "width": 64,
+      "height": 64,
+      "start": 5,
+      "end": 11,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/fire/Charge.png",
+      "sheetFrames": 12,
+      "origins": {
+        "5": {
+          "x": 0.78125,
+          "y": 0.515625
+        },
+        "6": {
+          "x": 0.7890625,
+          "y": 0.5078125
+        },
+        "7": {
+          "x": 0.7265625,
+          "y": 0.5078125
+        },
+        "8": {
+          "x": 0.671875,
+          "y": 0.515625
+        },
+        "9": {
+          "x": 0.53125,
+          "y": 0.359375
+        },
+        "10": {
+          "x": 0.4296875,
+          "y": 0.2578125
+        },
+        "11": {
+          "x": 0.1953125,
+          "y": 0.1953125
+        }
+      }
+    }
+  },
+  "missing": [
+    "No dedicated fall sheet: descending Jump cells 5\u20136 are used.",
+    "No respawn sheet: returns to Idle."
+  ],
+  "licence": {
+    "name": "CraftPix Freebie Products licence, sections 2.1\u20132.2",
+    "url": "https://craftpix.net/file-licenses/",
+    "commercial": true,
+    "modification": true,
+    "attributionRequired": false,
+    "redistribution": "Finished games are permitted. No standalone asset resale or redistribution, and no asset export feature."
+  },
+  "sourcePage": "https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/",
+  "downloadPage": "https://free-game-assets.itch.io/free-wizard-sprite-sheets-pixel-art",
+  "pack": "Free Wizard Sprite Sheets Pixel Art",
+  "health": 100,
+  "cost": 0,
+  "body": {
+    "width": 28,
+    "height": 60
+  },
+  "files": {
+    "Idle.png": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+    "Run.png": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+    "Jump.png": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+    "Fireball.png": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+    "Hurt.png": "5442b4c7cca17ddb866ec9a250e875ff7ab189a8508f216ddb8d0b079e3222df",
+    "Dead.png": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+    "Charge.png": "a61007cabe428351dda66cc99b77eed2dfb5b2597403ae27529646ee5e71a85c"
+  }
+}

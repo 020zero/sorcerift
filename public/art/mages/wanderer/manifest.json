@@ -1,0 +1,192 @@
+{
+  "id": "wanderer",
+  "name": "Wanderer",
+  "spellName": "Arcane Bolt",
+  "creator": "CraftPix",
+  "art": {
+    "width": 128,
+    "height": 128,
+    "origin": {
+      "x": 64,
+      "y": 128
+    },
+    "scale": 1
+  },
+  "castOffset": {
+    "x": 16,
+    "y": -35
+  },
+  "releaseFrame": 3,
+  "animations": {
+    "idle": {
+      "file": "Idle.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 7,
+      "fps": 6,
+      "loop": true,
+      "path": "art/mages/wanderer/Idle.png",
+      "sheetFrames": 8
+    },
+    "run": {
+      "file": "Run.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 7,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/wanderer/Run.png",
+      "sheetFrames": 8
+    },
+    "jump": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 2,
+      "end": 4,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/wanderer/Jump.png",
+      "sheetFrames": 8
+    },
+    "fall": {
+      "file": "Jump.png",
+      "width": 128,
+      "height": 128,
+      "start": 5,
+      "end": 6,
+      "fps": 8,
+      "loop": true,
+      "path": "art/mages/wanderer/Jump.png",
+      "sheetFrames": 8
+    },
+    "cast": {
+      "file": "Magic_arrow.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 5,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/wanderer/Magic_arrow.png",
+      "sheetFrames": 6
+    },
+    "hurt": {
+      "file": "Hurt.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 3,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/wanderer/Hurt.png",
+      "sheetFrames": 4
+    },
+    "death": {
+      "file": "Dead.png",
+      "width": 128,
+      "height": 128,
+      "start": 0,
+      "end": 3,
+      "fps": 10,
+      "loop": false,
+      "path": "art/mages/wanderer/Dead.png",
+      "sheetFrames": 4
+    },
+    "projectile": {
+      "file": "Charge_2.png",
+      "width": 64,
+      "height": 128,
+      "start": 1,
+      "end": 5,
+      "fps": 12,
+      "loop": true,
+      "path": "art/mages/wanderer/Charge_2.png",
+      "sheetFrames": 6,
+      "origins": {
+        "1": {
+          "x": 0.4453125,
+          "y": 0.453125
+        },
+        "2": {
+          "x": 0.5859375,
+          "y": 0.49609375
+        },
+        "3": {
+          "x": 0.546875,
+          "y": 0.49609375
+        },
+        "4": {
+          "x": 0.5546875,
+          "y": 0.49609375
+        },
+        "5": {
+          "x": 0.546875,
+          "y": 0.49609375
+        }
+      }
+    },
+    "impact": {
+      "file": "Charge_1.png",
+      "width": 64,
+      "height": 128,
+      "start": 5,
+      "end": 8,
+      "fps": 12,
+      "loop": false,
+      "path": "art/mages/wanderer/Charge_1.png",
+      "sheetFrames": 9,
+      "origins": {
+        "5": {
+          "x": 0.5234375,
+          "y": 0.5
+        },
+        "6": {
+          "x": 0.5078125,
+          "y": 0.54296875
+        },
+        "7": {
+          "x": 0.5546875,
+          "y": 0.5078125
+        },
+        "8": {
+          "x": 0.3203125,
+          "y": 0.55078125
+        }
+      }
+    }
+  },
+  "missing": [
+    "No dedicated fall sheet: descending Jump cells 5\u20136 are used.",
+    "No respawn sheet: returns to Idle."
+  ],
+  "licence": {
+    "name": "CraftPix Freebie Products licence, sections 2.1\u20132.2",
+    "url": "https://craftpix.net/file-licenses/",
+    "commercial": true,
+    "modification": true,
+    "attributionRequired": false,
+    "redistribution": "Finished games are permitted. No standalone asset resale or redistribution, and no asset export feature."
+  },
+  "sourcePage": "https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/",
+  "downloadPage": "https://free-game-assets.itch.io/free-wizard-sprite-sheets-pixel-art",
+  "pack": "Free Wizard Sprite Sheets Pixel Art",
+  "health": 100,
+  "cost": 0,
+  "body": {
+    "width": 28,
+    "height": 60
+  },
+  "files": {
+    "Idle.png": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+    "Run.png": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+    "Jump.png": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+    "Magic_arrow.png": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+    "Hurt.png": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928",
+    "Dead.png": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d",
+    "Charge_2.png": "4f433dce6ee4806dba1090e5a713205ebdc684870bddbff67affa4f0f8da6180",
+    "Charge_1.png": "8b22cb5186c7c3b4f5e0849ed6e0975c7a6373c1a426642a5ab6935570c6542d"
+  }
+}

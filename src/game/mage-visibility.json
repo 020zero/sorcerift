@@ -1,0 +1,1483 @@
+{
+  "version": "0.15.1",
+  "characters": {
+    "wanderer": {
+      "left": -59,
+      "top": -83,
+      "right": 59,
+      "bottom": 0,
+      "frames": [
+        {
+          "clip": "idle",
+          "index": 0,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -17,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 1,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -18,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 2,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -23,
+          "top": -65,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 3,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -28,
+          "top": -65,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 4,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -30,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 5,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -35,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 6,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -27,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 7,
+          "path": "art/mages/wanderer/Idle.png",
+          "sha256": "e0855ebdb5c4a8128b4593d9a302bf9850a1642ad3e3d57b23cc132ad080c77d",
+          "left": -18,
+          "top": -66,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 0,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -41,
+          "top": -61,
+          "right": 3,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 1,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -49,
+          "top": -62,
+          "right": 5,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 2,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -55,
+          "top": -60,
+          "right": 9,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 3,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -59,
+          "top": -63,
+          "right": 6,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 4,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -47,
+          "top": -63,
+          "right": 4,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 5,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -36,
+          "top": -62,
+          "right": 1,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 6,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -37,
+          "top": -60,
+          "right": 8,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 7,
+          "path": "art/mages/wanderer/Run.png",
+          "sha256": "640fb053a1ffceb3c00c5d488c5f9dc22da3fd7857d13ecac1de64f3a049a92d",
+          "left": -42,
+          "top": -61,
+          "right": 1,
+          "bottom": 0
+        },
+        {
+          "clip": "jump",
+          "index": 2,
+          "path": "art/mages/wanderer/Jump.png",
+          "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+          "left": -25,
+          "top": -53,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "jump",
+          "index": 3,
+          "path": "art/mages/wanderer/Jump.png",
+          "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+          "left": -20,
+          "top": -71,
+          "right": 21,
+          "bottom": -7
+        },
+        {
+          "clip": "jump",
+          "index": 4,
+          "path": "art/mages/wanderer/Jump.png",
+          "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+          "left": -26,
+          "top": -83,
+          "right": 23,
+          "bottom": -20
+        },
+        {
+          "clip": "fall",
+          "index": 5,
+          "path": "art/mages/wanderer/Jump.png",
+          "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+          "left": -26,
+          "top": -75,
+          "right": 40,
+          "bottom": -3
+        },
+        {
+          "clip": "fall",
+          "index": 6,
+          "path": "art/mages/wanderer/Jump.png",
+          "sha256": "97ed31d61fd90059310228b17ca1559d5a2950a0258ac000450316ac43d6c10a",
+          "left": -33,
+          "top": -57,
+          "right": 25,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 0,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -27,
+          "top": -63,
+          "right": 12,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 1,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -29,
+          "top": -63,
+          "right": 18,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 2,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -27,
+          "top": -65,
+          "right": 27,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 3,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -27,
+          "top": -65,
+          "right": 27,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 4,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -27,
+          "top": -65,
+          "right": 27,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 5,
+          "path": "art/mages/wanderer/Magic_arrow.png",
+          "sha256": "a1175a4510c73a97b917bd05f4908b171ff29b32df62114998445d36ce0f3b75",
+          "left": -27,
+          "top": -65,
+          "right": 27,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 0,
+          "path": "art/mages/wanderer/Hurt.png",
+          "sha256": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928",
+          "left": -23,
+          "top": -58,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 1,
+          "path": "art/mages/wanderer/Hurt.png",
+          "sha256": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928",
+          "left": -24,
+          "top": -58,
+          "right": 15,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 2,
+          "path": "art/mages/wanderer/Hurt.png",
+          "sha256": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928",
+          "left": -24,
+          "top": -58,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 3,
+          "path": "art/mages/wanderer/Hurt.png",
+          "sha256": "3c7570aff2934a4bd65a31e2dec0e22a59179dd4106e1e21fe03ac9020e01928",
+          "left": -23,
+          "top": -58,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 0,
+          "path": "art/mages/wanderer/Dead.png",
+          "sha256": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d",
+          "left": -31,
+          "top": -58,
+          "right": 8,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 1,
+          "path": "art/mages/wanderer/Dead.png",
+          "sha256": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d",
+          "left": -32,
+          "top": -56,
+          "right": 6,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 2,
+          "path": "art/mages/wanderer/Dead.png",
+          "sha256": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d",
+          "left": -32,
+          "top": -40,
+          "right": 26,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 3,
+          "path": "art/mages/wanderer/Dead.png",
+          "sha256": "85a85f66d0702a365a6c398d21542be4f59843b76ca343c64329c552effc2e9d",
+          "left": -32,
+          "top": -10,
+          "right": 30,
+          "bottom": 0
+        }
+      ]
+    },
+    "fire": {
+      "left": -46,
+      "top": -72,
+      "right": 46,
+      "bottom": 0,
+      "frames": [
+        {
+          "clip": "idle",
+          "index": 0,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -14,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 1,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -14,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 2,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -17,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 3,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -17,
+          "top": -66,
+          "right": 16,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 4,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -17,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 5,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -17,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 6,
+          "path": "art/mages/fire/Idle.png",
+          "sha256": "99e341c27be2a2c0f959e8ca16f343c03eda76d5f4e30001247b4b5faaffc23b",
+          "left": -14,
+          "top": -66,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 0,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -19,
+          "top": -59,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 1,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -19,
+          "top": -58,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 2,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -18,
+          "top": -61,
+          "right": 26,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 3,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -17,
+          "top": -64,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 4,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -19,
+          "top": -59,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 5,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -21,
+          "top": -58,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 6,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -21,
+          "top": -59,
+          "right": 26,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 7,
+          "path": "art/mages/fire/Run.png",
+          "sha256": "83c8a73a0c4ded9f5c2db86e564cac0d402930f95d0790b242b9e8ebaae2d8b5",
+          "left": -19,
+          "top": -60,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "jump",
+          "index": 2,
+          "path": "art/mages/fire/Jump.png",
+          "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+          "left": -25,
+          "top": -51,
+          "right": 8,
+          "bottom": 0
+        },
+        {
+          "clip": "jump",
+          "index": 3,
+          "path": "art/mages/fire/Jump.png",
+          "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+          "left": -19,
+          "top": -65,
+          "right": 22,
+          "bottom": 0
+        },
+        {
+          "clip": "jump",
+          "index": 4,
+          "path": "art/mages/fire/Jump.png",
+          "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+          "left": -30,
+          "top": -69,
+          "right": 6,
+          "bottom": -12
+        },
+        {
+          "clip": "fall",
+          "index": 5,
+          "path": "art/mages/fire/Jump.png",
+          "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+          "left": -25,
+          "top": -72,
+          "right": 11,
+          "bottom": -2
+        },
+        {
+          "clip": "fall",
+          "index": 6,
+          "path": "art/mages/fire/Jump.png",
+          "sha256": "ed4f9702376071c05a4c2df6b4fdaad254b17ceeeac40cf4c323ed2c19a316d2",
+          "left": -31,
+          "top": -61,
+          "right": 13,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 0,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -18,
+          "top": -65,
+          "right": 17,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 1,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -18,
+          "top": -65,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 2,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -21,
+          "top": -65,
+          "right": 21,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 3,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -25,
+          "top": -65,
+          "right": 21,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 4,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -24,
+          "top": -69,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 5,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -27,
+          "top": -70,
+          "right": 42,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 6,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -28,
+          "top": -67,
+          "right": 43,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 7,
+          "path": "art/mages/fire/Fireball.png",
+          "sha256": "3fdf5ed02ddab0f85002261f2358fb25e8d09e9d186081982d264132f58e55b7",
+          "left": -30,
+          "top": -69,
+          "right": 46,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 0,
+          "path": "art/mages/fire/Hurt.png",
+          "sha256": "5442b4c7cca17ddb866ec9a250e875ff7ab189a8508f216ddb8d0b079e3222df",
+          "left": -16,
+          "top": -51,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 1,
+          "path": "art/mages/fire/Hurt.png",
+          "sha256": "5442b4c7cca17ddb866ec9a250e875ff7ab189a8508f216ddb8d0b079e3222df",
+          "left": -18,
+          "top": -52,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 2,
+          "path": "art/mages/fire/Hurt.png",
+          "sha256": "5442b4c7cca17ddb866ec9a250e875ff7ab189a8508f216ddb8d0b079e3222df",
+          "left": -16,
+          "top": -51,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 0,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -22,
+          "top": -57,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 1,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -20,
+          "top": -56,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 2,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -21,
+          "top": -54,
+          "right": 14,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 3,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -19,
+          "top": -44,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 4,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -19,
+          "top": -21,
+          "right": 35,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 5,
+          "path": "art/mages/fire/Dead.png",
+          "sha256": "ad9544df30140db9a004e3d1994529e96a57d40930271936c501de75b9ea60e2",
+          "left": -19,
+          "top": -11,
+          "right": 43,
+          "bottom": 0
+        }
+      ]
+    },
+    "lightning": {
+      "left": -61,
+      "top": -82,
+      "right": 61,
+      "bottom": 0,
+      "frames": [
+        {
+          "clip": "idle",
+          "index": 0,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 1,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 2,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 3,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 4,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 5,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "idle",
+          "index": 6,
+          "path": "art/mages/lightning/Idle.png",
+          "sha256": "fa7ea8bc59a209db71d1cbfeb86804f516af1a9c2a0ac340571a525ecdef820b",
+          "left": -43,
+          "top": -82,
+          "right": 19,
+          "bottom": 0
+        },
+        {
+          "clip": "run",
+          "index": 0,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -8,
+          "top": -64,
+          "right": 30,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 1,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -17,
+          "top": -63,
+          "right": 61,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 2,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -16,
+          "top": -62,
+          "right": 46,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 3,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -25,
+          "top": -62,
+          "right": 32,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 4,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -25,
+          "top": -64,
+          "right": 31,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 5,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -12,
+          "top": -64,
+          "right": 46,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 6,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -45,
+          "top": -63,
+          "right": 33,
+          "bottom": -2
+        },
+        {
+          "clip": "run",
+          "index": 7,
+          "path": "art/mages/lightning/Run.png",
+          "sha256": "1cce241f5dd4f9dc3c42991d1fb1b3082dc9eda6894810989602c22ca0edb39f",
+          "left": -35,
+          "top": -63,
+          "right": 25,
+          "bottom": -2
+        },
+        {
+          "clip": "jump",
+          "index": 2,
+          "path": "art/mages/lightning/Jump.png",
+          "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+          "left": 0,
+          "top": -66,
+          "right": 30,
+          "bottom": -7
+        },
+        {
+          "clip": "jump",
+          "index": 3,
+          "path": "art/mages/lightning/Jump.png",
+          "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+          "left": 8,
+          "top": -71,
+          "right": 30,
+          "bottom": -10
+        },
+        {
+          "clip": "jump",
+          "index": 4,
+          "path": "art/mages/lightning/Jump.png",
+          "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+          "left": -1,
+          "top": -71,
+          "right": 34,
+          "bottom": -17
+        },
+        {
+          "clip": "fall",
+          "index": 5,
+          "path": "art/mages/lightning/Jump.png",
+          "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+          "left": 1,
+          "top": -64,
+          "right": 35,
+          "bottom": 0
+        },
+        {
+          "clip": "fall",
+          "index": 6,
+          "path": "art/mages/lightning/Jump.png",
+          "sha256": "551071b8157a43e832115ba01469c4a00eeec7939c6a93f346f240cdf20f601b",
+          "left": 1,
+          "top": -59,
+          "right": 33,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 0,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": 0,
+          "top": -63,
+          "right": 24,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 1,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": 0,
+          "top": -63,
+          "right": 23,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 2,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": -2,
+          "top": -63,
+          "right": 34,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 3,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": -4,
+          "top": -63,
+          "right": 34,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 4,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": -4,
+          "top": -63,
+          "right": 34,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 5,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": -4,
+          "top": -63,
+          "right": 34,
+          "bottom": 0
+        },
+        {
+          "clip": "cast",
+          "index": 6,
+          "path": "art/mages/lightning/Light_ball.png",
+          "sha256": "a89908f87f07dca3028e4921459b247ba513a785444ee9dc2f5e8d45856a9313",
+          "left": -3,
+          "top": -63,
+          "right": 48,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 0,
+          "path": "art/mages/lightning/Hurt.png",
+          "sha256": "04b6e1f6f08986077bbad194101b7133222e688ad9defe2c847deab0d045b8de",
+          "left": -10,
+          "top": -52,
+          "right": 22,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 1,
+          "path": "art/mages/lightning/Hurt.png",
+          "sha256": "04b6e1f6f08986077bbad194101b7133222e688ad9defe2c847deab0d045b8de",
+          "left": -10,
+          "top": -51,
+          "right": 22,
+          "bottom": 0
+        },
+        {
+          "clip": "hurt",
+          "index": 2,
+          "path": "art/mages/lightning/Hurt.png",
+          "sha256": "04b6e1f6f08986077bbad194101b7133222e688ad9defe2c847deab0d045b8de",
+          "left": -10,
+          "top": -52,
+          "right": 22,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 0,
+          "path": "art/mages/lightning/Dead.png",
+          "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+          "left": -14,
+          "top": -58,
+          "right": 18,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 1,
+          "path": "art/mages/lightning/Dead.png",
+          "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+          "left": -14,
+          "top": -56,
+          "right": 18,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 2,
+          "path": "art/mages/lightning/Dead.png",
+          "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+          "left": -13,
+          "top": -46,
+          "right": 10,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 3,
+          "path": "art/mages/lightning/Dead.png",
+          "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+          "left": -12,
+          "top": -26,
+          "right": 26,
+          "bottom": 0
+        },
+        {
+          "clip": "death",
+          "index": 4,
+          "path": "art/mages/lightning/Dead.png",
+          "sha256": "210f4f12b1bee736c4c7341384e2ec3bb77f3444b600c79a3930b3ff2cfe2d9b",
+          "left": -12,
+          "top": -10,
+          "right": 42,
+          "bottom": 0
+        }
+      ]
+    },
+    "wizard": {
+      "left": -90.0,
+      "top": -84.0,
+      "right": 90.0,
+      "bottom": 0,
+      "frames": [
+        {
+          "clip": "idle",
+          "index": 0,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "idle",
+          "index": 1,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "idle",
+          "index": 2,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "idle",
+          "index": 3,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "idle",
+          "index": 4,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "idle",
+          "index": 5,
+          "path": "art/mages/wizard/Idle.png",
+          "sha256": "e1583fa16cca3ebac9c7d560dca0eb351ff8720d0ee592ec4876ef5f704b51f1",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 21.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "run",
+          "index": 0,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -27.75,
+          "top": -57.0,
+          "right": 28.5,
+          "bottom": -0.75
+        },
+        {
+          "clip": "run",
+          "index": 1,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -24.75,
+          "top": -55.5,
+          "right": 27.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "run",
+          "index": 2,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -18.75,
+          "top": -55.5,
+          "right": 25.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "run",
+          "index": 3,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -29.25,
+          "top": -57.75,
+          "right": 24.0,
+          "bottom": -1.5
+        },
+        {
+          "clip": "run",
+          "index": 4,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -27.75,
+          "top": -57.75,
+          "right": 28.5,
+          "bottom": -3.75
+        },
+        {
+          "clip": "run",
+          "index": 5,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -23.25,
+          "top": -56.25,
+          "right": 24.0,
+          "bottom": 0.0
+        },
+        {
+          "clip": "run",
+          "index": 6,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -16.5,
+          "top": -56.25,
+          "right": 24.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "run",
+          "index": 7,
+          "path": "art/mages/wizard/Run.png",
+          "sha256": "c52d2137491cbff88333c9ad95f08b842195c53c88a6968cdf3473a5f3ed32c7",
+          "left": -27.75,
+          "top": -59.25,
+          "right": 25.5,
+          "bottom": -1.5
+        },
+        {
+          "clip": "jump",
+          "index": 0,
+          "path": "art/mages/wizard/Jump.png",
+          "sha256": "6cfb874abf3a48c1165753c1af1699c1a3a6aec8769a2109e2e2be73bb13db05",
+          "left": -36.75,
+          "top": -66.0,
+          "right": 12.75,
+          "bottom": -1.5
+        },
+        {
+          "clip": "jump",
+          "index": 1,
+          "path": "art/mages/wizard/Jump.png",
+          "sha256": "6cfb874abf3a48c1165753c1af1699c1a3a6aec8769a2109e2e2be73bb13db05",
+          "left": -36.75,
+          "top": -66.75,
+          "right": 12.75,
+          "bottom": -1.5
+        },
+        {
+          "clip": "fall",
+          "index": 0,
+          "path": "art/mages/wizard/Fall.png",
+          "sha256": "5ce34300614e3f8593fc852938e300cfa1f5924236732fffa259a22ad09f3298",
+          "left": -31.5,
+          "top": -84.0,
+          "right": 12.75,
+          "bottom": -9.0
+        },
+        {
+          "clip": "fall",
+          "index": 1,
+          "path": "art/mages/wizard/Fall.png",
+          "sha256": "5ce34300614e3f8593fc852938e300cfa1f5924236732fffa259a22ad09f3298",
+          "left": -31.5,
+          "top": -84.0,
+          "right": 12.75,
+          "bottom": -9.0
+        },
+        {
+          "clip": "cast",
+          "index": 0,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -18.0,
+          "top": -59.25,
+          "right": 43.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 1,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -18.0,
+          "top": -63.0,
+          "right": 41.25,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 2,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -24.0,
+          "top": -65.25,
+          "right": 33.0,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 3,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -15.0,
+          "top": -63.0,
+          "right": 45.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 4,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -15.0,
+          "top": -66.0,
+          "right": 57.0,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 5,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -15.0,
+          "top": -64.5,
+          "right": 82.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 6,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -15.0,
+          "top": -72.0,
+          "right": 85.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "cast",
+          "index": 7,
+          "path": "art/mages/wizard/Attack2.png",
+          "sha256": "afeba70f0a2f67d2e4f09487625e4018b6d793b10f3857d7b144a4ce59325c15",
+          "left": -15.0,
+          "top": -78.75,
+          "right": 90.0,
+          "bottom": 0.0
+        },
+        {
+          "clip": "hurt",
+          "index": 0,
+          "path": "art/mages/wizard/Hit.png",
+          "sha256": "1e7ab58a5e03cae0bd02dd3275b7c1d486d169b31715916591ce222058497038",
+          "left": -21.0,
+          "top": -64.5,
+          "right": 19.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "hurt",
+          "index": 1,
+          "path": "art/mages/wizard/Hit.png",
+          "sha256": "1e7ab58a5e03cae0bd02dd3275b7c1d486d169b31715916591ce222058497038",
+          "left": -24.0,
+          "top": -57.0,
+          "right": 32.25,
+          "bottom": 0.0
+        },
+        {
+          "clip": "hurt",
+          "index": 2,
+          "path": "art/mages/wizard/Hit.png",
+          "sha256": "1e7ab58a5e03cae0bd02dd3275b7c1d486d169b31715916591ce222058497038",
+          "left": -22.5,
+          "top": -60.0,
+          "right": 33.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "hurt",
+          "index": 3,
+          "path": "art/mages/wizard/Hit.png",
+          "sha256": "1e7ab58a5e03cae0bd02dd3275b7c1d486d169b31715916591ce222058497038",
+          "left": -31.5,
+          "top": -60.0,
+          "right": 24.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 0,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -25.5,
+          "top": -69.75,
+          "right": 23.25,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 1,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -27.0,
+          "top": -72.0,
+          "right": 27.75,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 2,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -28.5,
+          "top": -74.25,
+          "right": 34.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 3,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -30.0,
+          "top": -75.75,
+          "right": 46.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 4,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -16.5,
+          "top": -39.0,
+          "right": 49.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 5,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -16.5,
+          "top": -38.25,
+          "right": 46.5,
+          "bottom": 0.0
+        },
+        {
+          "clip": "death",
+          "index": 6,
+          "path": "art/mages/wizard/Death.png",
+          "sha256": "5c3e333da20e79999486659633c986a67b0df0d516bffebe4510748e54fbb7f9",
+          "left": -16.5,
+          "top": -39.75,
+          "right": 49.5,
+          "bottom": 0.0
+        }
+      ]
+    }
+  },
+  "maximum": {
+    "left": -90.0,
+    "top": -84.0,
+    "right": 90.0,
+    "bottom": 0
+  }
+}

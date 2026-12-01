@@ -1,0 +1,5 @@
+{
+ "extends":"./tsconfig.json",
+ "compilerOptions":{"lib":["ES2022"],"types":["@cloudflare/workers-types"],"noUnusedLocals":true,"noUnusedParameters":true},
+ "include":["server","src/online/simulation.ts","src/online/protocol.ts","src/online/movement.ts"]
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "direction": "Moonlit violet floating ruins, lavender foliage, warm gold borders; existing menu art is the approved style target",
+  "engine": "Phaser 3.90, nearest sampling, side-view",
+  "collision": "Artwork only: selected arena-layout.json surfaces and tactical cover parts are authoritative. Phase 10 uses distinct 4608 x 1792 arenas.",
+  "budget": "No asset purchases or paid API calls; built-in image tool only",
+  "files": {
+    "moon-sky": {
+      "file": "art/rift/moon-sky.webp",
+      "width": 1672,
+      "height": 941,
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1672,
+        "height": 941
+      },
+      "rootX": 835.5,
+      "sha256": "65713c35221ab54173c461d9da99ef5908dec61136662df3c8667316f3eed707",
+      "original": "archive/art/rift-theme/moon-sky.png",
+      "originalSha256": "ea4f4f3aa1c2eeea299728031ea6c590fcd11c4d303977922b1c65672d9d1364",
+      "source": "OpenAI built-in image generation/edit tool, 24 November 2026",
+      "rights": "Generated project artwork; not a third-party pack or CC0 claim",
+      "transparent": false,
+      "technical_checks_passed": true
+    },
+    "blossom-tree": {
+      "file": "art/rift/blossom-tree.webp",
+      "width": 1254,
+      "height": 1254,
+      "bounds": {
+        "x": 10,
+        "y": 137,
+        "width": 1235,
+        "height": 992
+      },
+      "rootX": 418.89911803221787,
+      "sha256": "63a9b6380a8ecf93ad8d9c32e288fe4ea22312a99157d6afaf78a68e9f04c831",
+      "original": "archive/art/rift-theme/blossom-tree.png",
+      "originalSha256": "03affb56707d07d7b6bf69b9ef1249ccd874f1fc290e7f87e1c560e073861085",
+      "source": "OpenAI built-in image generation/edit tool, 24 November 2026",
+      "rights": "Generated project artwork; not a third-party pack or CC0 claim",
+      "transparent": true,
+      "technical_checks_passed": true
+    },
+    "blossom-bush": {
+      "file": "art/rift/blossom-bush.webp",
+      "width": 1944,
+      "height": 809,
+      "bounds": {
+        "x": 132,
+        "y": 141,
+        "width": 1670,
+        "height": 527
+      },
+      "rootX": 1022.3325144204204,
+      "sha256": "647d6e04cde995808db7eb4d757c02a5ae9391c122da1f13dbc8d5334fb6d5c9",
+      "original": "archive/art/rift-theme/blossom-bush.png",
+      "originalSha256": "7e3845537a7b89ea5858f57b580f1958dc209b937a30d858f8b43ded976615d8",
+      "source": "OpenAI built-in image generation/edit tool, 24 November 2026",
+      "rights": "Generated project artwork; not a third-party pack or CC0 claim",
+      "transparent": true,
+      "technical_checks_passed": true
+    },
+    "island": {
+      "file": "art/ui/mage-island.webp",
+      "width": 1983,
+      "height": 793,
+      "surfaceY": 238,
+      "sha256": "300faf0b67d5ca91f1654f19a5a2cc6da48e778428b5b78923258be67a29860e",
+      "source": "Existing SORCERIFT Mages-screen generated platform, reused byte-identically",
+      "rights": "See ASSETS.md: Mages-screen floating platform",
+      "transparent": true,
+      "technical_checks_passed": true
+    }
+  }
+}
