@@ -18,7 +18,12 @@ export function RiftDialog({label,children,className='',onCancel}:{
  },[]);
  return <dialog ref={ref} aria-label={label} className={'rift-dialog '+className}
   onClickCapture={event=>clickSound(event.target)}
-  onCancel={event=>{event.preventDefault();onCancel?.();}}>{children}</dialog>;
+  onCancel={event=>{event.preventDefault();onCancel?.();}}
+  onClose={()=>{
+   // Browsers may close a dialog on a second Escape even when cancel is prevented.
+   if(!ref.current||ref.current.open)return;
+   if(onCancel)onCancel();else ref.current.showModal();
+  }}>{children}</dialog>;
 }
 
 export function MatchScore({state,self,connected,rtt,sensitivity,onSensitivity,onClose,onRematch,waiting,error}:{
@@ -50,7 +55,7 @@ export function MatchScore({state,self,connected,rtt,sensitivity,onSensitivity,o
      <tbody>{rank.map(p=><tr key={p.id} className={p.id===self.id?'is-you':''}>
       <th scope="row"><span className="rift-rank">{rank.findIndex(other=>other.kills===p.kills&&other.deaths===p.deaths)+1}</span>
        <MagePortrait id={p.mage}/><span title={p.name}>{p.name}</span>{finished&&state.winnerIds.includes(p.id)&&<UIIcon name="crest"/>}</th>
-      <td>{p.kills}</td><td>{p.deaths}</td><td>{p.damageDealt??0}</td>
+      <td>{p.kills}</td><td>{p.deaths}</td><td>{Math.round(p.damageDealt??0)}</td>
      </tr>)}</tbody>
     </table>
    </div>

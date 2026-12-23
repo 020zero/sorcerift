@@ -21,7 +21,7 @@ export function parseMessage(text:string):ClientMessage|null{
   }
   if(v.type==='ready'&&exact(v,['type','ready'])&&typeof v.ready==='boolean')return v as ClientMessage;
   if(v.type==='select'&&exact(v,['type','mage'])&&(MAGE_IDS as readonly unknown[]).includes(v.mage))return v as ClientMessage;
-  if(v.type==='arena'&&exact(v,['type','map'])&&['skywood','marsh','citadel'].includes(String(v.map)))return v as ClientMessage;
+  if(v.type==='arena'&&exact(v,['type','map'])&&typeof v.map==='string'&&['skywood','marsh','citadel'].includes(v.map))return v as ClientMessage;
   if(v.type==='duration'&&exact(v,['type','seconds'])&&[90,120,180].includes(Number(v.seconds))&&typeof v.seconds==='number')return v as ClientMessage;
   if((v.type==='start'||v.type==='rematch'||v.type==='leave')&&exact(v,['type']))return v as ClientMessage;
   if(v.type==='ping'&&exact(v,['type','sent','diagnostics'])&&finite(v.sent,Number.MAX_SAFE_INTEGER)&&(v.diagnostics===undefined||typeof v.diagnostics==='boolean'))return v as ClientMessage;

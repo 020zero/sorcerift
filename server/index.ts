@@ -12,6 +12,8 @@ const bounded=(v:string|undefined,fallback:number,min:number,max:number)=>v&&Num
 const random=()=>crypto.randomUUID().replaceAll('-','');
 async function hash(value:string){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value)))).map(b=>b.toString(16).padStart(2,'0')).join('');}
 async function body(request:Request){if(!request.headers.get('Content-Type')?.startsWith('application/json'))throw new Error('JSON required');const reader=request.body?.getReader();if(!reader)throw new Error('JSON required');let text='',bytes=0;const decoder=new TextDecoder();for(;;){const r=await reader.read();if(r.done)break;bytes+=r.value.byteLength;if(bytes>1024){await reader.cancel();throw new Error('Request too large');}text+=decoder.decode(r.value,{stream:true});}const value:unknown=JSON.parse(text+decoder.decode());if(!value||typeof value!=='object'||Array.isArray(value))throw new Error('Object required');return value as Record<string,unknown>;}
+// Outlives one whole lobby + match + results cycle; every rematch renews it.
+const LISTING_MS=12*60000;
 const roomStub=(env:Env,code:string)=>env.ROOMS.get(env.ROOMS.idFromName(code));
 export default {
  async fetch(request:Request,env:Env):Promise<Response>{
@@ -40,11 +42,12 @@ export class RoomDirectory extends DurableObject<Env>{
  async save(){await this.ctx.storage.put('directory',{rooms:this.rooms,day:this.day,created:this.created});}
  async fetch(request:Request){
   if(new URL(request.url).pathname==='/retire'){const v=await request.json() as {code:string};this.rooms=this.rooms.filter(r=>r.code!==v.code);await this.save();return json({ok:true});}
+  if(new URL(request.url).pathname==='/renew'){const v=await request.json() as {code:string},entry=this.rooms.find(r=>r.code===v.code);if(entry){entry.expires=Date.now()+LISTING_MS;await this.save();}return json({ok:!!entry});}
   const now=Date.now(),ip=request.headers.get('X-Client-Hash')??'',r=this.rates.get(ip);if(r&&now-r.at<60000){if(++r.n>40)return error('Too many lobby requests. Try again shortly.',429);}else this.rates.set(ip,{at:now,n:1});
   for(const [key,v]of this.rates)if(now-v.at>60000)this.rates.delete(key);
   let value:Record<string,unknown>;try{value=await body(request);}catch{return error('Invalid lobby request');}
   if(Object.keys(value).some(k=>!['name','mage','code'].includes(k)))return error('Unknown lobby fields');
-  const name=typeof value.name==='string'?value.name.trim().replace(/[\p{C}<>]/gu,'').slice(0,20):'';
+  const name=typeof value.name==='string'?value.name.replace(/[\p{C}<>]/gu,'').trim().slice(0,20):'';
   if(!name||!(MAGE_IDS as readonly unknown[]).includes(value.mage))return error('Choose a name and Mage');
   this.rooms=this.rooms.filter(v=>v.expires>now);const path=new URL(request.url).pathname;
   if(path==='/api/join'){
@@ -60,8 +63,13 @@ export class RoomDirectory extends DurableObject<Env>{
   // Short rooms plus six simultaneous room slots keep the first release small.
   if(this.rooms.length>=6)return error('All free room slots are busy. Try shortly.',503);
   const alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let code='';do{code=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>alphabet[b%alphabet.length]).join('');}while(this.rooms.some(r=>r.code===code));
-  const privateRoom=path!=='/api/quick',entry={code,private:privateRoom,expires:now+12*60000};this.rooms.push(entry);this.created++;await this.save();await this.ctx.storage.setAlarm(now+12*60000);
-  return roomStub(this.env,code).fetch(new Request('https://room/create',{method:'POST',body:JSON.stringify({code,private:privateRoom,name,mage:value.mage})}));
+  const privateRoom=path!=='/api/quick',entry={code,private:privateRoom,expires:now+LISTING_MS};this.rooms.push(entry);this.created++;await this.save();await this.ctx.storage.setAlarm(now+LISTING_MS);
+  // A room that never opened must not hold one of the six slots.
+  const release=async()=>{this.rooms=this.rooms.filter(r=>r.code!==code);await this.save();};
+  try{
+   const opened=await roomStub(this.env,code).fetch(new Request('https://room/create',{method:'POST',body:JSON.stringify({code,private:privateRoom,name,mage:value.mage})}));
+   if(!opened.ok)await release();return opened;
+  }catch{await release();return error('Could not open a room. Try again.',503);}
  }
  async alarm(){const now=Date.now();this.rooms=this.rooms.filter(r=>r.expires>now);await this.save();if(this.rooms.length)await this.ctx.storage.setAlarm(Math.min(...this.rooms.map(r=>r.expires)));}
 }
@@ -73,6 +81,9 @@ export class ArenaRoom extends DurableObject<Env>{
  constructor(ctx:DurableObjectState,env:Env){super(ctx,env);ctx.blockConcurrencyWhile(async()=>{
   const saved=await ctx.storage.get<RoomSave>('room');if(saved){this.code=saved.code;this.privateRoom=saved.privateRoom;this.host=saved.host;this.expires=saved.expires;this.matchEnd=saved.matchEnd??Date.now()+NET.matchMs;this.game=MatchSimulation.restore(saved.game);}
   for(const ws of ctx.getWebSockets()){const a=ws.deserializeAttachment() as {id:string;packed?:boolean};if(a.packed)this.packed.add(ws);if(this.game.players.has(a.id)){this.sockets.set(a.id,ws);const p=this.game.players.get(a.id)!;p.connected=true;p.clearInput();}}
+  // A restart drops sockets without a close event. Start the normal reconnect
+  // window for those players instead of leaving them connected forever.
+  for(const p of this.game.players.values())if(p.connected&&!this.sockets.has(p.id)){p.connected=false;p.ready=false;p.disconnectedAt=Date.now();p.clearInput();}
   if(this.game.phase==='match')this.startLoop();
  });}
  async save(){await this.ctx.storage.put('room',{version:1,code:this.code,privateRoom:this.privateRoom,host:this.host,expires:this.expires,matchEnd:this.matchEnd,game:this.game.save()} satisfies RoomSave);}
@@ -111,9 +122,10 @@ export class ArenaRoom extends DurableObject<Env>{
   const message=typeof data==='string'?parseMessage(data):null;if(!message){this.send(ws,{type:'error',error:'Invalid message'});if(++r.bad>=4){ws.close(4002,'Invalid messages');this.disconnect(ws);}return;}
   p.lastSeen=now;
   if(message.type==='ping'){if(message.diagnostics)this.diagUntil=now+15000;this.send(ws,{type:'pong',sent:message.sent,server:now,...(message.diagnostics?{timing:this.timingView()}:{})});return;}
-  if(message.type==='input'){if(!this.game.input(id,message.input))this.send(ws,{type:'error',error:'Input rejected'});return;}
+  // Inputs already in flight when a match ends are stale, not a player error.
+  if(message.type==='input'){if(this.game.phase==='match'&&!this.game.input(id,message.input))this.send(ws,{type:'error',error:'Input rejected'});return;}
   if(message.type==='leave'){ws.close(1000,'Left room');this.sockets.delete(id);this.game.players.delete(id);this.reassignHost();await this.save();this.broadcast();return;}
-  if(message.type==='rematch'){if(id!==this.host||!this.game.returnToLobby()){this.send(ws,{type:'error',error:'Only the host can reopen finished results'});return;}this.matchEnd=0;this.expires=now+NET.lobbyMs;await this.save();await this.ctx.storage.setAlarm(now+15000);this.broadcast();return;}
+  if(message.type==='rematch'){if(id!==this.host||!this.game.returnToLobby()){this.send(ws,{type:'error',error:'Only the host can reopen finished results'});return;}this.matchEnd=0;this.expires=now+NET.lobbyMs;this.ctx.waitUntil(this.renewListing());await this.save();await this.ctx.storage.setAlarm(now+15000);this.broadcast();return;}
   if(this.game.phase!=='lobby'){this.send(ws,{type:'error',error:'Lobby is closed'});return;}
   if(message.type==='duration'){if(id!==this.host||!this.privateRoom){this.send(ws,{type:'error',error:'Only a private-room host can change round length'});return;}this.game.durationMs=message.seconds*1000;for(const v of this.game.players.values())v.ready=false;}
   if(message.type==='ready')p.ready=message.ready;
@@ -125,6 +137,8 @@ export class ArenaRoom extends DurableObject<Env>{
   }
   await this.save();this.broadcast();
  }
+ // Keep the room code joinable after a rematch; the lobby still works if this fails.
+ async renewListing(){try{await this.env.DIRECTORY.get(this.env.DIRECTORY.idFromName('v1')).fetch(new Request('https://directory/renew',{method:'POST',body:JSON.stringify({code:this.code})}));}catch{/* The current listing stays until it expires. */}}
  reassignHost(){if(!this.game.players.has(this.host)||!this.game.players.get(this.host)?.connected)this.host=[...this.game.players.values()].find(p=>p.connected)?.id??[...this.game.players.keys()][0]??'';}
  disconnect(ws:WebSocket){const id=(ws.deserializeAttachment() as {id:string}).id;if(this.sockets.get(id)!==ws)return;this.sockets.delete(id);const p=this.game.players.get(id);if(p){p.connected=false;p.ready=false;p.disconnectedAt=Date.now();p.clearInput();}this.rates.delete(id);this.reassignHost();this.broadcast();this.ctx.waitUntil(this.save());}
  webSocketClose(ws:WebSocket){this.disconnect(ws);try{ws.close();}catch{/* already closed */}}

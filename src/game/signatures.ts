@@ -59,7 +59,7 @@ export class Signatures {
    const end=f.endsAt,active=this.now>=f.startsAt&&this.now<end,p=this.profile;
    const region=prisonRegion(f.point,p,ctx.walls);
    const inside=this.combat.targets.filter(t=>t.health>0&&prisonContains(region,t,ctx.walls));
-   if(active){for(const t of inside)t.slow=Math.max(t.slow,p.slow);for(const id of f.inside)if(!inside.some(t=>t.id===id)){const t=this.combat.targets.find(t=>t.id===id);if(t){t.escaped++;this.fx('spark',{x:t.x+t.width/2,y:t.y+t.height/2},1.6,450);this.lastResult='FIELD ESCAPED';}}f.inside=new Set(inside.map(t=>t.id));}
+   if(active){for(const t of inside)t.slow=Math.max(t.slow,p.slow);for(const id of f.inside)if(!inside.some(t=>t.id===id)){const t=this.combat.targets.find(t=>t.id===id);if(t&&t.health>0){t.escaped++;this.fx('spark',{x:t.x+t.width/2,y:t.y+t.height/2},1.6,450);this.lastResult='FIELD ESCAPED';}}f.inside=new Set(inside.map(t=>t.id));}
    while(f.nextTick<=Math.min(this.now,end)&&f.ticks<p.maxTicks){
     let damage=0,targets=0;
     for(const target of inside){

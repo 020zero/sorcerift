@@ -46,7 +46,10 @@ export class SurvivalRun {
   if(kind==='boss'){const floor=arenaFor(this.map).floorY;candidates=[{x:WORLD.width/2+(origin.x<WORLD.width/2?350:-350),y:floor},{x:WORLD.width/2,y:floor}];}
   else{candidates=[...spawnsFor(this.map),...platformsFor(this.map).filter(p=>p.width>=320).flatMap(p=>[.25,.6].map(f=>({x:p.x+p.width*f,y:p.y})))];}
   const occupied=[...this.enemies.values()].filter(e=>e.defeatedAt===null).map(e=>this.game.players.get(e.id)!.body);
-  return candidates.filter(p=>Math.hypot(p.x-origin.x,p.y-origin.y)>420&&exactPhase({x:p.x-14,y:p.y-60,width:28,height:60},p,this.game.enemyWalls).valid&&!occupied.some(b=>Math.hypot(b.x+14-p.x,b.y+60-p.y)<120)&&!this.warnings.some(w=>Math.hypot(w.point.x-p.x,w.point.y-p.y)<150)).sort((a,b)=>Math.hypot(a.x-origin.x,a.y-origin.y)-Math.hypot(b.x-origin.x,b.y-origin.y))[0]??null;
+  const nearest=(points:Point[])=>points.filter(p=>Math.hypot(p.x-origin.x,p.y-origin.y)>420&&exactPhase({x:p.x-14,y:p.y-60,width:28,height:60},p,this.game.enemyWalls).valid&&!occupied.some(b=>Math.hypot(b.x+14-p.x,b.y+60-p.y)<120)&&!this.warnings.some(w=>Math.hypot(w.point.x-p.x,w.point.y-p.y)<150)).sort((a,b)=>Math.hypot(a.x-origin.x,a.y-origin.y)-Math.hypot(b.x-origin.x,b.y-origin.y))[0]??null;
+  const point=nearest(candidates);if(point||kind!=='boss')return point;
+  // A hero near the centre is too close to both usual spots. Use the courtyard's edges.
+  return nearest([-500,500].map(offset=>({x:WORLD.width/2+offset,y:arenaFor(this.map).floorY})));
  }
  spawnEnemy(kind:EnemyKind,point:Point){
   const id='enemy-'+(++this.serial),a=kind==='boss'?BOSSES[this.map]:ENEMIES[kind],p=new Fighter(id,a.name,a.mage);p.slot=this.serial+1;p.connected=p.ready=true;p.life=new EnemyLife();p.life.health=a.hp;p.life.timeMs=this.game.now;p.life.protectedUntil=0;p.combat=new CharacterCombat(a.mage,this.map,enemyProfile(kind,this.difficulty,this.map));p.combat.timeMs=this.game.now;p.signature=new Signatures(p.combat);Object.assign(p.body,{x:point.x-14,y:point.y-60,vx:0,vy:0,grounded:true});this.game.players.set(id,p);

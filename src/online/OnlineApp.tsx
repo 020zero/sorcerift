@@ -55,7 +55,11 @@ export function OnlineApp({onBack}:{onBack:()=>void}){
  const connected=connection.status==='Connected';
  const settingsPending=!!state&&!!roomSetup;
  useEffect(()=>{
-  if(!roomSetup||!state||state.phase!=='lobby'||!self?.host||!connected)return;
+  if(!roomSetup)return;
+  // Settings sent just before a drop may never have arrived. Send them again.
+  if(!connected){if(roomSetup.sent)setRoomSetup({...roomSetup,sent:false});return;}
+  if(!state||state.phase!=='lobby'||self?.host===undefined)return;
+  if(!self.host){setRoomSetup(null);return;}
   const mapNeeded=state.map!==roomSetup.map;
   const durationNeeded=!!roomSetup.duration&&state.durationMs!==roomSetup.duration*1000;
   if(!mapNeeded&&!durationNeeded||connection.error){setRoomSetup(null);return;}
@@ -140,6 +144,7 @@ function OnlineMatch({connection,onExit}:{connection:OnlineConnection;onExit:()=
  useEffect(()=>{bridge.current?.suspend(score||leaving||graphicsLost||connection.delayed||state.phase==='finished');},[score,leaving,state.phase,controls,graphicsLost,connection.delayed]);
  useMasteryEvents(self.mage,{air:!self.grounded&&self.jumps===0,hits:self.basicHits??0,skillHits:self.signatureHits??0,casts:self.casts});
  const profile=PROFILES[self.mage],finished=state.phase==='finished',connected=connection.status==='Connected';
+ useEffect(()=>{if(!connected)setRematchPending(false);},[connected]);
  const countdown=Math.ceil((state.countdownMs??0)/1000);
  const previousCount=useRef(0);
  useEffect(()=>{

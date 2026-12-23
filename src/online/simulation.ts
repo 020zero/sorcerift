@@ -75,7 +75,7 @@ export class MatchSimulation {
    if(this.phase==='lobby')clip='idle';
    const spec=a[clip],elapsed=dead?p.life.timeMs-(p.life.respawnAt-RULES.respawnMs):hurt?p.life.timeMs-p.hurtAt:p.signature.action?p.combat.timeMs-p.signature.action.startAt:p.combat.action?p.combat.timeMs-p.combat.action.startAt:Math.max(0,this.now);
    const frames=spec.end-spec.start+1,frame=spec.start+(spec.loop?Math.floor(elapsed*spec.fps/1000)%frames:Math.min(frames-1,Math.floor(Math.max(0,elapsed)*spec.fps/1000)));
-   return{slot:p.slot||[...this.players.keys()].indexOf(p.id)+1,damageDealt:p.combat.damageDealt,basicHits:p.combat.basicHits,signatureHits:p.combat.signatureHits,id:p.id,name:p.name,mage:p.mage,ready:p.ready,connected:p.connected,host:p.id===host,x:hidden&&viewer!==p.id?null:b.x,y:hidden&&viewer!==p.id?null:b.y,vx:hidden?0:b.vx,vy:hidden?0:b.vy,width:b.width,height:b.height,grounded:b.grounded,jumps:b.jumps.remaining,jumpState:viewer===p.id?{...b.jumps} as unknown as Record<string,number>:{},health:p.life.health,deaths:p.life.deaths,kills:p.kills,concealed:hidden,protectedMs:p.life.protectionRemainingMs,respawnMs:p.life.respawnRemainingMs,cooldownMs:p.signature.remaining,attackMs:p.combat.attackRemainingMs,seq:p.ack,jumpCounter:viewer===p.id?p.lastJump:undefined,angle:hidden&&viewer!==p.id?0:p.input.angle,clip,frame,hurtAt:p.hurtAt,shots:p.combat.shots,casts:p.signature.casts};
+   return{slot:p.slot||[...this.players.keys()].indexOf(p.id)+1,damageDealt:p.combat.damageDealt,basicHits:p.combat.basicHits,signatureHits:p.combat.signatureHits,id:p.id,name:p.name,mage:p.mage,ready:p.ready,connected:p.connected,host:p.id===host,x:hidden&&viewer!==p.id?null:b.x,y:hidden&&viewer!==p.id?null:b.y,vx:hidden&&viewer!==p.id?0:b.vx,vy:hidden&&viewer!==p.id?0:b.vy,width:b.width,height:b.height,grounded:b.grounded,jumps:b.jumps.remaining,jumpState:viewer===p.id?{...b.jumps} as unknown as Record<string,number>:{},health:p.life.health,deaths:p.life.deaths,kills:p.kills,concealed:hidden,protectedMs:p.life.protectionRemainingMs,respawnMs:p.life.respawnRemainingMs,cooldownMs:p.signature.remaining,attackMs:p.combat.attackRemainingMs,seq:p.ack,jumpCounter:viewer===p.id?p.lastJump:undefined,angle:hidden&&viewer!==p.id?0:p.input.angle,clip,frame,hurtAt:p.hurtAt,shots:p.combat.shots,casts:p.signature.casts};
   });
   const sorted=[...players].sort((a,b)=>b.kills-a.kills||a.deaths-b.deaths),top=sorted[0];
   const prisonSlows:Record<string,number>={};
@@ -91,7 +91,7 @@ export class MatchSimulation {
   return viewers.map(viewer=>{
    const own=this.players.get(viewer);
    return {...base,prisonSlows:own?.slow?{...base.prisonSlows,[viewer]:own.slow}:base.prisonSlows,
-    players:base.players.map(p=>own&&p.id===viewer?{...p,x:own.body.x,y:own.body.y,angle:own.input.angle,
+    players:base.players.map(p=>own&&p.id===viewer?{...p,x:own.body.x,y:own.body.y,vx:own.body.vx,vy:own.body.vy,angle:own.input.angle,
      jumpState:{...own.body.jumps} as unknown as Record<string,number>,jumpCounter:own.lastJump}:p)};
   });
  }

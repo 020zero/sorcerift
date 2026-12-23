@@ -213,7 +213,12 @@ class GameAudio {
       }
       return this.pendingUnlock;
     }
-    if (this.context?.state === 'running' && this.status === 'running' && this.bank) return Promise.resolve();
+    if (this.context?.state === 'running' && this.status === 'running' && this.bank) {
+      // Retry a bed that failed to load earlier; both calls ignore beds already playing.
+      void this.updateMusic();
+      void this.updateAmbience();
+      return Promise.resolve();
+    }
     let context: AudioContext;
     try {
       context = this.context ?? this.makeContext();
@@ -418,7 +423,11 @@ class GameAudio {
       this.retire(this.ambient, .7);
       this.ambient = this.bed(id, buffer, this.ambientBus!, .72, this.context.currentTime, .8);
     } catch (error) {
-      if (revision === this.ambienceVersion) this.diagnostic('ambience', error);
+      if (revision === this.ambienceVersion) {
+        this.retire(this.ambient, .45);
+        this.ambient = undefined;
+        this.diagnostic('ambience', error);
+      }
     }
   }
 
