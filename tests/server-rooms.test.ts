@@ -12,7 +12,7 @@ export async function resolve(s,c,next){
 }`;
 register('data:text/javascript,' + encodeURIComponent(hooks));
 const entry = '../server/index.ts';
-const { ArenaRoom, RoomDirectory } = await import(entry);
+const { ArenaRoom, RoomDirectory, clientNetwork } = await import(entry);
 
 function context(saved = new Map<string, unknown>(), sockets: unknown[] = []) {
   const pending: Promise<unknown>[] = [];
@@ -60,11 +60,11 @@ async function world() {
     directory = new RoomDirectory(ctx, env);
   await ctx.ready;
   env.DIRECTORY = { idFromName: (id: string) => id, get: () => directory };
-  const post = (path: string, value: unknown): Promise<Response> =>
+  const post = (path: string, value: unknown, client = 'test'): Promise<Response> =>
     directory.fetch(
       new Request('https://game' + path, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'X-Client-Hash': 'test' },
+        headers: { 'Content-Type': 'application/json', 'X-Client-Hash': client },
         body: JSON.stringify(value),
       }),
     );
@@ -208,4 +208,61 @@ test('a failed listing renewal is retried by the room alarm', async (t) => {
     (await post('/api/join', { name: 'Late', mage: 'fire', code: host.code })).status,
     200,
   );
+});
+test('one visitor cannot hold every room slot', async () => {
+  const { post } = await world();
+  const replies: number[] = [];
+  for (let n = 0; n < 6; n++)
+    replies.push((await post('/api/rooms', { name: 'Hog', mage: 'fire' }, 'hog')).status);
+  assert.equal((await post('/api/rooms', { name: 'Ada', mage: 'fire' }, 'ada')).status, 200);
+  assert.deepEqual(replies, [200, 200, 200, 429, 429, 429]);
+});
+test('one visitor cannot use up the daily rooms', async (t) => {
+  const { post } = await world();
+  let now = Date.UTC(2026, 0, 1);
+  t.mock.method(Date, 'now', () => now);
+  for (let n = 0; n < 60; n++) {
+    await post('/api/rooms', { name: 'Hog', mage: 'fire' }, 'hog');
+    now += 13 * 60000;
+  }
+  assert.equal((await post('/api/rooms', { name: 'Ada', mage: 'fire' }, 'ada')).status, 200);
+});
+test('an IPv6 visitor cannot escape the limits by changing address', () => {
+  const home = clientNetwork('2001:db8:1:2:aaaa:bbbb:cccc:dddd');
+  assert.equal(clientNetwork('2001:db8:1:2::1'), home);
+  assert.notEqual(clientNetwork('2001:db8:1:3::1'), home);
+  assert.equal(clientNetwork('2001:db8::1'), '2001:db8:0:0');
+  assert.equal(clientNetwork('203.0.113.7'), '203.0.113.7');
+});
+test('strangers who know a room code cannot block a player from reconnecting', async () => {
+  const { room, host } = await pair();
+  const dial = (token: string) =>
+    room.fetch(
+      new Request('https://room/socket', {
+        headers: { Upgrade: 'websocket', 'Sec-WebSocket-Protocol': 'strike-v1, ' + token },
+      }),
+    );
+  let last = 0;
+  for (let n = 0; n < 61; n++) last = (await dial('0'.repeat(64))).status;
+  assert.equal(last, 429);
+  // Node has no WebSocketPair. Reaching it proves the player got past the limiter.
+  (globalThis as any).WebSocketPair = class {
+    constructor() {
+      throw new Error('accepted');
+    }
+  };
+  await assert.rejects(dial(host.token), /accepted/);
+});
+test('a burst of requests cannot slip past the room limits', async () => {
+  const { post } = await world();
+  const burst = async (client: (n: number) => string) =>
+    (
+      await Promise.all(
+        Array.from({ length: 12 }, (_, n) =>
+          post('/api/rooms', { name: 'Hog', mage: 'fire' }, client(n)),
+        ),
+      )
+    ).filter((r) => r.ok).length;
+  assert.equal(await burst(() => 'hog'), 3);
+  assert.equal(await burst((n) => 'crowd' + n), 3);
 });

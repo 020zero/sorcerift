@@ -12,6 +12,8 @@ interface Env {
   MAX_PLAYERS?: string;
   MATCH_SECONDS?: string;
   DAILY_ROOM_LIMIT?: string;
+  CLIENT_OPEN_ROOMS?: string;
+  CLIENT_DAILY_ROOMS?: string;
   ALLOWED_ORIGINS?: string;
 }
 const json = (v: unknown, status = 200) =>
@@ -26,6 +28,15 @@ async function hash(value: string) {
   )
     .map((b) => b.toString(16).padStart(2, '0'))
     .join('');
+}
+// One IPv6 customer controls a whole /64, so count that range as one visitor.
+export function clientNetwork(ip: string) {
+  if (!ip.includes(':') || ip.includes('.')) return ip;
+  const [head, tail] = ip.split('::'),
+    left = head ? head.split(':') : [],
+    right = tail ? tail.split(':') : [],
+    gap = tail === undefined ? 0 : Math.max(0, 8 - left.length - right.length);
+  return [...left, ...Array<string>(gap).fill('0'), ...right].slice(0, 4).join(':');
 }
 async function body(request: Request) {
   if (!request.headers.get('Content-Type')?.startsWith('application/json'))
@@ -86,7 +97,7 @@ export default {
         ['/api/rooms', '/api/quick', '/api/join'].includes(url.pathname)
       ) {
         // CF-Connecting-IP is supplied by Cloudflare, never a browser player ID.
-        const ip = await hash(request.headers.get('CF-Connecting-IP') ?? 'local');
+        const ip = await hash(clientNetwork(request.headers.get('CF-Connecting-IP') ?? 'local'));
         const forward = new Request(request);
         forward.headers.set('X-Client-Hash', ip);
         result = await env.DIRECTORY.get(env.DIRECTORY.idFromName('v1')).fetch(forward);
@@ -103,18 +114,23 @@ interface RoomEntry {
   code: string;
   private: boolean;
   expires: number;
+  owner?: string;
 }
 export class RoomDirectory extends DurableObject<Env> {
   rooms: RoomEntry[] = [];
   day = '';
   created = 0;
+  // Rooms opened today by each visitor. The daily salt keeps saved keys from identifying anyone.
+  salt = '';
+  opened: Record<string, number> = {};
   rates = new Map<string, { at: number; n: number }>();
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
     ctx.blockConcurrencyWhile(async () => {
-      const saved = await ctx.storage.get<{ rooms: RoomEntry[]; day: string; created: number }>(
-        'directory',
-      );
+      const saved =
+        await ctx.storage.get<Pick<RoomDirectory, 'rooms' | 'day' | 'created' | 'salt' | 'opened'>>(
+          'directory',
+        );
       if (saved) Object.assign(this, saved);
     });
   }
@@ -123,6 +139,8 @@ export class RoomDirectory extends DurableObject<Env> {
       rooms: this.rooms,
       day: this.day,
       created: this.created,
+      salt: this.salt,
+      opened: this.opened,
     });
   }
   async fetch(request: Request) {
@@ -190,14 +208,26 @@ export class RoomDirectory extends DurableObject<Env> {
         if (joined.ok) return joined;
       }
     const day = new Date(now).toISOString().slice(0, 10);
-    if (day !== this.day) {
+    if (day !== this.day || !this.salt) {
+      if (day !== this.day) this.created = 0;
       this.day = day;
-      this.created = 0;
+      this.salt = random();
+      this.opened = {};
     }
+    // Nothing may wait between these checks and reserving the room, or a burst could pass them.
+    const owner = await hash(this.salt + ip);
     if (this.created >= bounded(this.env.DAILY_ROOM_LIMIT, 60, 1, 60))
       return error('Daily free room allowance reached. Try tomorrow.', 503);
     // Short rooms plus six simultaneous room slots keep the first release small.
     if (this.rooms.length >= 6) return error('All free room slots are busy. Try shortly.', 503);
+    // Rooms are shared by everyone, so one visitor must not be able to take them all.
+    if (
+      this.rooms.filter((r) => r.owner === owner).length >=
+      bounded(this.env.CLIENT_OPEN_ROOMS, 3, 1, 6)
+    )
+      return error('You already have several rooms open. Close one first.', 429);
+    if ((this.opened[owner] ?? 0) >= bounded(this.env.CLIENT_DAILY_ROOMS, 20, 1, 60))
+      return error('You have opened a lot of rooms today. Try tomorrow.', 429);
     const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     let code = '';
     do {
@@ -207,9 +237,10 @@ export class RoomDirectory extends DurableObject<Env> {
       ).join('');
     } while (this.rooms.some((r) => r.code === code));
     const privateRoom = path !== '/api/quick',
-      entry = { code, private: privateRoom, expires: now + LISTING_MS };
+      entry = { code, private: privateRoom, expires: now + LISTING_MS, owner };
     this.rooms.push(entry);
     this.created++;
+    this.opened[owner] = (this.opened[owner] ?? 0) + 1;
     await this.save();
     await this.ctx.storage.setAlarm(now + LISTING_MS);
     // A room that never opened must not hold one of the six slots.
@@ -275,7 +306,7 @@ export class ArenaRoom extends DurableObject<Env> {
   frame = 0;
   lastSave = 0;
   closed = false;
-  attempts = { at: 0, n: 0 };
+  attempts = new Map<string, { at: number; n: number }>();
   get limit() {
     return bounded(this.env.MAX_PLAYERS, NET.maxPlayers, 2, 6);
   }
@@ -377,8 +408,6 @@ export class ArenaRoom extends DurableObject<Env> {
       now = Date.now();
     if (request.headers.get('Upgrade')?.toLowerCase() === 'websocket') {
       if (now > this.expires || this.closed) return error('Room expired', 410);
-      if (now - this.attempts.at > 60000) this.attempts = { at: now, n: 0 };
-      if (++this.attempts.n > 60) return error('Too many connection attempts', 429);
       const protocols = (request.headers.get('Sec-WebSocket-Protocol') ?? '')
         .split(',')
         .map((s) => s.trim());
@@ -386,6 +415,11 @@ export class ArenaRoom extends DurableObject<Env> {
       if (!token || !protocols.includes('strike-v1')) return error('Session required', 401);
       const tokenHash = await hash(token),
         p = [...this.game.players.values()].find((p) => p.tokenHash === tokenHash);
+      // Count each player apart from strangers, who could otherwise block a reconnect.
+      const caller = p?.id ?? '';
+      let tries = this.attempts.get(caller);
+      if (!tries || now - tries.at > 60000) this.attempts.set(caller, (tries = { at: now, n: 0 }));
+      if (++tries.n > 60) return error('Too many connection attempts', 429);
       if (!p || (!p.connected && p.disconnectedAt && now - p.disconnectedAt > NET.reconnectMs))
         return error('Session expired', 401);
       const old = this.sockets.get(p.id);
@@ -669,6 +703,7 @@ export class ArenaRoom extends DurableObject<Env> {
       if (!p.connected && now - p.disconnectedAt > NET.reconnectMs) {
         this.game.players.delete(id);
         this.rates.delete(id);
+        this.attempts.delete(id);
       }
     }
     this.reassignHost();

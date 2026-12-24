@@ -22,6 +22,8 @@
     "MAX_PLAYERS": "6",
     "MATCH_SECONDS": "180",
     "DAILY_ROOM_LIMIT": "60",
+    "CLIENT_OPEN_ROOMS": "3",
+    "CLIENT_DAILY_ROOMS": "20",
     "ALLOWED_ORIGINS": "",
   },
   "observability": { "enabled": false },
