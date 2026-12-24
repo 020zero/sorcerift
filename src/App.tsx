@@ -707,8 +707,14 @@ function PracticeApp({
           )}
 
           <div className="controls-strip">
-            A / D · MOVE SPACE ×2 · DOUBLE JUMP MOUSE · AIM CLICK / F · BASIC HOLD Q · SKILL ESC ·
-            PAUSE
+            {[
+              'A / D · MOVE',
+              'SPACE ×2 · DOUBLE JUMP',
+              'MOUSE · AIM',
+              'CLICK / F · BASIC',
+              'HOLD Q · SKILL',
+              'ESC · PAUSE',
+            ].join('\u2003')}
           </div>
 
           {!snapshot.paused && !modal && !snapshot.dead && (
