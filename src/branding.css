@@ -1,7 +1,115 @@
-.sorcerift-brand{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 3px 9px #08000c80)}
-.topbar .brand{padding:0;min-width:0}.topbar .brand .sorcerift-brand--compact{width:144px;max-width:36vw}
-.menu-panel h1.menu-logo{margin:16px 0 10px;line-height:1;letter-spacing:0}.menu-panel .menu-logo .sorcerift-brand{width:100%;max-width:540px}.menu-panel>.eyebrow{color:#d9bd83}
-.sorcerift-loading{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 40%,#2c1749,#101624 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:32px;color:#e8d2a0;text-align:center}.sorcerift-loading .sorcerift-brand{width:min(600px,100%)}.sorcerift-loading p{font:13px/1.6 inherit;letter-spacing:2px;margin:0}.sorcerift-loading::after{content:'';height:3px;width:min(180px,40vw);background:linear-gradient(90deg,#a467d8,#e6c785,#a467d8);border-radius:4px}
-.online-heading .online-brand{width:240px;max-width:54vw;margin-bottom:12px}.online-heading h1{margin-top:6px}.online-panel .lobby-brand{width:240px;max-width:100%;margin:0 auto 18px}.online-shell .online-note{max-width:70ch}
-@media(max-width:600px){.online-heading .online-brand{width:192px;max-width:52vw}.online-heading .eyebrow{font-size:8px}.online-heading h1{font-size:23px}.online-panel .lobby-brand{width:216px}.menu-panel h1.menu-logo{margin:14px 0}.topbar .brand .sorcerift-brand--compact{width:136px}}
-@media(max-height:500px) and (orientation:landscape){.topbar .brand .sorcerift-brand--compact{width:126px}.menu-panel h1.menu-logo{margin:0;max-width:270px}.online-heading .online-brand{width:190px;margin:0}.online-panel .lobby-brand{width:180px;margin-bottom:10px}.sorcerift-loading .sorcerift-brand{width:min(420px,80vw)}}
+.sorcerift-brand {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/1;
+  object-fit: contain;
+  image-rendering: auto;
+  filter: drop-shadow(0 3px 9px #08000c80);
+}
+.topbar .brand {
+  padding: 0;
+  min-width: 0;
+}
+.topbar .brand .sorcerift-brand--compact {
+  width: 144px;
+  max-width: 36vw;
+}
+.menu-panel h1.menu-logo {
+  margin: 16px 0 10px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+.menu-panel .menu-logo .sorcerift-brand {
+  width: 100%;
+  max-width: 540px;
+}
+.menu-panel > .eyebrow {
+  color: #d9bd83;
+}
+.sorcerift-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: radial-gradient(ellipse at 50% 40%, #2c1749, #101624 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 32px;
+  color: #e8d2a0;
+  text-align: center;
+}
+.sorcerift-loading .sorcerift-brand {
+  width: min(600px, 100%);
+}
+.sorcerift-loading p {
+  font: 13px/1.6 inherit;
+  letter-spacing: 2px;
+  margin: 0;
+}
+.sorcerift-loading::after {
+  content: '';
+  height: 3px;
+  width: min(180px, 40vw);
+  background: linear-gradient(90deg, #a467d8, #e6c785, #a467d8);
+  border-radius: 4px;
+}
+.online-heading .online-brand {
+  width: 240px;
+  max-width: 54vw;
+  margin-bottom: 12px;
+}
+.online-heading h1 {
+  margin-top: 6px;
+}
+.online-panel .lobby-brand {
+  width: 240px;
+  max-width: 100%;
+  margin: 0 auto 18px;
+}
+.online-shell .online-note {
+  max-width: 70ch;
+}
+@media (max-width: 600px) {
+  .online-heading .online-brand {
+    width: 192px;
+    max-width: 52vw;
+  }
+  .online-heading .eyebrow {
+    font-size: 8px;
+  }
+  .online-heading h1 {
+    font-size: 23px;
+  }
+  .online-panel .lobby-brand {
+    width: 216px;
+  }
+  .menu-panel h1.menu-logo {
+    margin: 14px 0;
+  }
+  .topbar .brand .sorcerift-brand--compact {
+    width: 136px;
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .topbar .brand .sorcerift-brand--compact {
+    width: 126px;
+  }
+  .menu-panel h1.menu-logo {
+    margin: 0;
+    max-width: 270px;
+  }
+  .online-heading .online-brand {
+    width: 190px;
+    margin: 0;
+  }
+  .online-panel .lobby-brand {
+    width: 180px;
+    margin-bottom: 10px;
+  }
+  .sorcerift-loading .sorcerift-brand {
+    width: min(420px, 80vw);
+  }
+}

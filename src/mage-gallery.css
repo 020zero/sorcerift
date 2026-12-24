@@ -1,115 +1,1079 @@
-.is-mage-gallery{overflow:hidden!important;background:#18243f}
-.is-mage-gallery>.game-host{opacity:.08}.is-mage-gallery>.vignette{display:none}
-.mage-gallery{position:absolute;inset:0;overflow:hidden;--gallery-edge:max(28px,var(--home-safe-left));--home-edge:var(--gallery-edge);--stage-feet:72%;--island-surface:.125}
-.mage-gallery .home-world:after{background:linear-gradient(90deg,#080c2399,transparent 39%,#14112855),linear-gradient(0deg,#090e264d,transparent 58%,#090d2433)}
-.mage-gallery-heading{position:absolute;z-index:2;left:23.5%;right:33%;top:16%;text-align:center;color:#e8d3ad}
-.mage-gallery-heading h1{display:flex;align-items:center;justify-content:center;gap:18px;margin:0;font:700 35px/1.2 var(--ui-heading);letter-spacing:5px;color:#f5ddb0;text-shadow:0 2px 8px #120e29}
-.mage-gallery-heading h1:before,.mage-gallery-heading h1:after{content:'';width:72px;height:1px;background:linear-gradient(90deg,transparent,#e5c797)}.mage-gallery-heading h1:after{transform:rotate(180deg)}
-.mage-gallery-heading p{font:16px/1.5 var(--ui-body);color:#d7d5ed;margin:10px 0 0;text-shadow:0 2px 5px #18152e}
-.mage-gallery-roster{position:absolute;z-index:3;left:23.5%;top:30%;width:21%;display:grid;gap:14px}
-.mage-gallery-card{position:relative;isolation:isolate;display:flex;align-items:center;gap:12px;height:106px;min-height:48px;min-width:0;padding:5px 20px 5px 9px;text-align:left;background:linear-gradient(130deg,#b5a2cf99,#8a72b14d);clip-path:polygon(4% 0,96% 0,100% 10%,100% 90%,96% 100%,4% 100%,0 90%,0 10%);color:#f5f0ff;transition:filter 140ms,background 140ms}
-.mage-gallery-card:before{content:'';position:absolute;z-index:-1;inset:1px;background:linear-gradient(130deg,#191c36e8,#24213cde);clip-path:inherit}
-.mage-gallery-card:hover,.mage-gallery-card:focus-visible{background:#c3a5e9;filter:drop-shadow(0 0 7px #b57ae977)}
-.mage-gallery-card[aria-pressed=true]{background:linear-gradient(110deg,#ffe8ff,#d18dff 40%,#b987e5);filter:drop-shadow(0 0 9px #b16cffbd)}
-.mage-gallery-card[aria-pressed=true]:before{inset:2px;background:linear-gradient(120deg,#352451f5,#2b2448e8)}
-.mage-gallery-card>.portrait-window{height:94px;width:82px;--portrait-factor:1.1;flex:none}
-.mage-gallery-card strong{font:700 clamp(16px,1.45vw,24px)/1.1 var(--ui-body);text-transform:uppercase;letter-spacing:.15px;white-space:nowrap}
-.mage-card-check{position:absolute;right:8px;bottom:7px;width:15px;height:15px;color:#e3b8ff}
-.mage-gallery-stage{position:absolute;z-index:1;left:42%;right:31%;top:28%;bottom:7%;pointer-events:none}
-.mage-stage-island{position:absolute;left:50%;top:var(--stage-feet);width:100%;transform:translate(-50%,-31.15%);filter:drop-shadow(0 8px 15px #14103066)}
-.mage-stage-island img{display:block;width:100%;height:auto}
-.mage-gallery-stage .mage-gallery-hero{--hero-factor:5.3;left:50%;top:var(--stage-feet);width:100%;height:460px;filter:drop-shadow(0 3px 5px #110e2199)}
-.mage-gallery-stage:after{content:'';position:absolute;z-index:-1;left:8%;right:8%;top:calc(var(--stage-feet) - 8%);height:30%;background:radial-gradient(ellipse,#b16be932,transparent 68%);filter:blur(10px)}
-.mage-gallery-details{position:absolute;z-index:3;right:max(28px,var(--home-safe-right));top:25%;bottom:8%;width:29.5%;display:flex;flex-direction:column;gap:22px;min-height:0}
-.mage-info-card{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#9272b7 #1b1937;background:linear-gradient(140deg,#191b36f2,#19182be8);border:1px solid #c9a8e084;border-top:2px solid #e9c6ff;border-radius:12px 12px 9px 9px;padding:28px;box-shadow:0 8px 24px #110c3040,inset 0 1px #ffedff19}
-.mage-info-card h2{margin:0;font:700 clamp(29px,2.65vw,44px)/1.15 var(--ui-heading);text-transform:uppercase;letter-spacing:.8px;color:#f7dfb8}
-.mage-identity{margin:10px 0 0;font:18px/1.4 var(--ui-body);color:#d7c6ec}
-.mage-info-divider{position:relative;height:1px;background:linear-gradient(90deg,#8b6f9970,#ebd1ad,#8b6f9970);margin:24px 0 21px}.mage-info-divider i{position:absolute;left:50%;width:6px;height:6px;top:-2px;transform:rotate(45deg);background:#e7c8b5;box-shadow:0 0 0 4px #211c37}
-.mage-info-description{margin:0 0 23px;font:16px/1.55 var(--ui-body);color:#e1dfea}
-.mage-power{display:flex;gap:17px;align-items:flex-start;min-width:0}.mage-power+.mage-power{padding-top:20px;margin-top:19px;border-top:1px solid #cbb79d32}
-.mage-power-icon{position:relative;display:grid;place-items:center;flex:none;width:64px;height:64px;background:linear-gradient(130deg,#c5a5e0,#70408d);clip-path:polygon(16% 0,84% 0,100% 16%,100% 84%,84% 100%,16% 100%,0 84%,0 16%);isolation:isolate;color:#dca9ff}
-.mage-power-icon:before{content:'';position:absolute;z-index:-1;inset:2px;background:radial-gradient(ellipse,#563076aa,#202039);clip-path:inherit}.mage-power-icon .ui-icon{width:36px;height:36px;filter:drop-shadow(0 0 6px #c47aff55)}
-.mage-power h3{font:700 20px/1.25 var(--ui-body);margin:3px 0 9px;color:#f3d4a2}.mage-power p{font:15px/1.5 var(--ui-body);color:#dfdaeb;margin:0}
-.mage-selected:disabled{opacity:1;cursor:default;position:relative;isolation:isolate;display:flex;gap:14px;align-items:center;justify-content:center;flex:none;height:64px;min-height:48px;min-width:48px;width:90%;margin:0 auto;background:linear-gradient(120deg,#ffe4ad,#b0955e,#ffe4ad);color:#f1d394;clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%);filter:drop-shadow(0 0 7px #b89d6338);font:700 23px var(--ui-body);letter-spacing:1px}
-.mage-selected:before{content:'';position:absolute;inset:2px;z-index:-1;background:linear-gradient(120deg,#242037,#282338);clip-path:inherit}.mage-selected .ui-icon{width:27px;height:27px}
-@media(min-width:1800px){.mage-gallery-stage .mage-gallery-hero{--hero-factor:6.2;height:560px}.mage-gallery-card{height:130px}.mage-gallery-card>.portrait-window{height:114px;width:110px;--portrait-factor:1.35}.mage-gallery-card strong{font-size:28px}.mage-gallery-details{width:29%;max-width:650px}.mage-info-card{padding:38px}.mage-info-card h2{font-size:48px}.mage-identity{font-size:23px}.mage-info-description{font-size:20px}.mage-power h3{font-size:26px}.mage-power p{font-size:20px}.mage-power-icon{width:82px;height:82px}.mage-power-icon .ui-icon{width:44px;height:44px}.mage-selected:disabled{height:80px;font-size:28px}.mage-gallery-heading h1{font-size:43px}.mage-gallery-heading p{font-size:20px}}
-@media(max-height:800px) and (min-width:1101px){.mage-gallery-heading{top:15%}.mage-gallery-heading h1{font-size:29px}.mage-gallery-heading p{font-size:14px;margin-top:7px}.mage-gallery-roster{top:28%;gap:10px}.mage-gallery-card{height:82px;padding-left:6px;gap:6px}.mage-gallery-card>.portrait-window{height:72px;width:64px;--portrait-factor:.85}.mage-gallery-card strong{font-size:18px}.mage-gallery-stage .mage-gallery-hero{--hero-factor:4.2;height:370px}.mage-gallery-details{top:23%;bottom:6%;gap:14px}.mage-info-card{padding:20px}.mage-info-card h2{font-size:34px}.mage-identity{font-size:16px;margin-top:7px}.mage-info-divider{margin:18px 0 15px}.mage-info-description{font-size:14px;line-height:1.45;margin-bottom:15px}.mage-power{gap:12px}.mage-power-icon{width:48px;height:48px}.mage-power-icon .ui-icon{width:29px;height:29px}.mage-power h3{font-size:17px;margin:0 0 6px}.mage-power p{font-size:13px;line-height:1.45}.mage-power+.mage-power{padding-top:13px;margin-top:13px}.mage-selected:disabled{height:54px;font-size:19px}}
-@media(max-width:1100px) and (min-height:601px) and (orientation:landscape){.mage-gallery .home-nav{width:132px;top:30%}.mage-gallery .home-nav button{padding:10px 13px;gap:10px;font-size:17px}.mage-gallery-heading{left:18%;right:34%;top:16%}.mage-gallery-heading h1{font-size:28px}.mage-gallery-heading p{font-size:13px}.mage-gallery-roster{left:18%;width:22%;top:30%;gap:10px}.mage-gallery-card{height:90px;padding:5px;gap:7px}.mage-gallery-card>.portrait-window{width:63px;height:76px;--portrait-factor:.9}.mage-gallery-card strong{font-size:16px}.mage-gallery-stage{left:40%;right:35%;top:28%}.mage-gallery-stage .mage-gallery-hero{--hero-factor:3.8;height:350px}.mage-gallery-details{top:25%;bottom:6%;width:32%;right:max(20px,var(--home-safe-right));gap:14px}.mage-info-card{padding:18px}.mage-info-card h2{font-size:31px}.mage-identity{font-size:15px;margin-top:8px}.mage-info-divider{margin:18px 0 15px}.mage-info-description{font-size:13px;margin-bottom:16px}.mage-power{gap:10px}.mage-power-icon{width:44px;height:44px}.mage-power-icon .ui-icon{width:26px;height:26px}.mage-power h3{font-size:17px;margin-top:0}.mage-power p{font-size:12px}.mage-power+.mage-power{margin-top:14px;padding-top:14px}.mage-selected:disabled{height:54px;font-size:18px}}
+.is-mage-gallery {
+  overflow: hidden !important;
+  background: #18243f;
+}
+.is-mage-gallery > .game-host {
+  opacity: 0.08;
+}
+.is-mage-gallery > .vignette {
+  display: none;
+}
+.mage-gallery {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  --gallery-edge: max(28px, var(--home-safe-left));
+  --home-edge: var(--gallery-edge);
+  --stage-feet: 72%;
+  --island-surface: 0.125;
+}
+.mage-gallery .home-world:after {
+  background:
+    linear-gradient(90deg, #080c2399, transparent 39%, #14112855),
+    linear-gradient(0deg, #090e264d, transparent 58%, #090d2433);
+}
+.mage-gallery-heading {
+  position: absolute;
+  z-index: 2;
+  left: 23.5%;
+  right: 33%;
+  top: 16%;
+  text-align: center;
+  color: #e8d3ad;
+}
+.mage-gallery-heading h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0;
+  font: 700 35px/1.2 var(--ui-heading);
+  letter-spacing: 5px;
+  color: #f5ddb0;
+  text-shadow: 0 2px 8px #120e29;
+}
+.mage-gallery-heading h1:before,
+.mage-gallery-heading h1:after {
+  content: '';
+  width: 72px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e5c797);
+}
+.mage-gallery-heading h1:after {
+  transform: rotate(180deg);
+}
+.mage-gallery-heading p {
+  font: 16px/1.5 var(--ui-body);
+  color: #d7d5ed;
+  margin: 10px 0 0;
+  text-shadow: 0 2px 5px #18152e;
+}
+.mage-gallery-roster {
+  position: absolute;
+  z-index: 3;
+  left: 23.5%;
+  top: 30%;
+  width: 21%;
+  display: grid;
+  gap: 14px;
+}
+.mage-gallery-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 106px;
+  min-height: 48px;
+  min-width: 0;
+  padding: 5px 20px 5px 9px;
+  text-align: left;
+  background: linear-gradient(130deg, #b5a2cf99, #8a72b14d);
+  clip-path: polygon(4% 0, 96% 0, 100% 10%, 100% 90%, 96% 100%, 4% 100%, 0 90%, 0 10%);
+  color: #f5f0ff;
+  transition:
+    filter 140ms,
+    background 140ms;
+}
+.mage-gallery-card:before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 1px;
+  background: linear-gradient(130deg, #191c36e8, #24213cde);
+  clip-path: inherit;
+}
+.mage-gallery-card:hover,
+.mage-gallery-card:focus-visible {
+  background: #c3a5e9;
+  filter: drop-shadow(0 0 7px #b57ae977);
+}
+.mage-gallery-card[aria-pressed='true'] {
+  background: linear-gradient(110deg, #ffe8ff, #d18dff 40%, #b987e5);
+  filter: drop-shadow(0 0 9px #b16cffbd);
+}
+.mage-gallery-card[aria-pressed='true']:before {
+  inset: 2px;
+  background: linear-gradient(120deg, #352451f5, #2b2448e8);
+}
+.mage-gallery-card > .portrait-window {
+  height: 94px;
+  width: 82px;
+  --portrait-factor: 1.1;
+  flex: none;
+}
+.mage-gallery-card strong {
+  font: 700 clamp(16px, 1.45vw, 24px) / 1.1 var(--ui-body);
+  text-transform: uppercase;
+  letter-spacing: 0.15px;
+  white-space: nowrap;
+}
+.mage-card-check {
+  position: absolute;
+  right: 8px;
+  bottom: 7px;
+  width: 15px;
+  height: 15px;
+  color: #e3b8ff;
+}
+.mage-gallery-stage {
+  position: absolute;
+  z-index: 1;
+  left: 42%;
+  right: 31%;
+  top: 28%;
+  bottom: 7%;
+  pointer-events: none;
+}
+.mage-stage-island {
+  position: absolute;
+  left: 50%;
+  top: var(--stage-feet);
+  width: 100%;
+  transform: translate(-50%, -31.15%);
+  filter: drop-shadow(0 8px 15px #14103066);
+}
+.mage-stage-island img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mage-gallery-stage .mage-gallery-hero {
+  --hero-factor: 5.3;
+  left: 50%;
+  top: var(--stage-feet);
+  width: 100%;
+  height: 460px;
+  filter: drop-shadow(0 3px 5px #110e2199);
+}
+.mage-gallery-stage:after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 8%;
+  right: 8%;
+  top: calc(var(--stage-feet) - 8%);
+  height: 30%;
+  background: radial-gradient(ellipse, #b16be932, transparent 68%);
+  filter: blur(10px);
+}
+.mage-gallery-details {
+  position: absolute;
+  z-index: 3;
+  right: max(28px, var(--home-safe-right));
+  top: 25%;
+  bottom: 8%;
+  width: 29.5%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-height: 0;
+}
+.mage-info-card {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #9272b7 #1b1937;
+  background: linear-gradient(140deg, #191b36f2, #19182be8);
+  border: 1px solid #c9a8e084;
+  border-top: 2px solid #e9c6ff;
+  border-radius: 12px 12px 9px 9px;
+  padding: 28px;
+  box-shadow:
+    0 8px 24px #110c3040,
+    inset 0 1px #ffedff19;
+}
+.mage-info-card h2 {
+  margin: 0;
+  font: 700 clamp(29px, 2.65vw, 44px) / 1.15 var(--ui-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #f7dfb8;
+}
+.mage-identity {
+  margin: 10px 0 0;
+  font: 18px/1.4 var(--ui-body);
+  color: #d7c6ec;
+}
+.mage-info-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg, #8b6f9970, #ebd1ad, #8b6f9970);
+  margin: 24px 0 21px;
+}
+.mage-info-divider i {
+  position: absolute;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  top: -2px;
+  transform: rotate(45deg);
+  background: #e7c8b5;
+  box-shadow: 0 0 0 4px #211c37;
+}
+.mage-info-description {
+  margin: 0 0 23px;
+  font: 16px/1.55 var(--ui-body);
+  color: #e1dfea;
+}
+.mage-power {
+  display: flex;
+  gap: 17px;
+  align-items: flex-start;
+  min-width: 0;
+}
+.mage-power + .mage-power {
+  padding-top: 20px;
+  margin-top: 19px;
+  border-top: 1px solid #cbb79d32;
+}
+.mage-power-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(130deg, #c5a5e0, #70408d);
+  clip-path: polygon(16% 0, 84% 0, 100% 16%, 100% 84%, 84% 100%, 16% 100%, 0 84%, 0 16%);
+  isolation: isolate;
+  color: #dca9ff;
+}
+.mage-power-icon:before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 2px;
+  background: radial-gradient(ellipse, #563076aa, #202039);
+  clip-path: inherit;
+}
+.mage-power-icon .ui-icon {
+  width: 36px;
+  height: 36px;
+  filter: drop-shadow(0 0 6px #c47aff55);
+}
+.mage-power h3 {
+  font: 700 20px/1.25 var(--ui-body);
+  margin: 3px 0 9px;
+  color: #f3d4a2;
+}
+.mage-power p {
+  font: 15px/1.5 var(--ui-body);
+  color: #dfdaeb;
+  margin: 0;
+}
+.mage-selected:disabled {
+  opacity: 1;
+  cursor: default;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  height: 64px;
+  min-height: 48px;
+  min-width: 48px;
+  width: 90%;
+  margin: 0 auto;
+  background: linear-gradient(120deg, #ffe4ad, #b0955e, #ffe4ad);
+  color: #f1d394;
+  clip-path: polygon(5% 0, 95% 0, 100% 50%, 95% 100%, 5% 100%, 0 50%);
+  filter: drop-shadow(0 0 7px #b89d6338);
+  font: 700 23px var(--ui-body);
+  letter-spacing: 1px;
+}
+.mage-selected:before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  background: linear-gradient(120deg, #242037, #282338);
+  clip-path: inherit;
+}
+.mage-selected .ui-icon {
+  width: 27px;
+  height: 27px;
+}
+@media (min-width: 1800px) {
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 6.2;
+    height: 560px;
+  }
+  .mage-gallery-card {
+    height: 130px;
+  }
+  .mage-gallery-card > .portrait-window {
+    height: 114px;
+    width: 110px;
+    --portrait-factor: 1.35;
+  }
+  .mage-gallery-card strong {
+    font-size: 28px;
+  }
+  .mage-gallery-details {
+    width: 29%;
+    max-width: 650px;
+  }
+  .mage-info-card {
+    padding: 38px;
+  }
+  .mage-info-card h2 {
+    font-size: 48px;
+  }
+  .mage-identity {
+    font-size: 23px;
+  }
+  .mage-info-description {
+    font-size: 20px;
+  }
+  .mage-power h3 {
+    font-size: 26px;
+  }
+  .mage-power p {
+    font-size: 20px;
+  }
+  .mage-power-icon {
+    width: 82px;
+    height: 82px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .mage-selected:disabled {
+    height: 80px;
+    font-size: 28px;
+  }
+  .mage-gallery-heading h1 {
+    font-size: 43px;
+  }
+  .mage-gallery-heading p {
+    font-size: 20px;
+  }
+}
+@media (max-height: 800px) and (min-width: 1101px) {
+  .mage-gallery-heading {
+    top: 15%;
+  }
+  .mage-gallery-heading h1 {
+    font-size: 29px;
+  }
+  .mage-gallery-heading p {
+    font-size: 14px;
+    margin-top: 7px;
+  }
+  .mage-gallery-roster {
+    top: 28%;
+    gap: 10px;
+  }
+  .mage-gallery-card {
+    height: 82px;
+    padding-left: 6px;
+    gap: 6px;
+  }
+  .mage-gallery-card > .portrait-window {
+    height: 72px;
+    width: 64px;
+    --portrait-factor: 0.85;
+  }
+  .mage-gallery-card strong {
+    font-size: 18px;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 4.2;
+    height: 370px;
+  }
+  .mage-gallery-details {
+    top: 23%;
+    bottom: 6%;
+    gap: 14px;
+  }
+  .mage-info-card {
+    padding: 20px;
+  }
+  .mage-info-card h2 {
+    font-size: 34px;
+  }
+  .mage-identity {
+    font-size: 16px;
+    margin-top: 7px;
+  }
+  .mage-info-divider {
+    margin: 18px 0 15px;
+  }
+  .mage-info-description {
+    font-size: 14px;
+    line-height: 1.45;
+    margin-bottom: 15px;
+  }
+  .mage-power {
+    gap: 12px;
+  }
+  .mage-power-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 29px;
+    height: 29px;
+  }
+  .mage-power h3 {
+    font-size: 17px;
+    margin: 0 0 6px;
+  }
+  .mage-power p {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .mage-power + .mage-power {
+    padding-top: 13px;
+    margin-top: 13px;
+  }
+  .mage-selected:disabled {
+    height: 54px;
+    font-size: 19px;
+  }
+}
+@media (max-width: 1100px) and (min-height: 601px) and (orientation: landscape) {
+  .mage-gallery .home-nav {
+    width: 132px;
+    top: 30%;
+  }
+  .mage-gallery .home-nav button {
+    padding: 10px 13px;
+    gap: 10px;
+    font-size: 17px;
+  }
+  .mage-gallery-heading {
+    left: 18%;
+    right: 34%;
+    top: 16%;
+  }
+  .mage-gallery-heading h1 {
+    font-size: 28px;
+  }
+  .mage-gallery-heading p {
+    font-size: 13px;
+  }
+  .mage-gallery-roster {
+    left: 18%;
+    width: 22%;
+    top: 30%;
+    gap: 10px;
+  }
+  .mage-gallery-card {
+    height: 90px;
+    padding: 5px;
+    gap: 7px;
+  }
+  .mage-gallery-card > .portrait-window {
+    width: 63px;
+    height: 76px;
+    --portrait-factor: 0.9;
+  }
+  .mage-gallery-card strong {
+    font-size: 16px;
+  }
+  .mage-gallery-stage {
+    left: 40%;
+    right: 35%;
+    top: 28%;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 3.8;
+    height: 350px;
+  }
+  .mage-gallery-details {
+    top: 25%;
+    bottom: 6%;
+    width: 32%;
+    right: max(20px, var(--home-safe-right));
+    gap: 14px;
+  }
+  .mage-info-card {
+    padding: 18px;
+  }
+  .mage-info-card h2 {
+    font-size: 31px;
+  }
+  .mage-identity {
+    font-size: 15px;
+    margin-top: 8px;
+  }
+  .mage-info-divider {
+    margin: 18px 0 15px;
+  }
+  .mage-info-description {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+  .mage-power {
+    gap: 10px;
+  }
+  .mage-power-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 26px;
+    height: 26px;
+  }
+  .mage-power h3 {
+    font-size: 17px;
+    margin-top: 0;
+  }
+  .mage-power p {
+    font-size: 12px;
+  }
+  .mage-power + .mage-power {
+    margin-top: 14px;
+    padding-top: 14px;
+  }
+  .mage-selected:disabled {
+    height: 54px;
+    font-size: 18px;
+  }
+}
 /* Landscape details fit as a complete panel; no clipped or scrolling abilities. */
-@media(max-height:600px) and (orientation:landscape){
- .mage-gallery{--gallery-edge:max(16px,var(--home-safe-left))}
- .mage-gallery .home-nav{left:var(--gallery-edge);width:116px;top:30%}
- .mage-gallery .home-nav button{height:48px;min-height:48px;padding:6px 10px;gap:8px;font-size:14px}
- .mage-gallery .home-nav .ui-icon{width:23px;height:23px}
- .mage-gallery-heading{left:max(18.5%,calc(var(--home-safe-left) + 124px));right:45%;top:20%;text-align:left}
- .mage-gallery-heading h1{justify-content:flex-start;font-size:23px;letter-spacing:3px;gap:10px}
- .mage-gallery-heading h1:before,.mage-gallery-heading h1:after{width:24px}
- .mage-gallery-heading p{font-size:11px;line-height:1.35;margin-top:4px;white-space:normal}
- .mage-gallery-roster{left:max(18.5%,calc(var(--home-safe-left) + 124px));width:17%;top:33%;gap:7px}
- .mage-gallery-card{height:48px;padding:1px 4px;gap:3px}
- .mage-gallery-card>.portrait-window{width:36px;height:46px;--portrait-factor:.55}
- .mage-gallery-card strong{font-size:12px;letter-spacing:0}
- .mage-card-check{right:4px;bottom:2px;width:10px;height:10px}
- .mage-gallery-stage{left:36%;right:44%;top:27%;bottom:9%}
- .mage-gallery-stage .mage-gallery-hero{--hero-factor:2.3;height:230px}
- .mage-gallery-details{top:70px;bottom:max(12px,env(safe-area-inset-bottom));width:42%;right:max(16px,var(--home-safe-right));gap:8px}
- .mage-info-card{padding:10px;overflow:visible;border-radius:7px}
- .mage-info-card h2{font-size:24px;letter-spacing:.3px}
- .mage-identity{font-size:12px;line-height:1.3;margin-top:4px}
- .mage-info-divider{margin:8px 0}
- .mage-info-description{font-size:12px;line-height:1.35;margin-bottom:8px}
- .mage-power{gap:8px}
- .mage-power-icon{width:28px;height:28px}
- .mage-power-icon:before{inset:1px}
- .mage-power-icon .ui-icon{width:20px;height:20px}
- .mage-power h3{font-size:14px;line-height:1.2;margin:0 0 4px}
- .mage-power p{font-size:12px;line-height:1.35}
- .mage-power+.mage-power{padding-top:8px;margin-top:8px}
- .mage-selected:disabled{height:48px;font-size:17px;gap:10px;width:90%}
- .mage-selected .ui-icon{width:21px;height:21px}
+@media (max-height: 600px) and (orientation: landscape) {
+  .mage-gallery {
+    --gallery-edge: max(16px, var(--home-safe-left));
+  }
+  .mage-gallery .home-nav {
+    left: var(--gallery-edge);
+    width: 116px;
+    top: 30%;
+  }
+  .mage-gallery .home-nav button {
+    height: 48px;
+    min-height: 48px;
+    padding: 6px 10px;
+    gap: 8px;
+    font-size: 14px;
+  }
+  .mage-gallery .home-nav .ui-icon {
+    width: 23px;
+    height: 23px;
+  }
+  .mage-gallery-heading {
+    left: max(18.5%, calc(var(--home-safe-left) + 124px));
+    right: 45%;
+    top: 20%;
+    text-align: left;
+  }
+  .mage-gallery-heading h1 {
+    justify-content: flex-start;
+    font-size: 23px;
+    letter-spacing: 3px;
+    gap: 10px;
+  }
+  .mage-gallery-heading h1:before,
+  .mage-gallery-heading h1:after {
+    width: 24px;
+  }
+  .mage-gallery-heading p {
+    font-size: 11px;
+    line-height: 1.35;
+    margin-top: 4px;
+    white-space: normal;
+  }
+  .mage-gallery-roster {
+    left: max(18.5%, calc(var(--home-safe-left) + 124px));
+    width: 17%;
+    top: 33%;
+    gap: 7px;
+  }
+  .mage-gallery-card {
+    height: 48px;
+    padding: 1px 4px;
+    gap: 3px;
+  }
+  .mage-gallery-card > .portrait-window {
+    width: 36px;
+    height: 46px;
+    --portrait-factor: 0.55;
+  }
+  .mage-gallery-card strong {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .mage-card-check {
+    right: 4px;
+    bottom: 2px;
+    width: 10px;
+    height: 10px;
+  }
+  .mage-gallery-stage {
+    left: 36%;
+    right: 44%;
+    top: 27%;
+    bottom: 9%;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 2.3;
+    height: 230px;
+  }
+  .mage-gallery-details {
+    top: 70px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    width: 42%;
+    right: max(16px, var(--home-safe-right));
+    gap: 8px;
+  }
+  .mage-info-card {
+    padding: 10px;
+    overflow: visible;
+    border-radius: 7px;
+  }
+  .mage-info-card h2 {
+    font-size: 24px;
+    letter-spacing: 0.3px;
+  }
+  .mage-identity {
+    font-size: 12px;
+    line-height: 1.3;
+    margin-top: 4px;
+  }
+  .mage-info-divider {
+    margin: 8px 0;
+  }
+  .mage-info-description {
+    font-size: 12px;
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+  .mage-power {
+    gap: 8px;
+  }
+  .mage-power-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .mage-power-icon:before {
+    inset: 1px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .mage-power h3 {
+    font-size: 14px;
+    line-height: 1.2;
+    margin: 0 0 4px;
+  }
+  .mage-power p {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .mage-power + .mage-power {
+    padding-top: 8px;
+    margin-top: 8px;
+  }
+  .mage-selected:disabled {
+    height: 48px;
+    font-size: 17px;
+    gap: 10px;
+    width: 90%;
+  }
+  .mage-selected .ui-icon {
+    width: 21px;
+    height: 21px;
+  }
 }
-@media(max-height:380px) and (orientation:landscape){.mage-info-description{display:none}}
+@media (max-height: 380px) and (orientation: landscape) {
+  .mage-info-description {
+    display: none;
+  }
+}
 /* Short/narrow phones keep 48px choices and the preview beside full-width ability text. */
-@media(max-width:740px) and (orientation:landscape),(max-height:350px) and (orientation:landscape){
- .mage-gallery{--compact-left:max(12px,var(--home-safe-left));--compact-right:max(12px,var(--home-safe-right));--compact-width:calc(100% - var(--compact-left) - var(--compact-right))}
- .is-mage-gallery .home-header{height:60px;padding:7px var(--compact-right, max(12px,var(--home-safe-right))) 0 max(12px,var(--home-safe-left))}
- .is-mage-gallery .home-brand .sorcerift-brand{width:162px}
- .mage-gallery .home-nav{left:var(--compact-left);right:var(--compact-right);top:64px;width:auto;grid-template-columns:repeat(4,1fr);gap:6px}
- .mage-gallery .home-nav button{display:flex;justify-content:center;height:48px;font-size:13px;gap:8px}
- .mage-gallery-heading{left:var(--compact-left);right:var(--compact-right);top:118px;display:flex;align-items:center;gap:14px}
- .mage-gallery-heading h1{font-size:19px;gap:0;flex:none}
- .mage-gallery-heading h1:before,.mage-gallery-heading h1:after{display:none}
- .mage-gallery-heading p{margin:0;font-size:10px;white-space:normal;line-height:1.3}
- .mage-gallery-roster{left:var(--compact-left);top:148px;width:calc(var(--compact-width)*.29);grid-template-columns:1fr 1fr;gap:8px}
- .mage-gallery-card{height:48px;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:1px 3px 4px}
- .mage-gallery-card>.portrait-window{width:38px;height:30px;--portrait-factor:.36}
- .mage-gallery-card strong{font-size:11px}
- .mage-card-check{width:8px;height:8px}
- .mage-gallery-stage{left:calc(var(--compact-left) + var(--compact-width)*.30);right:calc(var(--compact-right) + var(--compact-width)*.48 + 8px);top:146px;bottom:58px;--stage-feet:82%}
- .mage-gallery-stage .mage-gallery-hero{--hero-factor:1.3;height:145px}
- .mage-gallery-details{top:148px;bottom:10px;right:var(--compact-right);width:calc(var(--compact-width)*.48);display:block}
- .mage-info-card{height:100%;padding:6px;overflow:visible}
- .mage-info-card h2{font-size:20px;line-height:1.15;margin-bottom:4px}
- .mage-identity,.mage-info-description,.mage-info-divider{display:none}
- .mage-power{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:6px;row-gap:1px;align-items:center}
- .mage-power>div{display:contents}
- .mage-power-icon{width:20px;height:20px}
- .mage-power-icon .ui-icon{width:16px;height:16px}
- .mage-power h3{grid-column:2;font-size:13px;line-height:1.2;margin:0;min-width:0}
- .mage-power p{grid-column:1/-1;font-size:12px;line-height:1.25}
- .mage-power+.mage-power{padding-top:2px;margin-top:2px}
- .mage-selected:disabled{position:fixed;left:var(--compact-left);right:auto;top:auto;bottom:10px;width:calc(var(--compact-width)*.50);margin:0;font-size:14px;height:48px}
+@media (max-width: 740px) and (orientation: landscape),
+  (max-height: 350px) and (orientation: landscape) {
+  .mage-gallery {
+    --compact-left: max(12px, var(--home-safe-left));
+    --compact-right: max(12px, var(--home-safe-right));
+    --compact-width: calc(100% - var(--compact-left) - var(--compact-right));
+  }
+  .is-mage-gallery .home-header {
+    height: 60px;
+    padding: 7px var(--compact-right, max(12px, var(--home-safe-right))) 0
+      max(12px, var(--home-safe-left));
+  }
+  .is-mage-gallery .home-brand .sorcerift-brand {
+    width: 162px;
+  }
+  .mage-gallery .home-nav {
+    left: var(--compact-left);
+    right: var(--compact-right);
+    top: 64px;
+    width: auto;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+  .mage-gallery .home-nav button {
+    display: flex;
+    justify-content: center;
+    height: 48px;
+    font-size: 13px;
+    gap: 8px;
+  }
+  .mage-gallery-heading {
+    left: var(--compact-left);
+    right: var(--compact-right);
+    top: 118px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .mage-gallery-heading h1 {
+    font-size: 19px;
+    gap: 0;
+    flex: none;
+  }
+  .mage-gallery-heading h1:before,
+  .mage-gallery-heading h1:after {
+    display: none;
+  }
+  .mage-gallery-heading p {
+    margin: 0;
+    font-size: 10px;
+    white-space: normal;
+    line-height: 1.3;
+  }
+  .mage-gallery-roster {
+    left: var(--compact-left);
+    top: 148px;
+    width: calc(var(--compact-width) * 0.29);
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .mage-gallery-card {
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 0;
+    padding: 1px 3px 4px;
+  }
+  .mage-gallery-card > .portrait-window {
+    width: 38px;
+    height: 30px;
+    --portrait-factor: 0.36;
+  }
+  .mage-gallery-card strong {
+    font-size: 11px;
+  }
+  .mage-card-check {
+    width: 8px;
+    height: 8px;
+  }
+  .mage-gallery-stage {
+    left: calc(var(--compact-left) + var(--compact-width) * 0.3);
+    right: calc(var(--compact-right) + var(--compact-width) * 0.48 + 8px);
+    top: 146px;
+    bottom: 58px;
+    --stage-feet: 82%;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 1.3;
+    height: 145px;
+  }
+  .mage-gallery-details {
+    top: 148px;
+    bottom: 10px;
+    right: var(--compact-right);
+    width: calc(var(--compact-width) * 0.48);
+    display: block;
+  }
+  .mage-info-card {
+    height: 100%;
+    padding: 6px;
+    overflow: visible;
+  }
+  .mage-info-card h2 {
+    font-size: 20px;
+    line-height: 1.15;
+    margin-bottom: 4px;
+  }
+  .mage-identity,
+  .mage-info-description,
+  .mage-info-divider {
+    display: none;
+  }
+  .mage-power {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    column-gap: 6px;
+    row-gap: 1px;
+    align-items: center;
+  }
+  .mage-power > div {
+    display: contents;
+  }
+  .mage-power-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 16px;
+    height: 16px;
+  }
+  .mage-power h3 {
+    grid-column: 2;
+    font-size: 13px;
+    line-height: 1.2;
+    margin: 0;
+    min-width: 0;
+  }
+  .mage-power p {
+    grid-column: 1/-1;
+    font-size: 12px;
+    line-height: 1.25;
+  }
+  .mage-power + .mage-power {
+    padding-top: 2px;
+    margin-top: 2px;
+  }
+  .mage-selected:disabled {
+    position: fixed;
+    left: var(--compact-left);
+    right: auto;
+    top: auto;
+    bottom: 10px;
+    width: calc(var(--compact-width) * 0.5);
+    margin: 0;
+    font-size: 14px;
+    height: 48px;
+  }
 }
-@media(min-height:360px) and (max-width:740px) and (orientation:landscape){
- .mage-identity{display:block;font-size:12px;line-height:1.3;margin:0 0 8px}
- .mage-gallery-stage .mage-gallery-hero{--hero-factor:1.65;height:165px}
+@media (min-height: 360px) and (max-width: 740px) and (orientation: landscape) {
+  .mage-identity {
+    display: block;
+    font-size: 12px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 1.65;
+    height: 165px;
+  }
 }
-@media(orientation:portrait){.is-mage-gallery .home-header{position:fixed;top:0;left:0;right:0}.mage-gallery{overflow-y:auto;overscroll-behavior:contain;padding-bottom:24px}.mage-gallery .home-world{position:fixed;background-position:40% center}.mage-gallery .home-nav{position:fixed;left:max(12px,var(--home-safe-left));right:max(12px,var(--home-safe-right));top:90px;width:auto;grid-template-columns:repeat(4,1fr)}.mage-gallery-heading{position:relative;left:auto;right:auto;top:auto;margin:172px 16px 18px;text-align:center}.mage-gallery-heading h1{font-size:29px;letter-spacing:4px;gap:15px}.mage-gallery-heading h1:before,.mage-gallery-heading h1:after{width:36px}.mage-gallery-heading p{font-size:13px;margin-top:8px}.mage-gallery-roster{position:relative;left:auto;top:auto;width:auto;margin:0 16px;grid-template-columns:1fr 1fr;gap:10px}.mage-gallery-card{height:74px;gap:4px;padding:3px 8px}.mage-gallery-card>.portrait-window{height:65px;width:51px;--portrait-factor:.75}.mage-gallery-card strong{font-size:13px}.mage-card-check{width:12px;height:12px;right:5px;bottom:5px}.mage-gallery-stage{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:min(340px,calc(100% - 32px));height:310px;margin:12px auto 0;--stage-feet:70%}.mage-gallery-stage .mage-gallery-hero{--hero-factor:3;height:280px}.mage-stage-island{top:var(--stage-feet)}.mage-gallery-details{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin:0 16px;gap:16px}.mage-info-card{overflow:visible;flex:auto;padding:23px}.mage-info-card h2{font-size:31px}.mage-identity{font-size:17px}.mage-info-description{font-size:14px}.mage-power{gap:13px}.mage-power h3{font-size:19px}.mage-power p{font-size:14px}.mage-power-icon{width:50px;height:50px}.mage-power-icon .ui-icon{width:30px;height:30px}.mage-selected:disabled{height:58px;font-size:20px}.mage-gallery .home-nav button{background:#44325cc9}.mage-gallery .home-nav button[aria-current]{background:#c78cf1}}
-@media(max-width:350px) and (orientation:portrait){.mage-gallery .home-nav{top:75px}.mage-gallery-heading{margin-top:152px}.mage-gallery-heading p{font-size:12px}.mage-gallery-roster{margin:0 12px}.mage-gallery-card{padding-left:3px;padding-right:3px}.mage-gallery-card>.portrait-window{width:41px}.mage-gallery-card strong{font-size:12px}.mage-gallery-stage{height:270px}.mage-gallery-stage .mage-gallery-hero{--hero-factor:2.5}.mage-gallery-details{margin:0 12px}.mage-info-card{padding:19px}}
-@media(prefers-reduced-motion:reduce){.mage-gallery *{animation:none!important;transition:none!important}}
-.reduced .mage-gallery *{animation:none!important;transition:none!important}
+@media (orientation: portrait) {
+  .is-mage-gallery .home-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .mage-gallery {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 24px;
+  }
+  .mage-gallery .home-world {
+    position: fixed;
+    background-position: 40% center;
+  }
+  .mage-gallery .home-nav {
+    position: fixed;
+    left: max(12px, var(--home-safe-left));
+    right: max(12px, var(--home-safe-right));
+    top: 90px;
+    width: auto;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .mage-gallery-heading {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    margin: 172px 16px 18px;
+    text-align: center;
+  }
+  .mage-gallery-heading h1 {
+    font-size: 29px;
+    letter-spacing: 4px;
+    gap: 15px;
+  }
+  .mage-gallery-heading h1:before,
+  .mage-gallery-heading h1:after {
+    width: 36px;
+  }
+  .mage-gallery-heading p {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .mage-gallery-roster {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    margin: 0 16px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .mage-gallery-card {
+    height: 74px;
+    gap: 4px;
+    padding: 3px 8px;
+  }
+  .mage-gallery-card > .portrait-window {
+    height: 65px;
+    width: 51px;
+    --portrait-factor: 0.75;
+  }
+  .mage-gallery-card strong {
+    font-size: 13px;
+  }
+  .mage-card-check {
+    width: 12px;
+    height: 12px;
+    right: 5px;
+    bottom: 5px;
+  }
+  .mage-gallery-stage {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: min(340px, calc(100% - 32px));
+    height: 310px;
+    margin: 12px auto 0;
+    --stage-feet: 70%;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 3;
+    height: 280px;
+  }
+  .mage-stage-island {
+    top: var(--stage-feet);
+  }
+  .mage-gallery-details {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: auto;
+    margin: 0 16px;
+    gap: 16px;
+  }
+  .mage-info-card {
+    overflow: visible;
+    flex: auto;
+    padding: 23px;
+  }
+  .mage-info-card h2 {
+    font-size: 31px;
+  }
+  .mage-identity {
+    font-size: 17px;
+  }
+  .mage-info-description {
+    font-size: 14px;
+  }
+  .mage-power {
+    gap: 13px;
+  }
+  .mage-power h3 {
+    font-size: 19px;
+  }
+  .mage-power p {
+    font-size: 14px;
+  }
+  .mage-power-icon {
+    width: 50px;
+    height: 50px;
+  }
+  .mage-power-icon .ui-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .mage-selected:disabled {
+    height: 58px;
+    font-size: 20px;
+  }
+  .mage-gallery .home-nav button {
+    background: #44325cc9;
+  }
+  .mage-gallery .home-nav button[aria-current] {
+    background: #c78cf1;
+  }
+}
+@media (max-width: 350px) and (orientation: portrait) {
+  .mage-gallery .home-nav {
+    top: 75px;
+  }
+  .mage-gallery-heading {
+    margin-top: 152px;
+  }
+  .mage-gallery-heading p {
+    font-size: 12px;
+  }
+  .mage-gallery-roster {
+    margin: 0 12px;
+  }
+  .mage-gallery-card {
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+  .mage-gallery-card > .portrait-window {
+    width: 41px;
+  }
+  .mage-gallery-card strong {
+    font-size: 12px;
+  }
+  .mage-gallery-stage {
+    height: 270px;
+  }
+  .mage-gallery-stage .mage-gallery-hero {
+    --hero-factor: 2.5;
+  }
+  .mage-gallery-details {
+    margin: 0 12px;
+  }
+  .mage-info-card {
+    padding: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mage-gallery * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.reduced .mage-gallery * {
+  animation: none !important;
+  transition: none !important;
+}
 
-.mage-gallery-card:focus-visible:before{box-shadow:inset 0 0 0 2px #ffe3b1}
-@media(orientation:portrait) and (min-width:801px){.mage-gallery .home-nav{top:130px}.mage-gallery-heading{margin-top:230px}}
+.mage-gallery-card:focus-visible:before {
+  box-shadow: inset 0 0 0 2px #ffe3b1;
+}
+@media (orientation: portrait) and (min-width: 801px) {
+  .mage-gallery .home-nav {
+    top: 130px;
+  }
+  .mage-gallery-heading {
+    margin-top: 230px;
+  }
+}
 
-.mage-info-card:focus-visible{outline:2px solid #ffe3b1;outline-offset:2px}
+.mage-info-card:focus-visible {
+  outline: 2px solid #ffe3b1;
+  outline-offset: 2px;
+}

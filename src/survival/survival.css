@@ -1,28 +1,622 @@
-
-.practice-modes,.survival-setup{isolation:isolate;color:#efe4fa}.practice-modes{position:absolute;inset:0;padding:clamp(120px,20vh,180px) max(5%,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(5%,env(safe-area-inset-left));overflow:auto;overscroll-behavior:none;touch-action:pinch-zoom}.survival-setup{position:relative;height:100dvh}
-.practice-modes header,.survival-setup header{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative}
-.practice-modes h1,.survival-setup h1{font:32px Georgia,serif;color:#f1d49b;margin:6px 0 18px}
-.practice-modes button,.survival-setup button,.survival-dialog button{min-height:48px;border:1px solid #9279b8;background:#211b37ee;border-radius:8px;padding:10px 16px;color:#f2e9ff}
-.practice-modes button:focus-visible,.survival-setup button:focus-visible,.survival-dialog button:focus-visible{outline:3px solid #e8c98d;outline-offset:3px}
-.practice-mode-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;position:relative;max-width:950px;margin:30px auto 0}
-.practice-mode-cards button{min-height:220px;background:linear-gradient(135deg,#31204dee,#17152df5);box-shadow:0 10px 40px #09051288}
-.practice-mode-cards h2{color:#ebcb91;font-size:24px}.practice-mode-cards p{font-size:19px}.practice-mode-cards small{color:#cbbfe0}.mode-rune{font-size:48px;color:#c39dff}
-.survival-setup{padding:24px 4% 90px}.survival-setup-grid{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:20px;position:relative;margin-top:14px}.survival-setup-grid h2{font:12px monospace;letter-spacing:2px;color:#e4c489}
-.survival-mages,.survival-difficulties{display:grid;gap:8px}.survival-mages button{display:flex;gap:12px;align-items:center;text-align:left;padding:4px 10px}.survival-mages .portrait-window{width:48px;height:52px;--portrait-factor:.65}.survival-mages span{font-size:16px}.survival-mages small,.survival-difficulties small{display:block;font-size:12px;color:#c8bddc;margin-top:4px}
-.survival-setup button[aria-pressed=true]{border:2px solid #d6b3ff;box-shadow:0 0 16px #9e54d455}.survival-setup .map-selection{margin:0;padding:0;border:0}.survival-setup .map-selection legend{display:none}.survival-setup .map-choices{display:grid;grid-template-columns:1fr;gap:8px}.survival-setup .map-choice{height:76px;min-height:64px;text-align:left;background-position:center;background-size:cover}.survival-difficulties button{text-align:left;min-height:76px}
-.survival-setup footer{position:absolute;left:4%;right:4%;bottom:14px;height:auto;border:0;display:flex;align-items:center;gap:20px;font-size:13px;color:#dfd2ed}.survival-setup footer strong{display:block;font-size:22px;color:#f0d49a}.survival-setup footer small{display:block;font-size:11px;margin-top:3px}.survival-setup footer .play-button{width:230px;margin-left:auto;background:#e6c68d;color:#251933}
-.survival-hud{position:absolute;z-index:30;left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right));top:max(8px,env(safe-area-inset-top));display:flex;align-items:start;gap:14px;pointer-events:none}.survival-hud button{pointer-events:auto;border:1px solid #b99bcf;background:#201a35ed;border-radius:7px;min-width:48px;min-height:48px;margin-left:auto}
-.survival-player{display:flex;align-items:center;width:230px;gap:8px;padding:4px 10px;background:#1d1833ef;border:1px solid #ac92c2;border-radius:6px}.survival-player>.portrait-window{height:60px;width:42px;--portrait-factor:.6}.survival-player>div:last-child{flex:1}.survival-player strong{font-size:13px}.survival-player .health-label{font-size:19px;margin:4px 0}
-.survival-counters{display:flex;gap:18px;background:#201a35ef;border:1px solid #88759f;padding:10px 16px;border-radius:6px}.survival-counters span{font:10px monospace;color:#e0c9a3;display:grid;gap:5px;text-align:center}.survival-counters b{font:22px monospace;color:#fff2de}
-.survival-boss{position:absolute;z-index:28;top:92px;left:50%;transform:translateX(-50%);width:min(410px,70%);padding:6px 12px;background:#21152def;border:1px solid #bb8ec8;border-radius:6px}.survival-boss>div{display:flex;justify-content:space-between;gap:8px}.survival-boss strong{font-size:14px;color:#f5d5ea}.survival-boss small,.survival-boss>span{font:9px monospace;color:#e3cce9}.survival-boss progress{width:100%;height:10px;accent-color:#c48be5}.survival-boss>span{display:block;text-align:right}
-.survival-announcement{position:absolute;z-index:26;left:50%;top:155px;transform:translateX(-50%);padding:8px 18px;background:#281c3be8;border:1px solid #ddbb83;color:#f4ddb6;font:15px Georgia,serif;text-align:center;pointer-events:none;max-width:70%}.survival-control-note{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font:9px monospace;color:#e2d6ef;pointer-events:none}
-.survival-overlay{position:absolute;z-index:70;inset:0;display:flex;align-items:center;justify-content:center;background:#0c081567;padding:8px}.survival-dialog{background:#20182ff5;border:1px solid #bf9bc9;border-radius:10px;padding:22px;width:min(550px,95%);max-height:calc(100dvh - 16px);overflow:auto}.survival-dialog h1{font:28px Georgia,serif;color:#efd19c;margin:10px 0}.survival-dialog>button{width:100%;margin:6px 0}.survival-dialog .play-button{background:#e8c991;color:#261735}.survival-dialog dl{display:flex;gap:8px;justify-content:space-between}.survival-dialog dl>div{text-align:center}.survival-dialog dt{font-size:11px;color:#cbb9dc}.survival-dialog dd{margin:5px 0;font-size:22px;color:#f1d6a9}.survival-best{color:#d4b2fb;font-size:13px}.survival-dialog summary{min-height:48px;align-content:center;cursor:pointer}.survival-loading,.survival-error{position:absolute;z-index:40;top:42%;left:50%;transform:translateX(-50%);background:#221a35ed;padding:20px;border:1px solid #be9ce0}
-@media(max-height:500px) and (orientation:landscape){
- .practice-modes{padding-top:76px;padding-bottom:max(8px,env(safe-area-inset-bottom))}.practice-modes h1{font-size:25px;margin:2px 0}.practice-mode-cards{margin:10px auto 0;gap:18px}.practice-mode-cards button{min-height:clamp(128px,44dvh,174px);padding:8px 14px}.practice-mode-cards h2{font-size:20px;margin:8px}.practice-mode-cards p{font-size:15px;margin:8px}.mode-rune{font-size:30px}
- .survival-setup{padding:10px 3% 62px}.survival-setup h1{font-size:24px;margin:2px 0}.survival-setup-grid{gap:12px;margin-top:5px}.survival-setup-grid h2{font-size:10px;margin:5px 0}.survival-mages,.survival-difficulties{gap:5px}.survival-mages button{height:48px;min-height:48px;padding:1px 8px;gap:5px}.survival-mages .portrait-window{height:43px;width:36px;--portrait-factor:.5}.survival-mages span{font-size:13px}.survival-mages small,.survival-difficulties small{font-size:10px;margin-top:2px}.survival-setup .map-choice{height:63px;min-height:48px;padding:6px 10px}.survival-setup .map-choice strong{font-size:13px}.survival-setup .map-choice small{font-size:8px}.survival-difficulties button{height:64px;min-height:48px;padding:7px 10px}.survival-setup footer{bottom:7px;left:3%;right:3%;font-size:10px}.survival-setup footer strong{font-size:16px;display:inline;margin-left:8px}.survival-setup footer small{font-size:9px}.survival-setup footer .play-button{min-height:48px;padding:10px 16px}
- .survival-player{width:190px;padding:3px 8px}.survival-player>.portrait-window{height:45px;width:32px;--portrait-factor:.5}.survival-player strong{font-size:11px}.survival-player .health-label{font-size:15px;margin:2px 0}.survival-player .health-label small{font-size:9px}.survival-counters{padding:6px 10px;gap:16px}.survival-counters span{font-size:8px;gap:3px}.survival-counters b{font-size:18px}.survival-boss{top:67px;padding:4px 9px;width:min(360px,65%)}.survival-boss strong{font-size:12px}.survival-boss small{font-size:8px}.survival-boss>span{font-size:8px}.survival-announcement{top:124px;font-size:12px;padding:5px 14px}.survival-control-note{font-size:7px;bottom:4px}.survival-dialog{padding:12px 18px}.survival-dialog h1{font-size:23px;margin:6px 0}.survival-dialog p{font-size:12px;margin:7px 0}.survival-dialog dl{margin:10px 0}.survival-dialog dd{font-size:19px}.survival-dialog>button{margin:4px 0}
+.practice-modes,
+.survival-setup {
+  isolation: isolate;
+  color: #efe4fa;
 }
-@media(max-width:600px) and (orientation:portrait){.practice-modes{padding-top:90px}.practice-modes h1{font-size:26px;margin:4px 0}.practice-mode-cards{grid-template-columns:1fr;gap:12px;margin-top:16px}.practice-mode-cards button{min-height:clamp(132px,27dvh,220px)}.practice-mode-cards h2{font-size:21px;margin:6px 0}.practice-mode-cards p{font-size:15px;margin:6px 0}.mode-rune{font-size:28px}.survival-setup{overflow:auto;padding-bottom:110px}.survival-setup-grid{grid-template-columns:1fr}.survival-setup footer{position:fixed;background:#21182ff2;padding:10px;left:0;right:0;bottom:0}.survival-setup footer .play-button{width:170px}.survival-counters{gap:8px;padding:8px}.survival-player{width:165px}.survival-hud{gap:6px}.survival-boss{top:100px;width:88%}.survival-announcement{top:180px}}
+.practice-modes {
+  position: absolute;
+  inset: 0;
+  padding: clamp(120px, 20vh, 180px) max(5%, env(safe-area-inset-right))
+    max(20px, env(safe-area-inset-bottom)) max(5%, env(safe-area-inset-left));
+  overflow: auto;
+  overscroll-behavior: none;
+  touch-action: pinch-zoom;
+}
+.survival-setup {
+  position: relative;
+  height: 100dvh;
+}
+.practice-modes header,
+.survival-setup header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+.practice-modes h1,
+.survival-setup h1 {
+  font:
+    32px Georgia,
+    serif;
+  color: #f1d49b;
+  margin: 6px 0 18px;
+}
+.practice-modes button,
+.survival-setup button,
+.survival-dialog button {
+  min-height: 48px;
+  border: 1px solid #9279b8;
+  background: #211b37ee;
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: #f2e9ff;
+}
+.practice-modes button:focus-visible,
+.survival-setup button:focus-visible,
+.survival-dialog button:focus-visible {
+  outline: 3px solid #e8c98d;
+  outline-offset: 3px;
+}
+.practice-mode-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  position: relative;
+  max-width: 950px;
+  margin: 30px auto 0;
+}
+.practice-mode-cards button {
+  min-height: 220px;
+  background: linear-gradient(135deg, #31204dee, #17152df5);
+  box-shadow: 0 10px 40px #09051288;
+}
+.practice-mode-cards h2 {
+  color: #ebcb91;
+  font-size: 24px;
+}
+.practice-mode-cards p {
+  font-size: 19px;
+}
+.practice-mode-cards small {
+  color: #cbbfe0;
+}
+.mode-rune {
+  font-size: 48px;
+  color: #c39dff;
+}
+.survival-setup {
+  padding: 24px 4% 90px;
+}
+.survival-setup-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 20px;
+  position: relative;
+  margin-top: 14px;
+}
+.survival-setup-grid h2 {
+  font: 12px monospace;
+  letter-spacing: 2px;
+  color: #e4c489;
+}
+.survival-mages,
+.survival-difficulties {
+  display: grid;
+  gap: 8px;
+}
+.survival-mages button {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  padding: 4px 10px;
+}
+.survival-mages .portrait-window {
+  width: 48px;
+  height: 52px;
+  --portrait-factor: 0.65;
+}
+.survival-mages span {
+  font-size: 16px;
+}
+.survival-mages small,
+.survival-difficulties small {
+  display: block;
+  font-size: 12px;
+  color: #c8bddc;
+  margin-top: 4px;
+}
+.survival-setup button[aria-pressed='true'] {
+  border: 2px solid #d6b3ff;
+  box-shadow: 0 0 16px #9e54d455;
+}
+.survival-setup .map-selection {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.survival-setup .map-selection legend {
+  display: none;
+}
+.survival-setup .map-choices {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.survival-setup .map-choice {
+  height: 76px;
+  min-height: 64px;
+  text-align: left;
+  background-position: center;
+  background-size: cover;
+}
+.survival-difficulties button {
+  text-align: left;
+  min-height: 76px;
+}
+.survival-setup footer {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 14px;
+  height: auto;
+  border: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: #dfd2ed;
+}
+.survival-setup footer strong {
+  display: block;
+  font-size: 22px;
+  color: #f0d49a;
+}
+.survival-setup footer small {
+  display: block;
+  font-size: 11px;
+  margin-top: 3px;
+}
+.survival-setup footer .play-button {
+  width: 230px;
+  margin-left: auto;
+  background: #e6c68d;
+  color: #251933;
+}
+.survival-hud {
+  position: absolute;
+  z-index: 30;
+  left: max(10px, env(safe-area-inset-left));
+  right: max(10px, env(safe-area-inset-right));
+  top: max(8px, env(safe-area-inset-top));
+  display: flex;
+  align-items: start;
+  gap: 14px;
+  pointer-events: none;
+}
+.survival-hud button {
+  pointer-events: auto;
+  border: 1px solid #b99bcf;
+  background: #201a35ed;
+  border-radius: 7px;
+  min-width: 48px;
+  min-height: 48px;
+  margin-left: auto;
+}
+.survival-player {
+  display: flex;
+  align-items: center;
+  width: 230px;
+  gap: 8px;
+  padding: 4px 10px;
+  background: #1d1833ef;
+  border: 1px solid #ac92c2;
+  border-radius: 6px;
+}
+.survival-player > .portrait-window {
+  height: 60px;
+  width: 42px;
+  --portrait-factor: 0.6;
+}
+.survival-player > div:last-child {
+  flex: 1;
+}
+.survival-player strong {
+  font-size: 13px;
+}
+.survival-player .health-label {
+  font-size: 19px;
+  margin: 4px 0;
+}
+.survival-counters {
+  display: flex;
+  gap: 18px;
+  background: #201a35ef;
+  border: 1px solid #88759f;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+.survival-counters span {
+  font: 10px monospace;
+  color: #e0c9a3;
+  display: grid;
+  gap: 5px;
+  text-align: center;
+}
+.survival-counters b {
+  font: 22px monospace;
+  color: #fff2de;
+}
+.survival-boss {
+  position: absolute;
+  z-index: 28;
+  top: 92px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(410px, 70%);
+  padding: 6px 12px;
+  background: #21152def;
+  border: 1px solid #bb8ec8;
+  border-radius: 6px;
+}
+.survival-boss > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.survival-boss strong {
+  font-size: 14px;
+  color: #f5d5ea;
+}
+.survival-boss small,
+.survival-boss > span {
+  font: 9px monospace;
+  color: #e3cce9;
+}
+.survival-boss progress {
+  width: 100%;
+  height: 10px;
+  accent-color: #c48be5;
+}
+.survival-boss > span {
+  display: block;
+  text-align: right;
+}
+.survival-announcement {
+  position: absolute;
+  z-index: 26;
+  left: 50%;
+  top: 155px;
+  transform: translateX(-50%);
+  padding: 8px 18px;
+  background: #281c3be8;
+  border: 1px solid #ddbb83;
+  color: #f4ddb6;
+  font:
+    15px Georgia,
+    serif;
+  text-align: center;
+  pointer-events: none;
+  max-width: 70%;
+}
+.survival-control-note {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 9px monospace;
+  color: #e2d6ef;
+  pointer-events: none;
+}
+.survival-overlay {
+  position: absolute;
+  z-index: 70;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0c081567;
+  padding: 8px;
+}
+.survival-dialog {
+  background: #20182ff5;
+  border: 1px solid #bf9bc9;
+  border-radius: 10px;
+  padding: 22px;
+  width: min(550px, 95%);
+  max-height: calc(100dvh - 16px);
+  overflow: auto;
+}
+.survival-dialog h1 {
+  font:
+    28px Georgia,
+    serif;
+  color: #efd19c;
+  margin: 10px 0;
+}
+.survival-dialog > button {
+  width: 100%;
+  margin: 6px 0;
+}
+.survival-dialog .play-button {
+  background: #e8c991;
+  color: #261735;
+}
+.survival-dialog dl {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+.survival-dialog dl > div {
+  text-align: center;
+}
+.survival-dialog dt {
+  font-size: 11px;
+  color: #cbb9dc;
+}
+.survival-dialog dd {
+  margin: 5px 0;
+  font-size: 22px;
+  color: #f1d6a9;
+}
+.survival-best {
+  color: #d4b2fb;
+  font-size: 13px;
+}
+.survival-dialog summary {
+  min-height: 48px;
+  align-content: center;
+  cursor: pointer;
+}
+.survival-loading,
+.survival-error {
+  position: absolute;
+  z-index: 40;
+  top: 42%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #221a35ed;
+  padding: 20px;
+  border: 1px solid #be9ce0;
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .practice-modes {
+    padding-top: 76px;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+  .practice-modes h1 {
+    font-size: 25px;
+    margin: 2px 0;
+  }
+  .practice-mode-cards {
+    margin: 10px auto 0;
+    gap: 18px;
+  }
+  .practice-mode-cards button {
+    min-height: clamp(128px, 44dvh, 174px);
+    padding: 8px 14px;
+  }
+  .practice-mode-cards h2 {
+    font-size: 20px;
+    margin: 8px;
+  }
+  .practice-mode-cards p {
+    font-size: 15px;
+    margin: 8px;
+  }
+  .mode-rune {
+    font-size: 30px;
+  }
+  .survival-setup {
+    padding: 10px 3% 62px;
+  }
+  .survival-setup h1 {
+    font-size: 24px;
+    margin: 2px 0;
+  }
+  .survival-setup-grid {
+    gap: 12px;
+    margin-top: 5px;
+  }
+  .survival-setup-grid h2 {
+    font-size: 10px;
+    margin: 5px 0;
+  }
+  .survival-mages,
+  .survival-difficulties {
+    gap: 5px;
+  }
+  .survival-mages button {
+    height: 48px;
+    min-height: 48px;
+    padding: 1px 8px;
+    gap: 5px;
+  }
+  .survival-mages .portrait-window {
+    height: 43px;
+    width: 36px;
+    --portrait-factor: 0.5;
+  }
+  .survival-mages span {
+    font-size: 13px;
+  }
+  .survival-mages small,
+  .survival-difficulties small {
+    font-size: 10px;
+    margin-top: 2px;
+  }
+  .survival-setup .map-choice {
+    height: 63px;
+    min-height: 48px;
+    padding: 6px 10px;
+  }
+  .survival-setup .map-choice strong {
+    font-size: 13px;
+  }
+  .survival-setup .map-choice small {
+    font-size: 8px;
+  }
+  .survival-difficulties button {
+    height: 64px;
+    min-height: 48px;
+    padding: 7px 10px;
+  }
+  .survival-setup footer {
+    bottom: 7px;
+    left: 3%;
+    right: 3%;
+    font-size: 10px;
+  }
+  .survival-setup footer strong {
+    font-size: 16px;
+    display: inline;
+    margin-left: 8px;
+  }
+  .survival-setup footer small {
+    font-size: 9px;
+  }
+  .survival-setup footer .play-button {
+    min-height: 48px;
+    padding: 10px 16px;
+  }
+  .survival-player {
+    width: 190px;
+    padding: 3px 8px;
+  }
+  .survival-player > .portrait-window {
+    height: 45px;
+    width: 32px;
+    --portrait-factor: 0.5;
+  }
+  .survival-player strong {
+    font-size: 11px;
+  }
+  .survival-player .health-label {
+    font-size: 15px;
+    margin: 2px 0;
+  }
+  .survival-player .health-label small {
+    font-size: 9px;
+  }
+  .survival-counters {
+    padding: 6px 10px;
+    gap: 16px;
+  }
+  .survival-counters span {
+    font-size: 8px;
+    gap: 3px;
+  }
+  .survival-counters b {
+    font-size: 18px;
+  }
+  .survival-boss {
+    top: 67px;
+    padding: 4px 9px;
+    width: min(360px, 65%);
+  }
+  .survival-boss strong {
+    font-size: 12px;
+  }
+  .survival-boss small {
+    font-size: 8px;
+  }
+  .survival-boss > span {
+    font-size: 8px;
+  }
+  .survival-announcement {
+    top: 124px;
+    font-size: 12px;
+    padding: 5px 14px;
+  }
+  .survival-control-note {
+    font-size: 7px;
+    bottom: 4px;
+  }
+  .survival-dialog {
+    padding: 12px 18px;
+  }
+  .survival-dialog h1 {
+    font-size: 23px;
+    margin: 6px 0;
+  }
+  .survival-dialog p {
+    font-size: 12px;
+    margin: 7px 0;
+  }
+  .survival-dialog dl {
+    margin: 10px 0;
+  }
+  .survival-dialog dd {
+    font-size: 19px;
+  }
+  .survival-dialog > button {
+    margin: 4px 0;
+  }
+}
+@media (max-width: 600px) and (orientation: portrait) {
+  .practice-modes {
+    padding-top: 90px;
+  }
+  .practice-modes h1 {
+    font-size: 26px;
+    margin: 4px 0;
+  }
+  .practice-mode-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .practice-mode-cards button {
+    min-height: clamp(132px, 27dvh, 220px);
+  }
+  .practice-mode-cards h2 {
+    font-size: 21px;
+    margin: 6px 0;
+  }
+  .practice-mode-cards p {
+    font-size: 15px;
+    margin: 6px 0;
+  }
+  .mode-rune {
+    font-size: 28px;
+  }
+  .survival-setup {
+    overflow: auto;
+    padding-bottom: 110px;
+  }
+  .survival-setup-grid {
+    grid-template-columns: 1fr;
+  }
+  .survival-setup footer {
+    position: fixed;
+    background: #21182ff2;
+    padding: 10px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+  .survival-setup footer .play-button {
+    width: 170px;
+  }
+  .survival-counters {
+    gap: 8px;
+    padding: 8px;
+  }
+  .survival-player {
+    width: 165px;
+  }
+  .survival-hud {
+    gap: 6px;
+  }
+  .survival-boss {
+    top: 100px;
+    width: 88%;
+  }
+  .survival-announcement {
+    top: 180px;
+  }
+}
 
-.survival-player .survival-cooldown{float:right;margin-left:8px;font:10px/16px monospace;color:#ddc9ff}
-@media(max-height:500px) and (orientation:landscape){.survival-player .survival-cooldown{font-size:9px;line-height:14px}}
+.survival-player .survival-cooldown {
+  float: right;
+  margin-left: 8px;
+  font: 10px/16px monospace;
+  color: #ddc9ff;
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .survival-player .survival-cooldown {
+    font-size: 9px;
+    line-height: 14px;
+  }
+}

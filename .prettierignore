@@ -1,0 +1,15 @@
+dist/
+dist-staging/
+.wrangler/
+node_modules/
+package-lock.json
+
+# Generated or hash-checked data
+local-assets.json
+COMBAT-PROFILES.json
+src/game/*.json
+src/survival/navigation.json
+public/
+tests/arena-routes/
+tests/arena-routes.json
+archive/**/*.json
