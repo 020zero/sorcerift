@@ -74,8 +74,9 @@ from, so routes cannot go stale unnoticed.
 ## Rendering and audio
 
 React draws menus and the HUD. Phaser draws the world. The arena stonework and crystals are generated
-in code, which keeps downloads small. If the browser loses its graphics context, the game pauses until
-it returns.
+in code, which keeps downloads small. If the browser loses its graphics context, Training and
+Survival pause until it returns. An online match carries on, and your inputs stop until the picture is
+back.
 
 Music and ambience are loaded when needed and crossfaded. Survival adds a second music layer as a
 fight gets harder.

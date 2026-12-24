@@ -43,21 +43,19 @@ Pick a Mage, learn its signature spell, and fight across layered arenas with bre
 The server owns the match. Browsers send only their inputs, and draw a prediction while they wait.
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph Browser
-    UI[React UI] --> Client[Connection]
-    Client --> Scene[Phaser scene]
-    Scene --> Predict[Prediction and<br/>interpolation]
+    UI[React menus and HUD] --> Client[Connection]
+    Client --> Scene[Phaser scene<br/>prediction and interpolation]
   end
   subgraph Cloudflare
-    Worker[Worker<br/>routing, origin checks] --> Directory[(RoomDirectory<br/>codes and quick match)]
+    Worker[Worker<br/>routing, origin checks] --> Directory[(RoomDirectory<br/>codes, quick match)]
     Worker --> Room[(ArenaRoom<br/>one per match)]
   end
-  Client -- "inputs, 30 per second" --> Room
-  Room -- "snapshots, 15 per second" --> Client
-  Sim{{Shared TypeScript simulation}} -.-> Room
-  Sim -.-> Predict
-  Sim -.-> Solo[Offline Survival]
+  Client -- "create or join" --> Worker
+  Client <-- "inputs 30 per second<br/>snapshots 15 per second" --> Room
+  Room -.-> Sim{{Shared TypeScript simulation}}
+  Scene -.-> Sim
 ```
 
 **One simulation, three places.** The same TypeScript runs the online match on the server, offline
@@ -124,8 +122,8 @@ npm run check
 ```
 
 This runs the formatter check, both type checks, the linter and the unit tests. The same checks and a
-production build run on every push. The unit tests cover the simulation, netcode, server rooms, enemy
-AI and combat rules. Playwright scripts in [`tests/`](tests) drive the real game in a browser.
+production build run on every pull request and every push to `main`. The unit tests cover the
+simulation, netcode, server rooms, enemy AI and combat rules. Playwright scripts in [`tests/`](tests) drive the real game in a browser.
 
 ## Project layout
 
