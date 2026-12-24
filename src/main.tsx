@@ -13,5 +13,14 @@ import './guide-screen.css';
 import './arena-theme.css';
 import './gameplay-polish.css';
 
-const staging=import.meta.env.MODE==='staging';
-createRoot(document.getElementById('root')!).render(<React.StrictMode><App />{staging&&<aside className="environment-indicator" aria-label="TEST environment">TEST · STAGING</aside>}</React.StrictMode>);
+const staging = import.meta.env.MODE === 'staging';
+createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <App />
+    {staging && (
+      <aside className="environment-indicator" aria-label="TEST environment">
+        TEST · STAGING
+      </aside>
+    )}
+  </React.StrictMode>,
+);

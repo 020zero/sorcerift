@@ -7,6 +7,6 @@ export const TARGETING = Object.freeze({
   chainHysteresis: 24,
   touchFullRangePx: 90,
   touchCancelRadius: 1.6,
-  touchDeadZone: .08,
+  touchDeadZone: 0.08,
   meteorDescentHeight: 240,
 });

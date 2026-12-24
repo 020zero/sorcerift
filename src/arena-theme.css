@@ -1,24 +1,122 @@
 /* Shared SORCERIFT fantasy finish. Geometry, hit targets and HUD anchors stay intact. */
-.is-playing{--ui-gold:#e5c783;--ui-muted:#d9cde8;--ui-health:#65d72d;--rift-panel:linear-gradient(135deg,#17132ef2,#211b43e8);--rift-border:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 64'%3E%3Cpath d='M7 1H121L127 7V57L121 63H7L1 57V7Z' fill='none' stroke='%23dfc17e' stroke-width='1.5'/%3E%3Cpath d='M10 5H118L123 10V54L118 59H10L5 54V10Z' fill='none' stroke='%238a70ad' stroke-width='.8'/%3E%3Cpath d='M7 1L11 5L7 9L3 5ZM121 1L125 5L121 9L117 5ZM7 55L11 59L7 63L3 59ZM121 55L125 59L121 63L117 59Z' fill='%23efd7a5' stroke='%23997d50' stroke-width='.6'/%3E%3C/svg%3E")}
-.is-playing .player-hud,.is-playing .timer,.is-playing .target-hud,.is-playing .online-match-top button,.is-playing .topbar .icon-button,.is-playing .pause-button{background:var(--rift-panel);border:1px solid #ccb17f;border-image:var(--rift-border) 12 / 6px / 2px stretch;border-radius:5px;box-shadow:inset 0 0 0 3px #2e234c99,0 3px 8px #0c092e55;color:#f7edff}
-.is-playing .player-hud .portrait-window{background:linear-gradient(#30244d,#17132b);border-color:#b39ad577}
-.is-playing .player-hud .eyebrow{color:#fbf1ff;text-shadow:0 1px 2px #130e29;letter-spacing:.5px}
-.is-playing .health-label,.is-playing .timer strong{color:#fff7ea;text-shadow:0 1px 2px #0c0823}
-.is-playing .health-bar{background:#140f26;border:1px solid #c2a66d88;height:7px}
-.is-playing .health-bar span{background:linear-gradient(90deg,#3cb52d,#8ae539);box-shadow:inset 0 1px #c5fb9480}
-.is-playing .timer>span,.is-playing .target-hud>span{color:#edd5a6}
-.is-playing .timer small,.is-playing .target-hud small{color:#e3d5ee}
-.is-playing .vignette{background:linear-gradient(#16102e26,transparent 22%,transparent 80%,#1b133b38)}
-.is-playing .floating-controls .touch-stick{background:radial-gradient(circle,#6040986b,#251b4f96);border-color:#d5b9f2;box-shadow:inset 0 0 0 4px #3e2b6c55,inset 0 1px #f3dfff66,0 3px 9px #130d3444}
-.is-playing .floating-controls .touch-stick::before{border-color:#c2a0e955}
-.is-playing .floating-controls .touch-stick.is-resting{opacity:.38}
-.is-playing .floating-controls .touch-stick.is-active{opacity:.9}
-.is-playing .stick-thumb{background:radial-gradient(circle at 35% 25%,#b69bddbb,#74599bd9);border-color:#e9d3ff;color:#fff1ff;box-shadow:inset 0 1px #fff8,0 2px 5px #1b103866}
-.is-playing .stick-label{color:#f5e8ff;letter-spacing:.65px;text-shadow:0 1px 3px #100a24}
-.is-playing .touch-jump{background:radial-gradient(circle at 40% 25%,#594578ee,#251b49f5);border-color:#e1c692;color:#fff1ff;box-shadow:inset 0 0 0 4px #69509355,inset 0 1px #f7deff66,0 3px 7px #0e082b55}
-.is-playing .touch-ability{border-color:#e4c990;color:#fcf0ff;box-shadow:inset 0 1px #fff5,0 3px 8px #170c3d66}
-.is-playing .touch-ability::before{background:radial-gradient(circle at 40% 25%,#654984,#241a48);border-color:#b6a0dc}
-.is-playing .touch-ability:disabled::before{background:#251c40;border-color:#8874a4}
-.is-playing .touch-ability>span .ui-icon{color:#f0d8ff}
-.is-playing .touch-jump small,.is-playing .touch-ability small{color:#fff0ff;text-shadow:0 1px 2px #170e2c}
-.is-playing .skill-drag-guide{border-color:#f1d7a577}
+.is-playing {
+  --ui-gold: #e5c783;
+  --ui-muted: #d9cde8;
+  --ui-health: #65d72d;
+  --rift-panel: linear-gradient(135deg, #17132ef2, #211b43e8);
+  --rift-border: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 64'%3E%3Cpath d='M7 1H121L127 7V57L121 63H7L1 57V7Z' fill='none' stroke='%23dfc17e' stroke-width='1.5'/%3E%3Cpath d='M10 5H118L123 10V54L118 59H10L5 54V10Z' fill='none' stroke='%238a70ad' stroke-width='.8'/%3E%3Cpath d='M7 1L11 5L7 9L3 5ZM121 1L125 5L121 9L117 5ZM7 55L11 59L7 63L3 59ZM121 55L125 59L121 63L117 59Z' fill='%23efd7a5' stroke='%23997d50' stroke-width='.6'/%3E%3C/svg%3E");
+}
+.is-playing .player-hud,
+.is-playing .timer,
+.is-playing .target-hud,
+.is-playing .online-match-top button,
+.is-playing .topbar .icon-button,
+.is-playing .pause-button {
+  background: var(--rift-panel);
+  border: 1px solid #ccb17f;
+  border-image: var(--rift-border) 12 / 6px / 2px stretch;
+  border-radius: 5px;
+  box-shadow:
+    inset 0 0 0 3px #2e234c99,
+    0 3px 8px #0c092e55;
+  color: #f7edff;
+}
+.is-playing .player-hud .portrait-window {
+  background: linear-gradient(#30244d, #17132b);
+  border-color: #b39ad577;
+}
+.is-playing .player-hud .eyebrow {
+  color: #fbf1ff;
+  text-shadow: 0 1px 2px #130e29;
+  letter-spacing: 0.5px;
+}
+.is-playing .health-label,
+.is-playing .timer strong {
+  color: #fff7ea;
+  text-shadow: 0 1px 2px #0c0823;
+}
+.is-playing .health-bar {
+  background: #140f26;
+  border: 1px solid #c2a66d88;
+  height: 7px;
+}
+.is-playing .health-bar span {
+  background: linear-gradient(90deg, #3cb52d, #8ae539);
+  box-shadow: inset 0 1px #c5fb9480;
+}
+.is-playing .timer > span,
+.is-playing .target-hud > span {
+  color: #edd5a6;
+}
+.is-playing .timer small,
+.is-playing .target-hud small {
+  color: #e3d5ee;
+}
+.is-playing .vignette {
+  background: linear-gradient(#16102e26, transparent 22%, transparent 80%, #1b133b38);
+}
+.is-playing .floating-controls .touch-stick {
+  background: radial-gradient(circle, #6040986b, #251b4f96);
+  border-color: #d5b9f2;
+  box-shadow:
+    inset 0 0 0 4px #3e2b6c55,
+    inset 0 1px #f3dfff66,
+    0 3px 9px #130d3444;
+}
+.is-playing .floating-controls .touch-stick::before {
+  border-color: #c2a0e955;
+}
+.is-playing .floating-controls .touch-stick.is-resting {
+  opacity: 0.38;
+}
+.is-playing .floating-controls .touch-stick.is-active {
+  opacity: 0.9;
+}
+.is-playing .stick-thumb {
+  background: radial-gradient(circle at 35% 25%, #b69bddbb, #74599bd9);
+  border-color: #e9d3ff;
+  color: #fff1ff;
+  box-shadow:
+    inset 0 1px #fff8,
+    0 2px 5px #1b103866;
+}
+.is-playing .stick-label {
+  color: #f5e8ff;
+  letter-spacing: 0.65px;
+  text-shadow: 0 1px 3px #100a24;
+}
+.is-playing .touch-jump {
+  background: radial-gradient(circle at 40% 25%, #594578ee, #251b49f5);
+  border-color: #e1c692;
+  color: #fff1ff;
+  box-shadow:
+    inset 0 0 0 4px #69509355,
+    inset 0 1px #f7deff66,
+    0 3px 7px #0e082b55;
+}
+.is-playing .touch-ability {
+  border-color: #e4c990;
+  color: #fcf0ff;
+  box-shadow:
+    inset 0 1px #fff5,
+    0 3px 8px #170c3d66;
+}
+.is-playing .touch-ability::before {
+  background: radial-gradient(circle at 40% 25%, #654984, #241a48);
+  border-color: #b6a0dc;
+}
+.is-playing .touch-ability:disabled::before {
+  background: #251c40;
+  border-color: #8874a4;
+}
+.is-playing .touch-ability > span .ui-icon {
+  color: #f0d8ff;
+}
+.is-playing .touch-jump small,
+.is-playing .touch-ability small {
+  color: #fff0ff;
+  text-shadow: 0 1px 2px #170e2c;
+}
+.is-playing .skill-drag-guide {
+  border-color: #f1d7a577;
+}

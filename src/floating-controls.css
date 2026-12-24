@@ -1,23 +1,125 @@
-.touch-safe-probe{position:absolute;inset:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-.floating-controls .touch-zone{position:absolute;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;z-index:1}
-.floating-controls .touch-stick{pointer-events:none;right:auto;bottom:auto;width:calc(var(--floating-radius)*2);height:calc(var(--floating-radius)*2);background:#0f1b2957;z-index:2;transition:opacity .16s ease}
-.floating-controls .touch-stick.is-resting{opacity:.22}
-.floating-controls .touch-stick.is-active{opacity:.86}
-.floating-controls .stick-thumb{width:var(--floating-knob);height:var(--floating-knob);left:calc(50% - var(--floating-knob)/2);top:calc(50% - var(--floating-knob)/2)}
-.floating-controls .stick-label{top:calc(100% + 4px);font-size:8px}
-.floating-controls .touch-jump,.floating-controls .touch-ability{z-index:4;right:auto;left:var(--floating-action-x);transform:translateX(-50%);pointer-events:auto;touch-action:none}
-.floating-controls .touch-jump{bottom:calc(22px + env(safe-area-inset-bottom))}
-.floating-controls .touch-ability{bottom:calc(106px + env(safe-area-inset-bottom))}
-.floating-controls .skill-drag-guide{z-index:3}
-.touch-review .floating-controls{display:block;position:absolute;inset:0;pointer-events:none;z-index:5}
-.touch-review .online-match .floating-controls{z-index:35}
-.touch-review .controls-strip{display:none}
-.touch-review .touch-ability{display:flex;flex-direction:column;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%}
-@media(pointer:coarse){.floating-controls{display:block;position:absolute;inset:0;pointer-events:none}}
-@media(max-width:350px){.floating-controls .touch-jump{width:56px;height:56px}.floating-controls .touch-ability{width:64px;height:64px}}
-@media(prefers-reduced-motion:reduce){.floating-controls .touch-stick{transition:none}}
+.touch-safe-probe {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  pointer-events: none;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+.floating-controls .touch-zone {
+  position: absolute;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  z-index: 1;
+}
+.floating-controls .touch-stick {
+  pointer-events: none;
+  right: auto;
+  bottom: auto;
+  width: calc(var(--floating-radius) * 2);
+  height: calc(var(--floating-radius) * 2);
+  background: #0f1b2957;
+  z-index: 2;
+  transition: opacity 0.16s ease;
+}
+.floating-controls .touch-stick.is-resting {
+  opacity: 0.22;
+}
+.floating-controls .touch-stick.is-active {
+  opacity: 0.86;
+}
+.floating-controls .stick-thumb {
+  width: var(--floating-knob);
+  height: var(--floating-knob);
+  left: calc(50% - var(--floating-knob) / 2);
+  top: calc(50% - var(--floating-knob) / 2);
+}
+.floating-controls .stick-label {
+  top: calc(100% + 4px);
+  font-size: 8px;
+}
+.floating-controls .touch-jump,
+.floating-controls .touch-ability {
+  z-index: 4;
+  right: auto;
+  left: var(--floating-action-x);
+  transform: translateX(-50%);
+  pointer-events: auto;
+  touch-action: none;
+}
+.floating-controls .touch-jump {
+  bottom: calc(22px + env(safe-area-inset-bottom));
+}
+.floating-controls .touch-ability {
+  bottom: calc(106px + env(safe-area-inset-bottom));
+}
+.floating-controls .skill-drag-guide {
+  z-index: 3;
+}
+.touch-review .floating-controls {
+  display: block;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+.touch-review .online-match .floating-controls {
+  z-index: 35;
+}
+.touch-review .controls-strip {
+  display: none;
+}
+.touch-review .touch-ability {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+}
+@media (pointer: coarse) {
+  .floating-controls {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+}
+@media (max-width: 350px) {
+  .floating-controls .touch-jump {
+    width: 56px;
+    height: 56px;
+  }
+  .floating-controls .touch-ability {
+    width: 64px;
+    height: 64px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-controls .touch-stick {
+    transition: none;
+  }
+}
 
 /* Basic cooldown lives on its existing stick, separate from the signature control. */
-.floating-controls .basic-cooldown-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none;fill:none;stroke:#efd19c;stroke-width:3;stroke-linecap:round}
-.is-playing .floating-controls .aim-stick.is-resting[data-ready="false"]{opacity:.58}
-.is-playing .floating-controls .aim-stick[data-ready="false"]{border-color:#b4a07b88}
+.floating-controls .basic-cooldown-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  pointer-events: none;
+  fill: none;
+  stroke: #efd19c;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.is-playing .floating-controls .aim-stick.is-resting[data-ready='false'] {
+  opacity: 0.58;
+}
+.is-playing .floating-controls .aim-stick[data-ready='false'] {
+  border-color: #b4a07b88;
+}

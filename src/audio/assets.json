@@ -1,277 +1,73 @@
 {
   "effects": {
-    "ui": [
-      0.0,
-      0.12
-    ],
-    "select": [
-      0.12,
-      0.4
-    ],
-    "unavailable": [
-      0.52,
-      0.2
-    ],
-    "jump": [
-      0.72,
-      0.27
-    ],
-    "double": [
-      0.99,
-      0.39
-    ],
-    "land": [
-      1.38,
-      0.2
-    ],
-    "land-heavy": [
-      1.58,
-      0.34
-    ],
-    "hurt": [
-      1.92,
-      0.3
-    ],
-    "shield": [
-      2.22,
-      0.34
-    ],
-    "wall": [
-      2.56,
-      0.21
-    ],
-    "prop-damage": [
-      2.77,
-      0.22
-    ],
-    "prop-break": [
-      2.99,
-      0.53
-    ],
-    "enemy-down": [
-      3.52,
-      0.45
-    ],
-    "player-down": [
-      3.97,
-      0.68
-    ],
-    "heal": [
-      4.65,
-      0.58
-    ],
-    "regen": [
-      5.23,
-      0.43
-    ],
-    "alert": [
-      5.66,
-      0.49
-    ],
-    "wave": [
-      6.15,
-      0.75
-    ],
-    "wanderer-cast": [
-      6.9,
-      0.31
-    ],
-    "wanderer-hit": [
-      7.21,
-      0.28
-    ],
-    "fire-cast": [
-      7.49,
-      0.37
-    ],
-    "fire-hit": [
-      7.86,
-      0.49
-    ],
-    "lightning-cast": [
-      8.35,
-      0.23
-    ],
-    "lightning-hit": [
-      8.58,
-      0.25
-    ],
-    "wizard-cast": [
-      8.83,
-      0.42
-    ],
-    "wizard-hit": [
-      9.25,
-      0.39
-    ],
-    "phase-out": [
-      9.64,
-      0.34
-    ],
-    "phase-in": [
-      9.98,
-      0.43
-    ],
-    "meteor-warn": [
-      10.41,
-      0.63
-    ],
-    "meteor-fall": [
-      11.04,
-      0.35
-    ],
-    "meteor-impact": [
-      11.39,
-      0.85
-    ],
-    "chain": [
-      12.24,
-      0.23
-    ],
-    "prison-open": [
-      12.47,
-      0.6
-    ],
-    "prison-close": [
-      13.07,
-      0.53
-    ],
-    "step-stone-0": [
-      13.6,
-      0.15
-    ],
-    "step-stone-1": [
-      13.75,
-      0.15
-    ],
-    "step-stone-2": [
-      13.9,
-      0.15
-    ],
-    "step-wood-0": [
-      14.05,
-      0.15
-    ],
-    "step-wood-1": [
-      14.2,
-      0.15
-    ],
-    "step-wood-2": [
-      14.35,
-      0.15
-    ],
-    "step-earth-0": [
-      14.5,
-      0.15
-    ],
-    "step-earth-1": [
-      14.65,
-      0.15
-    ],
-    "step-earth-2": [
-      14.8,
-      0.15
-    ],
-    "wanderer-ability": [
-      14.95,
-      0.49
-    ],
-    "fire-ability": [
-      15.44,
-      0.49
-    ],
-    "lightning-ability": [
-      15.93,
-      0.49
-    ],
-    "wizard-ability": [
-      16.42,
-      0.49
-    ],
-    "boss-skywood-enter": [
-      16.91,
-      0.94
-    ],
-    "boss-skywood-warning": [
-      17.85,
-      0.66
-    ],
-    "boss-skywood-cast": [
-      18.51,
-      0.36
-    ],
-    "boss-skywood-special": [
-      18.87,
-      0.66
-    ],
-    "boss-skywood-hurt": [
-      19.53,
-      0.28
-    ],
-    "boss-skywood-phase": [
-      19.81,
-      0.92
-    ],
-    "boss-skywood-defeat": [
-      20.73,
-      1.1
-    ],
-    "boss-marsh-enter": [
-      21.83,
-      0.94
-    ],
-    "boss-marsh-warning": [
-      22.77,
-      0.66
-    ],
-    "boss-marsh-cast": [
-      23.43,
-      0.36
-    ],
-    "boss-marsh-special": [
-      23.79,
-      0.66
-    ],
-    "boss-marsh-hurt": [
-      24.45,
-      0.28
-    ],
-    "boss-marsh-phase": [
-      24.73,
-      0.92
-    ],
-    "boss-marsh-defeat": [
-      25.65,
-      1.1
-    ],
-    "boss-citadel-enter": [
-      26.75,
-      0.94
-    ],
-    "boss-citadel-warning": [
-      27.69,
-      0.66
-    ],
-    "boss-citadel-cast": [
-      28.35,
-      0.36
-    ],
-    "boss-citadel-special": [
-      28.71,
-      0.66
-    ],
-    "boss-citadel-hurt": [
-      29.37,
-      0.28
-    ],
-    "boss-citadel-phase": [
-      29.65,
-      0.92
-    ],
-    "boss-citadel-defeat": [
-      30.57,
-      1.1
-    ]
+    "ui": [0.0, 0.12],
+    "select": [0.12, 0.4],
+    "unavailable": [0.52, 0.2],
+    "jump": [0.72, 0.27],
+    "double": [0.99, 0.39],
+    "land": [1.38, 0.2],
+    "land-heavy": [1.58, 0.34],
+    "hurt": [1.92, 0.3],
+    "shield": [2.22, 0.34],
+    "wall": [2.56, 0.21],
+    "prop-damage": [2.77, 0.22],
+    "prop-break": [2.99, 0.53],
+    "enemy-down": [3.52, 0.45],
+    "player-down": [3.97, 0.68],
+    "heal": [4.65, 0.58],
+    "regen": [5.23, 0.43],
+    "alert": [5.66, 0.49],
+    "wave": [6.15, 0.75],
+    "wanderer-cast": [6.9, 0.31],
+    "wanderer-hit": [7.21, 0.28],
+    "fire-cast": [7.49, 0.37],
+    "fire-hit": [7.86, 0.49],
+    "lightning-cast": [8.35, 0.23],
+    "lightning-hit": [8.58, 0.25],
+    "wizard-cast": [8.83, 0.42],
+    "wizard-hit": [9.25, 0.39],
+    "phase-out": [9.64, 0.34],
+    "phase-in": [9.98, 0.43],
+    "meteor-warn": [10.41, 0.63],
+    "meteor-fall": [11.04, 0.35],
+    "meteor-impact": [11.39, 0.85],
+    "chain": [12.24, 0.23],
+    "prison-open": [12.47, 0.6],
+    "prison-close": [13.07, 0.53],
+    "step-stone-0": [13.6, 0.15],
+    "step-stone-1": [13.75, 0.15],
+    "step-stone-2": [13.9, 0.15],
+    "step-wood-0": [14.05, 0.15],
+    "step-wood-1": [14.2, 0.15],
+    "step-wood-2": [14.35, 0.15],
+    "step-earth-0": [14.5, 0.15],
+    "step-earth-1": [14.65, 0.15],
+    "step-earth-2": [14.8, 0.15],
+    "wanderer-ability": [14.95, 0.49],
+    "fire-ability": [15.44, 0.49],
+    "lightning-ability": [15.93, 0.49],
+    "wizard-ability": [16.42, 0.49],
+    "boss-skywood-enter": [16.91, 0.94],
+    "boss-skywood-warning": [17.85, 0.66],
+    "boss-skywood-cast": [18.51, 0.36],
+    "boss-skywood-special": [18.87, 0.66],
+    "boss-skywood-hurt": [19.53, 0.28],
+    "boss-skywood-phase": [19.81, 0.92],
+    "boss-skywood-defeat": [20.73, 1.1],
+    "boss-marsh-enter": [21.83, 0.94],
+    "boss-marsh-warning": [22.77, 0.66],
+    "boss-marsh-cast": [23.43, 0.36],
+    "boss-marsh-special": [23.79, 0.66],
+    "boss-marsh-hurt": [24.45, 0.28],
+    "boss-marsh-phase": [24.73, 0.92],
+    "boss-marsh-defeat": [25.65, 1.1],
+    "boss-citadel-enter": [26.75, 0.94],
+    "boss-citadel-warning": [27.69, 0.66],
+    "boss-citadel-cast": [28.35, 0.36],
+    "boss-citadel-special": [28.71, 0.66],
+    "boss-citadel-hurt": [29.37, 0.28],
+    "boss-citadel-phase": [29.65, 0.92],
+    "boss-citadel-defeat": [30.57, 1.1]
   },
   "media": {
     "menu": 46.08,
