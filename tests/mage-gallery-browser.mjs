@@ -104,15 +104,13 @@ try {
       assert.equal(await p.locator('.mage-selected').isDisabled(), true);
       assert.equal(await p.evaluate(() => localStorage.getItem('strike.character')), id);
       const native = manifest.characters.find((c) => c.id === id),
-        style = await p
-          .locator('.mage-gallery-hero .mage-portrait')
-          .evaluate((e) => ({
-            image: e.style.backgroundImage,
-            size: e.style.backgroundSize,
-            frames: e.style.getPropertyValue('--idle-frames'),
-            duration: e.style.getPropertyValue('--idle-duration'),
-            animation: getComputedStyle(e).animationName,
-          }));
+        style = await p.locator('.mage-gallery-hero .mage-portrait').evaluate((e) => ({
+          image: e.style.backgroundImage,
+          size: e.style.backgroundSize,
+          frames: e.style.getPropertyValue('--idle-frames'),
+          duration: e.style.getPropertyValue('--idle-duration'),
+          animation: getComputedStyle(e).animationName,
+        }));
       assert.ok(style.image.includes(native.animations.idle.path));
       assert.equal(Number(style.frames), native.animations.idle.sheetFrames);
       assert.equal(style.animation, 'mage-idle');

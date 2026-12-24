@@ -14,6 +14,7 @@ import { TARGET } from '../src/game/combat.ts';
 import { CharacterCombat as MageCombat } from '../src/game/uniqueCombat.ts';
 import { platformsFor, spawnsFor, WORLD, RULES } from '../src/game/config.ts';
 import { MAP_IDS } from '../src/game/maps.ts';
+import { needsLocalArt } from './local-art.ts';
 const legacyBushes: Record<string, { bushes: BushZone[] }> = JSON.parse(
   readFileSync(
     new URL(
@@ -154,25 +155,32 @@ test('dense hiding uses full art bounds and a deep foot zone, never partial alph
     );
   }
 });
-test('all measured native character frames and both facings fit fixed art envelopes', () => {
-  for (const mage of Object.values(MAGE_VISIBILITY.characters)) {
-    assert.ok(mage.frames.length > 0);
-    assert.deepEqual(
-      new Set(mage.frames.map((f) => f.clip)),
-      new Set(['idle', 'run', 'jump', 'fall', 'cast', 'hurt', 'death']),
-    );
-    for (const f of mage.frames) {
-      assert.equal(hash(readFileSync(new URL('../public/' + f.path, import.meta.url))), f.sha256);
-      for (const flip of [false, true]) {
-        const left = flip ? -f.right : f.left,
-          right = flip ? -f.left : f.right;
-        assert.ok(
-          left >= mage.left && right <= mage.right && f.top >= mage.top && f.bottom <= mage.bottom,
-        );
+test(
+  'all measured native character frames and both facings fit fixed art envelopes',
+  needsLocalArt,
+  () => {
+    for (const mage of Object.values(MAGE_VISIBILITY.characters)) {
+      assert.ok(mage.frames.length > 0);
+      assert.deepEqual(
+        new Set(mage.frames.map((f) => f.clip)),
+        new Set(['idle', 'run', 'jump', 'fall', 'cast', 'hurt', 'death']),
+      );
+      for (const f of mage.frames) {
+        assert.equal(hash(readFileSync(new URL('../public/' + f.path, import.meta.url))), f.sha256);
+        for (const flip of [false, true]) {
+          const left = flip ? -f.right : f.left,
+            right = flip ? -f.left : f.right;
+          assert.ok(
+            left >= mage.left &&
+              right <= mage.right &&
+              f.top >= mage.top &&
+              f.bottom <= mage.bottom,
+          );
+        }
       }
     }
-  }
-});
+  },
+);
 test('changing pose dimensions cannot flicker concealment; an oversized sprite is rejected', () => {
   const b = legacyBushes.skywood.bushes.find((b) => b.hiding)!,
     body = { x: b.sprites[0].x - 14, y: b.sprites[0].y - 60, width: 28, height: 60 };
@@ -185,29 +193,33 @@ test('changing pose dimensions cannot flicker concealment; an oversized sprite i
     'a body-sized zone alone cannot hide oversized art',
   );
 });
-test('every tactical PNG has verified source provenance, permission and native dimensions', () => {
-  const root = new URL('../public/art/tactics/', import.meta.url);
-  assert.equal(manifest.cost, 0);
-  assert.equal(Object.keys(manifest.assets).length, 15);
-  for (const a of Object.values(manifest.assets) as {
-    file: string;
-    sha256: string;
-    width: number;
-    height: number;
-    licence: { commercial: boolean; modification: boolean };
-    source: { url: string; sha256: string };
-  }[]) {
-    const bytes = readFileSync(new URL(a.file, root));
-    assert.equal(hash(bytes), a.sha256);
-    assert.equal(bytes.readUInt32BE(16), a.width);
-    assert.equal(bytes.readUInt32BE(20), a.height);
-    assert.equal(a.licence.commercial, true);
-    assert.equal(a.licence.modification, true);
-    assert.match(a.source.url, /craftpix.net|ansimuz.itch.io/);
-    assert.match(a.source.sha256, /^[a-f0-9]{64}$/);
-  }
-  assert.equal(readdirSync(root).filter((f) => f.endsWith('.png')).length, 15);
-});
+test(
+  'every tactical PNG has verified source provenance, permission and native dimensions',
+  needsLocalArt,
+  () => {
+    const root = new URL('../public/art/tactics/', import.meta.url);
+    assert.equal(manifest.cost, 0);
+    assert.equal(Object.keys(manifest.assets).length, 15);
+    for (const a of Object.values(manifest.assets) as {
+      file: string;
+      sha256: string;
+      width: number;
+      height: number;
+      licence: { commercial: boolean; modification: boolean };
+      source: { url: string; sha256: string };
+    }[]) {
+      const bytes = readFileSync(new URL(a.file, root));
+      assert.equal(hash(bytes), a.sha256);
+      assert.equal(bytes.readUInt32BE(16), a.width);
+      assert.equal(bytes.readUInt32BE(20), a.height);
+      assert.equal(a.licence.commercial, true);
+      assert.equal(a.licence.modification, true);
+      assert.match(a.source.url, /craftpix.net|ansimuz.itch.io/);
+      assert.match(a.source.sha256, /^[a-f0-9]{64}$/);
+    }
+    assert.equal(readdirSync(root).filter((f) => f.endsWith('.png')).length, 15);
+  },
+);
 const start = { x: TARGET.x - 210, y: TARGET.y + 35 };
 const wall = (id = 'stone'): CoverPart => ({
   x: TARGET.x - 80,

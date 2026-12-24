@@ -182,3 +182,30 @@ test('a room that fails to open gives its slot back', async () => {
   env.ROOMS = working;
   assert.equal((await post('/api/rooms', { name: 'A', mage: 'fire' })).status, 200);
 });
+test('a failed listing renewal is retried by the room alarm', async (t) => {
+  const { room, ctx, env, post, host, a } = await pair();
+  room.game.start();
+  room.game.phase = 'finished';
+  const start = Date.now();
+  let now = start + 9 * 60000;
+  t.mock.method(Date, 'now', () => now);
+  const directory = env.DIRECTORY;
+  env.DIRECTORY = {
+    idFromName: (id: string) => id,
+    get: () => ({
+      fetch: async () => {
+        throw new Error('offline');
+      },
+    }),
+  };
+  await room.webSocketMessage(a.ws, '{"type":"rematch"}');
+  await Promise.all(ctx.pending);
+  env.DIRECTORY = directory;
+  for (const p of room.game.players.values()) p.lastSeen = now;
+  await room.alarm();
+  now = start + 13 * 60000;
+  assert.equal(
+    (await post('/api/join', { name: 'Late', mage: 'fire', code: host.code })).status,
+    200,
+  );
+});

@@ -1,4 +1,4 @@
-# Project Strike — used artwork and provenance
+# Artwork and provenance
 
 All four Mage characters remain the exact options from the animated review. The approved environment imports are documented below. No paid asset, subscription or new game dependency was needed. Total cost remains **₹0 / $0**.
 
@@ -48,15 +48,11 @@ The passive target, health case and hazard artwork are unchanged; the arena envi
 
 User-approved direction: A as the main map, B and C as alternate maps. All three use their own art family; they share geometry only. Total cost: ₹0 / $0. No AI artwork or unrelated substitute asset pack is used.
 
-| Map | Creator / exact original | Licence / permissions | Used files |
-
-| --- | --- | --- | --- |
-
-| A · Arcane Skywood | CraftPix, [Free Platformer Game Tileset Pixel Art](https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/), original download 92828 | [CraftPix Freebie Products](https://craftpix.net/file-licenses/): commercial use and modification permitted; credit optional; no standalone art redistribution/export | 10 PNGs |
-
-| B · Rune Marsh | CraftPix / Free Game Assets, [Free Swamp Game Tileset Pixel Art](https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/) | Same CraftPix Freebie Products terms | 13 PNGs |
-
-| C · Gothic Citadel | Ansimuz, [GothicVania Town](https://ansimuz.itch.io/gothicvania-town), free base ZIP | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): commercial use, modification and redistribution permitted; no required credit | 9 PNGs |
+| Map                | Creator / exact original                                                                                                                           | Licence / permissions                                                                                                                                                 | Used files |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| A · Arcane Skywood | CraftPix, [Free Platformer Game Tileset Pixel Art](https://craftpix.net/freebies/free-platformer-game-tileset-pixel-art/), original download 92828 | [CraftPix Freebie Products](https://craftpix.net/file-licenses/): commercial use and modification permitted; credit optional; no standalone art redistribution/export | 10 PNGs    |
+| B · Rune Marsh     | CraftPix / Free Game Assets, [Free Swamp Game Tileset Pixel Art](https://craftpix.net/freebies/free-swamp-game-tileset-pixel-art/)                 | Same CraftPix Freebie Products terms                                                                                                                                  | 13 PNGs    |
+| C · Gothic Citadel | Ansimuz, [GothicVania Town](https://ansimuz.itch.io/gothicvania-town), free base ZIP                                                               | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): commercial use, modification and redistribution permitted; no required credit                          | 9 PNGs     |
 
 Only the 32 used environment PNGs and provenance manifest are shipped. Original archives stay in private source staging, separate from game packages. No paid GothicVania Plus content, music, NPCs, demo code, PSD files, coupons or resource forks are imported. The source's misspelled `chuch.png` is the church actually present in the free base ZIP. No castle, tower or animation is claimed where the chosen pack does not contain it. The similarly named itch Exclusion Zone tileset is a different pack and was rejected as a substitute for A.
 

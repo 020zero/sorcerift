@@ -14,6 +14,7 @@ import {
 } from '../src/game/config.ts';
 import { HEALTH_PICKUP } from '../src/game/pickup.ts';
 import { TARGET } from '../src/game/combat.ts';
+import { needsLocalArt } from './local-art.ts';
 const manifest = JSON.parse(
   readFileSync(new URL('../public/art/environments/manifest.json', import.meta.url), 'utf8'),
 );
@@ -81,30 +82,34 @@ test('all three exact approved archives are available, distinct and commercially
   assert.equal(archiveHashes.size, 3);
   assert.equal(manifest.environments.citadel.licence.name, 'CC0 1.0 Universal');
 });
-test('used PNGs match preparation hashes and native atlas/animation dimensions', () => {
-  let count = 0;
-  for (const id of MAP_IDS) {
-    const p = manifest.environments[id],
-      root = new URL(`../public/art/environments/${id}/`, import.meta.url);
-    for (const [file, hash] of Object.entries(p.files)) {
-      assert.ok(file.endsWith('.png'));
-      const bytes = readFileSync(new URL(file, root));
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), hash);
-      count++;
+test(
+  'used PNGs match preparation hashes and native atlas/animation dimensions',
+  needsLocalArt,
+  () => {
+    let count = 0;
+    for (const id of MAP_IDS) {
+      const p = manifest.environments[id],
+        root = new URL(`../public/art/environments/${id}/`, import.meta.url);
+      for (const [file, hash] of Object.entries(p.files)) {
+        assert.ok(file.endsWith('.png'));
+        const bytes = readFileSync(new URL(file, root));
+        assert.equal(createHash('sha256').update(bytes).digest('hex'), hash);
+        count++;
+      }
+      const atlas = readFileSync(new URL('terrain.png', root));
+      assert.equal(atlas.readUInt32BE(16), p.tileSize * 3);
+      assert.equal(atlas.readUInt32BE(20), p.tileSize);
+      if (p.animation) {
+        const a = p.animation,
+          bytes = readFileSync(new URL(a.file, root));
+        assert.equal(bytes.readUInt32BE(16), a.width * a.frames);
+        assert.equal(bytes.readUInt32BE(20), a.height);
+      }
+      assert.deepEqual(readdirSync(root).sort(), Object.keys(p.files).sort());
     }
-    const atlas = readFileSync(new URL('terrain.png', root));
-    assert.equal(atlas.readUInt32BE(16), p.tileSize * 3);
-    assert.equal(atlas.readUInt32BE(20), p.tileSize);
-    if (p.animation) {
-      const a = p.animation,
-        bytes = readFileSync(new URL(a.file, root));
-      assert.equal(bytes.readUInt32BE(16), a.width * a.frames);
-      assert.equal(bytes.readUInt32BE(20), a.height);
-    }
-    assert.deepEqual(readdirSync(root).sort(), Object.keys(p.files).sort());
-  }
-  assert.equal(count, 32);
-});
+    assert.equal(count, 32);
+  },
+);
 test('Skywood floating crystal follows its six original 150ms animation cells', () => {
   const a = manifest.environments.skywood.animation;
   assert.equal(a.frames, 6);

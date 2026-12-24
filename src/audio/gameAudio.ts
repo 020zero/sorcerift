@@ -74,6 +74,7 @@ const assetRoot = import.meta.env.BASE_URL + 'audio/';
 const MAX_VOICES = 12;
 const MAX_REMOTE_VOICES = 5;
 const MAX_DECODED = 7;
+const BED_RETRY_MS = 10000;
 
 function savedPreferences(): AudioPreferences {
   try {
@@ -116,6 +117,7 @@ class GameAudio {
   private desired = defaultMix;
   private musicVersion = 0;
   private ambienceVersion = 0;
+  private bedFailedAt = 0;
   private sceneVersion = 0;
   private lastUi = -Infinity;
   private lastDuck = -Infinity;
@@ -252,9 +254,12 @@ class GameAudio {
       return this.pendingUnlock;
     }
     if (this.context?.state === 'running' && this.status === 'running' && this.bank) {
-      // Retry a bed that failed to load earlier; both calls ignore beds already playing.
-      void this.updateMusic();
-      void this.updateAmbience();
+      // Retry a bed that failed to load earlier, at most once per cooldown.
+      if (this.bedFailedAt && performance.now() - this.bedFailedAt > BED_RETRY_MS) {
+        this.bedFailedAt = 0;
+        void this.updateMusic();
+        void this.updateAmbience();
+      }
       return Promise.resolve();
     }
     let context: AudioContext;
@@ -502,6 +507,7 @@ class GameAudio {
         this.retire(this.music?.main, 0.45);
         this.retire(this.music?.stem, 0.45);
         this.music = undefined;
+        this.bedFailedAt = performance.now();
         this.diagnostic('music', error);
       }
     }
@@ -531,6 +537,7 @@ class GameAudio {
       if (revision === this.ambienceVersion) {
         this.retire(this.ambient, 0.45);
         this.ambient = undefined;
+        this.bedFailedAt = performance.now();
         this.diagnostic('ambience', error);
       }
     }

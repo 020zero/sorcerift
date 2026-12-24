@@ -552,8 +552,10 @@ export class ArenaRoom extends DurableObject<Env> {
     await this.save();
     this.broadcast();
   }
-  // Keep the room code joinable after a rematch; the lobby still works if this fails.
+  // Keep the room code joinable after a rematch. The room alarm retries a failed renewal.
+  renewDue = false;
   async renewListing() {
+    this.renewDue = true;
     try {
       await this.env.DIRECTORY.get(this.env.DIRECTORY.idFromName('v1')).fetch(
         new Request('https://directory/renew', {
@@ -561,6 +563,7 @@ export class ArenaRoom extends DurableObject<Env> {
           body: JSON.stringify({ code: this.code }),
         }),
       );
+      this.renewDue = false;
     } catch {
       /* The current listing stays until it expires. */
     }
@@ -684,6 +687,7 @@ export class ArenaRoom extends DurableObject<Env> {
       await this.ctx.storage.deleteAll();
       return;
     }
+    if (this.renewDue) await this.renewListing();
     await this.save();
     this.broadcast();
     await this.ctx.storage.setAlarm(Math.min(this.expires, now + 15000));
