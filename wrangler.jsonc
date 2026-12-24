@@ -20,6 +20,9 @@
     "MAX_PLAYERS": "6",
     "MATCH_SECONDS": "180",
     "DAILY_ROOM_LIMIT": "60",
+    // Test scripts share one address, so the per-visitor limits match the totals here.
+    "CLIENT_OPEN_ROOMS": "6",
+    "CLIENT_DAILY_ROOMS": "60",
     "ALLOWED_ORIGINS": "http://127.0.0.1:5173,http://127.0.0.1:4173",
   },
   "observability": { "enabled": false },
